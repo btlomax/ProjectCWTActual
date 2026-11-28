@@ -132,7 +132,9 @@ script Weirford_Convent_NPC2
     lock
     faceplayer
 
-    msgbox(format("Is this the queue for the toilets?"))
+    msgbox(format("I found this hidden in the undergrowth in the forest during my morning walk.\pIt seems quite useful, but I have no need of it."), MSGBOX_DEFAULT)
+    giveitem(ITEM_PRETTY_FEATHER)
+    msgbox(format("It was in a sort of, ring of pinkish mushrooms, they seem to grow around discarded or lost items, be sure to check the ground carefully!"))
 
     release
     end

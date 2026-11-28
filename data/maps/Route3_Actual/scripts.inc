@@ -166,8 +166,8 @@ Route3_Actual_CamperGary_TrainerPostBattle::
 
 Route3_Actual_MapScripts_Tim_TrainerPreBattle::
 # 128 "data/maps/Route3_Actual/scripts.pory"
-	.string "Oh FINALLY, someone chooses the wrong\n"
-	.string "path! Let's battle!$"
+	.string "Oh FINALLY, someone makes it through\n"
+	.string "the forest! Let's battle!$"
 
 Route3_Actual_MapScripts_Tim_TrainerDefeated::
 # 134 "data/maps/Route3_Actual/scripts.pory"
@@ -176,4 +176,4 @@ Route3_Actual_MapScripts_Tim_TrainerDefeated::
 
 Route3_Actual_MapScripts_Tim_TrainerPostBattle::
 # 140 "data/maps/Route3_Actual/scripts.pory"
-	.string "I'm still not going to move.$"
+	.string "I thought you'd be an easy win...$"

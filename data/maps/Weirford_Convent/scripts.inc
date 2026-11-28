@@ -145,59 +145,63 @@ Weirford_Convent_NPC2::
 # 133 "data/maps/Weirford_Convent/scripts.pory"
 	faceplayer
 # 135 "data/maps/Weirford_Convent/scripts.pory"
-	msgbox Weirford_Convent_NPC2_Text_0
+	msgbox Weirford_Convent_NPC2_Text_0, MSGBOX_DEFAULT
+# 136 "data/maps/Weirford_Convent/scripts.pory"
+	giveitem ITEM_PRETTY_FEATHER
 # 137 "data/maps/Weirford_Convent/scripts.pory"
+	msgbox Weirford_Convent_NPC2_Text_1
+# 139 "data/maps/Weirford_Convent/scripts.pory"
 	release
 	end
 
 
-# 141 "data/maps/Weirford_Convent/scripts.pory"
-Weirford_Convent_Lin_MovementLeft:
 # 143 "data/maps/Weirford_Convent/scripts.pory"
+Weirford_Convent_Lin_MovementLeft:
+# 145 "data/maps/Weirford_Convent/scripts.pory"
 	face_left
 	step_end
 
-# 146 "data/maps/Weirford_Convent/scripts.pory"
-Weirford_Convent_Lin_MovementReturn:
 # 148 "data/maps/Weirford_Convent/scripts.pory"
+Weirford_Convent_Lin_MovementReturn:
+# 150 "data/maps/Weirford_Convent/scripts.pory"
 	face_down
 	step_end
 
-# 151 "data/maps/Weirford_Convent/scripts.pory"
-Weirford_Convent_Lin_MovementDown:
 # 153 "data/maps/Weirford_Convent/scripts.pory"
+Weirford_Convent_Lin_MovementDown:
+# 155 "data/maps/Weirford_Convent/scripts.pory"
 	face_down
 	step_end
 
-# 156 "data/maps/Weirford_Convent/scripts.pory"
-Weirford_Convent_Lin_MovementLeave:
 # 158 "data/maps/Weirford_Convent/scripts.pory"
+Weirford_Convent_Lin_MovementLeave:
+# 160 "data/maps/Weirford_Convent/scripts.pory"
 	face_down
-# 159 "data/maps/Weirford_Convent/scripts.pory"
+# 161 "data/maps/Weirford_Convent/scripts.pory"
 	walk_down
-# 159 "data/maps/Weirford_Convent/scripts.pory"
+# 161 "data/maps/Weirford_Convent/scripts.pory"
 	walk_down
-# 159 "data/maps/Weirford_Convent/scripts.pory"
+# 161 "data/maps/Weirford_Convent/scripts.pory"
 	walk_down
-# 159 "data/maps/Weirford_Convent/scripts.pory"
+# 161 "data/maps/Weirford_Convent/scripts.pory"
 	walk_down
-# 159 "data/maps/Weirford_Convent/scripts.pory"
+# 161 "data/maps/Weirford_Convent/scripts.pory"
 	walk_down
-# 159 "data/maps/Weirford_Convent/scripts.pory"
+# 161 "data/maps/Weirford_Convent/scripts.pory"
 	walk_down
-# 159 "data/maps/Weirford_Convent/scripts.pory"
+# 161 "data/maps/Weirford_Convent/scripts.pory"
 	walk_down
-# 159 "data/maps/Weirford_Convent/scripts.pory"
+# 161 "data/maps/Weirford_Convent/scripts.pory"
 	walk_down
-# 159 "data/maps/Weirford_Convent/scripts.pory"
+# 161 "data/maps/Weirford_Convent/scripts.pory"
 	walk_down
-# 159 "data/maps/Weirford_Convent/scripts.pory"
+# 161 "data/maps/Weirford_Convent/scripts.pory"
 	walk_down
 	step_end
 
-# 162 "data/maps/Weirford_Convent/scripts.pory"
-Weirford_Convent_Abbess_Turn:
 # 164 "data/maps/Weirford_Convent/scripts.pory"
+Weirford_Convent_Abbess_Turn:
+# 166 "data/maps/Weirford_Convent/scripts.pory"
 	face_up
 	step_end
 
@@ -325,4 +329,14 @@ Weirford_Convent_NPC1_Text_0:
 
 Weirford_Convent_NPC2_Text_0:
 # 135 "data/maps/Weirford_Convent/scripts.pory"
-	.string "Is this the queue for the toilets?$"
+	.string "I found this hidden in the undergrowth\n"
+	.string "in the forest during my morning walk.\p"
+	.string "It seems quite useful, but I have no\n"
+	.string "need of it.$"
+
+Weirford_Convent_NPC2_Text_1:
+# 137 "data/maps/Weirford_Convent/scripts.pory"
+	.string "It was in a sort of, ring of pinkish\n"
+	.string "mushrooms, they seem to grow around\l"
+	.string "discarded or lost items, be sure to\l"
+	.string "check the ground carefully!$"

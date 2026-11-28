@@ -127,7 +127,7 @@ text Route3_Actual_CamperGary_TrainerPostBattle {
 
 text Route3_Actual_MapScripts_Tim_TrainerPreBattle {
     format(
-        "Oh FINALLY, someone chooses the wrong path! Let's battle!"
+        "Oh FINALLY, someone makes it through the forest! Let's battle!"
     )
 }
 
@@ -139,6 +139,6 @@ text Route3_Actual_MapScripts_Tim_TrainerDefeated {
 
 text Route3_Actual_MapScripts_Tim_TrainerPostBattle {
     format(
-        "I'm still not going to move."
+        "I thought you'd be an easy win..."
     )
 }

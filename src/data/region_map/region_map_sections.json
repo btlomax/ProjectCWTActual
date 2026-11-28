@@ -813,7 +813,7 @@
     },
     {
       "id": "MAPSEC_ROUTE_3",
-      "name": "ROUTE 3",
+      "name": "R3 WEIRFORD ROAD",
       "x": 5,
       "y": 4,
       "width": 4,
@@ -1633,7 +1633,7 @@
     },
     {
       "id": "MAPSEC_ROUTE1_WILLOWBEND_CANAL",
-      "name": "WILLOWBEND CANAL"
+      "name": "R1 WILLOWBEND CANAL"
     },
     {
       "id": "MAPSEC_STARTER_TOWN",
@@ -1645,7 +1645,7 @@
     },
     {
       "id": "MAPSEC_ROUTE2_MEADOWVALE_FARM",
-      "name": "MEADOWVALE FARM"
+      "name": "R2 MEADOWVALE FARM"
     },
     {
       "id": "MAPSEC_WEIRFORD_FOREST",
