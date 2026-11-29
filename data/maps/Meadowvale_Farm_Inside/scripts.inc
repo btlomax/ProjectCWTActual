@@ -40,32 +40,36 @@ Meadowvale_Farm_Inside_MapScripts_FarmbossMax_5:
 
 Meadowvale_Farm_Inside_MapScripts_FarmbossMax_GiveCut::
 # 32 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
+	setvar VAR_0x8004, QUEST_MAX_FARM_BOSS
+# 33 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
+	special Quest_Complete
+# 35 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
 	msgbox Meadowvale_Farm_Inside_MapScripts_FarmbossMax_GiveCut_Text_0
-# 39 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
+# 42 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
 	giveitem ITEM_HM_CUT
-# 40 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
+# 43 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
 	setflag FLAG_RECEIVED_HM_CUT
-# 41 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
+# 44 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
 	msgbox Meadowvale_Farm_Inside_MapScripts_FarmbossMax_GiveCut_Text_1, MSGBOX_DEFAULT
-# 45 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
+# 48 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
 	msgbox Meadowvale_Farm_Inside_MapScripts_FarmbossMax_GiveCut_Text_2
-# 51 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
+# 54 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
 	msgbox Meadowvale_Farm_Inside_MapScripts_FarmbossMax_GiveCut_Text_3
-# 56 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
+# 59 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
 	special HealPlayerParty
-# 57 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
-	playfanfare MUS_HEAL
-# 58 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
-	waitfanfare
 # 60 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
+	playfanfare MUS_HEAL
+# 61 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
+	waitfanfare
+# 63 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
 	msgbox Meadowvale_Farm_Inside_MapScripts_FarmbossMax_GiveCut_Text_4
-# 65 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
+# 68 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
 	release
 	end
 
 
 Meadowvale_Farm_Inside_MapScripts_FarmbossMax_GiveCut_Text_0:
-# 33 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
+# 36 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
 	.string "WOOOOOO I'M PUMPED NOW! I'm gonna work\n"
 	.string "up a sweat in the fields!\p"
 	.string "Take this HM, my kids can do it the old\n"
@@ -73,11 +77,11 @@ Meadowvale_Farm_Inside_MapScripts_FarmbossMax_GiveCut_Text_0:
 	.string "$"
 
 Meadowvale_Farm_Inside_MapScripts_FarmbossMax_GiveCut_Text_1:
-# 42 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
+# 45 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
 	.string "{PLAYER} received HM01 CUT!$"
 
 Meadowvale_Farm_Inside_MapScripts_FarmbossMax_GiveCut_Text_2:
-# 45 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
+# 48 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
 	.string "You can use CUT to remove small trees\n"
 	.string "that block your path.\p"
 	.string "BUT, you will need the Weirford Gym\n"
@@ -85,13 +89,13 @@ Meadowvale_Farm_Inside_MapScripts_FarmbossMax_GiveCut_Text_2:
 	.string "$"
 
 Meadowvale_Farm_Inside_MapScripts_FarmbossMax_GiveCut_Text_3:
-# 51 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
+# 54 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
 	.string "Let me heal your Pokémon for you, it's\n"
 	.string "still a fair way to Weirford.\p"
 	.string "$"
 
 Meadowvale_Farm_Inside_MapScripts_FarmbossMax_GiveCut_Text_4:
-# 60 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
+# 63 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
 	.string "I don't think anyone has taken on the\n"
 	.string "League challenge for a very long time...\p"
 	.string "In fact, I don't even know if it's a gym\n"
@@ -101,7 +105,7 @@ Meadowvale_Farm_Inside_MapScripts_FarmbossMax_GiveCut_Text_4:
 	.string "$"
 
 Meadowvale_Farm_Inside_MapScripts_FarmbossMax_Intro::
-# 69 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
+# 72 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
 	.string "Welcome to Meadowvale Farm, where we\n"
 	.string "grow crops, raise POKéMON, and\l"
 	.string "apparently collect children.\p"
@@ -125,13 +129,13 @@ Meadowvale_Farm_Inside_MapScripts_FarmbossMax_Intro::
 	.string "$"
 
 Meadowvale_Farm_Inside_Text_MaxNeedToDefeatChildren::
-# 94 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
+# 97 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
 	.string "You need to defeat all FOUR of my kids\n"
 	.string "if you wanna take a shot at the CHAMP!\p"
 	.string "$"
 
 Meadowvale_Farm_Inside_Text_MaxPreBattle::
-# 101 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
+# 104 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
 	.string "You've beaten all of them?\p"
 	.string "...HELL YEAH!\p"
 	.string "Alright, the CHAMP is here! Let's\n"
@@ -140,14 +144,14 @@ Meadowvale_Farm_Inside_Text_MaxPreBattle::
 	.string "$"
 
 Meadowvale_Farm_Inside_Text_MaxDefeated::
-# 111 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
+# 114 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
 	.string "You beat me? I can't believe it!\p"
 	.string "...HELL YEAH!\p"
 	.string "You've got some BEANS, kid! You took me\n"
 	.string "down no sweat!$"
 
 Meadowvale_Farm_Inside_Text_MaxPostBattle::
-# 121 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
+# 124 "data/maps/Meadowvale_Farm_Inside/scripts.pory"
 	.string "My kids will be all over me for losing\n"
 	.string "now.\p"
 	.string "URRRH!\p"

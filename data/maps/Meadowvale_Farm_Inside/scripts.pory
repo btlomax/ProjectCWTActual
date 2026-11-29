@@ -29,6 +29,9 @@ script Meadowvale_Farm_Inside_MapScripts_FarmbossMax {
 }
 
 script Meadowvale_Farm_Inside_MapScripts_FarmbossMax_GiveCut {
+    setvar(VAR_0x8004, QUEST_MAX_FARM_BOSS)
+    special(Quest_Complete)
+
     msgbox(
         format("WOOOOOO I'M PUMPED NOW! "
         "I'm gonna work up a sweat in the fields!\p"

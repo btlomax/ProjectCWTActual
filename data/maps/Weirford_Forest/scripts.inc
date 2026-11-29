@@ -124,41 +124,53 @@ Weirford_Forest_MapScripts_Weirford_House::
 
 Weirford_Forest_MapScripts_HouseWarp::
 # 124 "data/maps/Weirford_Forest/scripts.pory"
+	compare VAR_QUEST_THE_HOUSE_IN_THE_WOODS_STATE, QUEST_THE_HOUSE_IN_THE_WOODS_STAGE_FIND_THE_HOUSE
+	goto_if_lt Weirford_Forest_MapScripts_HouseWarp_2
+# 132 "data/maps/Weirford_Forest/scripts.pory"
 	playse SE_DOOR
-# 125 "data/maps/Weirford_Forest/scripts.pory"
+# 133 "data/maps/Weirford_Forest/scripts.pory"
 	warpsilent MAP_WEIRFORD_HOUSE, 7, 11
-# 126 "data/maps/Weirford_Forest/scripts.pory"
+# 134 "data/maps/Weirford_Forest/scripts.pory"
 	waitstate
 	end
 
+Weirford_Forest_MapScripts_HouseWarp_2:
+# 126 "data/maps/Weirford_Forest/scripts.pory"
+	lock
+# 127 "data/maps/Weirford_Forest/scripts.pory"
+	msgbox Weirford_Forest_MapScripts_HouseWarp_Text_0, MSGBOX_DEFAULT
+# 128 "data/maps/Weirford_Forest/scripts.pory"
+	release
+	end
 
-# 219 "data/maps/Weirford_Forest/scripts.pory"
+
+# 227 "data/maps/Weirford_Forest/scripts.pory"
 Weirford_Forest_MapScripts_AcolyteLin_Leave:
-# 220 "data/maps/Weirford_Forest/scripts.pory"
+# 228 "data/maps/Weirford_Forest/scripts.pory"
 	walk_up
-# 221 "data/maps/Weirford_Forest/scripts.pory"
+# 229 "data/maps/Weirford_Forest/scripts.pory"
 	walk_right
-# 221 "data/maps/Weirford_Forest/scripts.pory"
+# 229 "data/maps/Weirford_Forest/scripts.pory"
 	walk_right
-# 221 "data/maps/Weirford_Forest/scripts.pory"
+# 229 "data/maps/Weirford_Forest/scripts.pory"
 	walk_right
-# 221 "data/maps/Weirford_Forest/scripts.pory"
+# 229 "data/maps/Weirford_Forest/scripts.pory"
 	walk_right
-# 221 "data/maps/Weirford_Forest/scripts.pory"
+# 229 "data/maps/Weirford_Forest/scripts.pory"
 	walk_right
-# 221 "data/maps/Weirford_Forest/scripts.pory"
+# 229 "data/maps/Weirford_Forest/scripts.pory"
 	walk_right
-# 221 "data/maps/Weirford_Forest/scripts.pory"
+# 229 "data/maps/Weirford_Forest/scripts.pory"
 	walk_right
-# 221 "data/maps/Weirford_Forest/scripts.pory"
+# 229 "data/maps/Weirford_Forest/scripts.pory"
 	walk_right
-# 221 "data/maps/Weirford_Forest/scripts.pory"
+# 229 "data/maps/Weirford_Forest/scripts.pory"
 	walk_right
-# 221 "data/maps/Weirford_Forest/scripts.pory"
+# 229 "data/maps/Weirford_Forest/scripts.pory"
 	walk_right
-# 221 "data/maps/Weirford_Forest/scripts.pory"
+# 229 "data/maps/Weirford_Forest/scripts.pory"
 	walk_right
-# 221 "data/maps/Weirford_Forest/scripts.pory"
+# 229 "data/maps/Weirford_Forest/scripts.pory"
 	walk_right
 	step_end
 
@@ -174,74 +186,79 @@ Weirford_Forest_MapScripts_Weirford_House_Text_0:
 # 118 "data/maps/Weirford_Forest/scripts.pory"
 	.string "Welcome to Weirford House$"
 
+Weirford_Forest_MapScripts_HouseWarp_Text_0:
+# 127 "data/maps/Weirford_Forest/scripts.pory"
+	.string "You should speak to Jonas in Weirford\n"
+	.string "first.$"
+
 Weirford_Forest_MapScripts_CorpoEric_TrainerPreBattle::
-# 130 "data/maps/Weirford_Forest/scripts.pory"
+# 138 "data/maps/Weirford_Forest/scripts.pory"
 	.string "AH! Where did you come from?!$"
 
 Weirford_Forest_MapScripts_CorpoEric_TrainerPostBattle::
-# 136 "data/maps/Weirford_Forest/scripts.pory"
+# 144 "data/maps/Weirford_Forest/scripts.pory"
 	.string "I'm hiding from my manager...$"
 
 Weirford_Forest_MapScripts_CorpoEric_TrainerDefeated::
-# 142 "data/maps/Weirford_Forest/scripts.pory"
+# 150 "data/maps/Weirford_Forest/scripts.pory"
 	.string "I only lost because you scared me\n"
 	.string "choom!$"
 
 Weirford_Forest_MapScripts_LassLila_TrainerPreBattle::
-# 148 "data/maps/Weirford_Forest/scripts.pory"
+# 156 "data/maps/Weirford_Forest/scripts.pory"
 	.string "I'll tell you a secret if you can beat\n"
 	.string "me!$"
 
 Weirford_Forest_MapScripts_LassLila_TrainerPostBattle::
-# 154 "data/maps/Weirford_Forest/scripts.pory"
+# 162 "data/maps/Weirford_Forest/scripts.pory"
 	.string "There's a house hidden deep in the\n"
 	.string "forest. I heard that it's haunted...$"
 
 Weirford_Forest_MapScripts_LassLila_TrainerDefeated::
-# 158 "data/maps/Weirford_Forest/scripts.pory"
+# 166 "data/maps/Weirford_Forest/scripts.pory"
 	.string "UH! FINE I'LL TELL YOU!$"
 
 Weirford_Forest_MapScripts_AcolyteLin_TrainerPreBattle::
-# 164 "data/maps/Weirford_Forest/scripts.pory"
+# 172 "data/maps/Weirford_Forest/scripts.pory"
 	.string "Halt, young traveler! Show me the\n"
 	.string "strength you carry.$"
 
 Weirford_Forest_MapScripts_AcolyteLin_TrainerPostBattle::
-# 171 "data/maps/Weirford_Forest/scripts.pory"
+# 179 "data/maps/Weirford_Forest/scripts.pory"
 	.string "You carry no Crest, yet your Pokémon\n"
 	.string "strike with unyielding weight...\p"
 	.string "The Weirford Convent must hear of this.$"
 
 Weirford_Forest_MapScripts_AcolyteLin_TrainerDefeated::
-# 179 "data/maps/Weirford_Forest/scripts.pory"
+# 187 "data/maps/Weirford_Forest/scripts.pory"
 	.string "Undisciplined, yet there is power in\n"
 	.string "you...$"
 
 Weirford_Forest_MapScripts_CamperColin_TrainerPreBattle::
-# 183 "data/maps/Weirford_Forest/scripts.pory"
+# 191 "data/maps/Weirford_Forest/scripts.pory"
 	.string "This is my first time camping in the\n"
 	.string "forest!$"
 
 Weirford_Forest_MapScripts_CamperColin_TrainerPostBattle::
-# 189 "data/maps/Weirford_Forest/scripts.pory"
+# 197 "data/maps/Weirford_Forest/scripts.pory"
 	.string "The camping is NOT going well...$"
 
 Weirford_Forest_MapScripts_CamperColin_TrainerDefeated::
-# 195 "data/maps/Weirford_Forest/scripts.pory"
+# 203 "data/maps/Weirford_Forest/scripts.pory"
 	.string "I'm trying my best not to SHAKE with\n"
 	.string "FEAR.$"
 
 Weirford_Forest_MapScripts_BugCatcherSam_TrainerPreBattle::
-# 201 "data/maps/Weirford_Forest/scripts.pory"
+# 209 "data/maps/Weirford_Forest/scripts.pory"
 	.string "Have you got any Bug Pokémon?$"
 
 Weirford_Forest_MapScripts_BugCatcherSam_TrainerPostBattle::
-# 207 "data/maps/Weirford_Forest/scripts.pory"
+# 215 "data/maps/Weirford_Forest/scripts.pory"
 	.string "There are bug Pokemon here... I can feel\n"
 	.string "them crawling up my OH SHI-\p"
 	.string "$"
 
 Weirford_Forest_MapScripts_BugCatcherSam_TrainerDefeated::
-# 213 "data/maps/Weirford_Forest/scripts.pory"
+# 221 "data/maps/Weirford_Forest/scripts.pory"
 	.string "I can't believe you beat my team of\n"
 	.string "almighty bugs!$"
