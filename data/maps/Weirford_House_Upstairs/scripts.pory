@@ -56,7 +56,7 @@ script Weirford_House_Upstairs_ThirdClue
 
         applymovement(OBJ_EVENT_ID_PLAYER, Weirford_House_Upstairs_Movement_Player_JumpBack)
         waitmovement()
-        msgbox(("Was that...a doll?"), MSGBOX_DEFAULT)
+        msgbox(format("Was that...a doll?"), MSGBOX_DEFAULT)
 
         setflag(FLAG_WEIRFORD_HOUSE_INITIAL_CLUE_3)
     }

@@ -365,6 +365,14 @@
       "respawn_npc": "0"
     },
     {
+      "id": "HEAL_LOCATION_WEIRFORD_PC",
+      "map": "MAP_WEIRFORD",
+      "x": 21,
+      "y": 22,
+      "respawn_map": "MAP_WEIRFORD_PC",
+      "respawn_npc": "0"
+    },
+    {
       "id": "HEAL_LOCATION_PLAYER_HOUSE_INSIDE_UPSTAIRS",
       "map": "MAP_PLAYER_HOUSE_INSIDE_UPSTAIRS",
       "x": 4,

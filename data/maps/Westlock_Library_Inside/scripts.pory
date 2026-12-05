@@ -90,7 +90,7 @@ script Westlock_Library_Inside_EventScripts_MeetProfLarch
     }
 
     msgbox(format("Gah!"), MSGBOX_DEFAULT)
-    msgbox(format("{FONT_NARROW}Your new Pokemon waits patiently. The Professor hovers and fusses over it, but it is absolutely focused on you.{FONT_NORMAL}"), MSGBOX_DEFAULT)
+    msgbox(format("{FONT_NARROW}Your new Pokémon waits patiently. The Professor hovers and fusses over it, but it is absolutely focused on you.{FONT_NORMAL}"), MSGBOX_DEFAULT)
 
    msgbox(format(
         "Good heavens...\p"

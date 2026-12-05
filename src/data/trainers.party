@@ -16828,7 +16828,7 @@ Mankey
 Level: 10
 
 Starly
-Level: 11
+Level: 9
 
 === TRAINER_WEIRFORD_GYM_CAL ===
 Name: Cal
@@ -16854,15 +16854,15 @@ Double Battle: No
 AI: Basic Trainer / Try To 2HKO / Ace Pokemon
 
 Lillipup
-Level: 11
+Level: 10
 Ability: Vital Spirit
 
 Machop
-Level: 12
+Level: 11
 Ability: No Guard
 
 Scraggy
-Level: 13
+Level: 11
 Ability: Moxie
 
 === TRAINER_ROUTE3_LASS_SARA  ===

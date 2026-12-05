@@ -254,7 +254,7 @@ Weirford_Forest_MapScripts_BugCatcherSam_TrainerPreBattle::
 
 Weirford_Forest_MapScripts_BugCatcherSam_TrainerPostBattle::
 # 215 "data/maps/Weirford_Forest/scripts.pory"
-	.string "There are bug Pokemon here... I can feel\n"
+	.string "There are bug Pokémon here... I can feel\n"
 	.string "them crawling up my OH SHI-\p"
 	.string "$"
 

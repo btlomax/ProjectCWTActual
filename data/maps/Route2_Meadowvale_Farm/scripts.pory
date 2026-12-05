@@ -155,7 +155,7 @@ text Route2_Meadowvale_Farm_MapScripts_FarmhandGeorge_TrainerDefeated {
 
 text Route2_Meadowvale_Farm_MapScripts_FarmhandGeorge_TrainerPostBattle {
     format(
-        "Farms are so boring, at least there are Pokemon to find."
+        "Farms are so boring, at least there are Pokémon to find."
     )
 }
 

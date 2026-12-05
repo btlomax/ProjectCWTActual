@@ -89,57 +89,70 @@ Weirford_Gym_MapScripts_MiloInteraction::
 # 83 "data/maps/Weirford_Gym/scripts.pory"
 	msgbox Weirford_Gym_MapScripts_MiloInteraction_Text_3, MSGBOX_DEFAULT
 # 97 "data/maps/Weirford_Gym/scripts.pory"
+	applymovement OBJ_EVENT_ID_CAMERA, Movement_CameraReset
+# 98 "data/maps/Weirford_Gym/scripts.pory"
+	waitmovement OBJ_EVENT_ID_CAMERA
+# 99 "data/maps/Weirford_Gym/scripts.pory"
 	special RemoveCameraObject
 	return
 
 
 Weirford_Gym_MapScripts_MiloAfterFirstEntry::
-# 102 "data/maps/Weirford_Gym/scripts.pory"
+# 104 "data/maps/Weirford_Gym/scripts.pory"
 	lock
-# 103 "data/maps/Weirford_Gym/scripts.pory"
-	faceplayer
 # 105 "data/maps/Weirford_Gym/scripts.pory"
+	faceplayer
+# 107 "data/maps/Weirford_Gym/scripts.pory"
 	msgbox Weirford_Gym_MapScripts_MiloAfterFirstEntry_Text_0, MSGBOX_DEFAULT
-# 116 "data/maps/Weirford_Gym/scripts.pory"
+# 118 "data/maps/Weirford_Gym/scripts.pory"
 	release
 	end
 
 
-# 120 "data/maps/Weirford_Gym/scripts.pory"
-Weirford_Gym_PlayerMoveUp:
 # 122 "data/maps/Weirford_Gym/scripts.pory"
-	walk_up
-# 123 "data/maps/Weirford_Gym/scripts.pory"
-	walk_right
-# 123 "data/maps/Weirford_Gym/scripts.pory"
-	walk_right
-# 123 "data/maps/Weirford_Gym/scripts.pory"
-	walk_right
-# 124 "data/maps/Weirford_Gym/scripts.pory"
-	walk_up
+Weirford_Gym_PlayerMoveUp:
 # 124 "data/maps/Weirford_Gym/scripts.pory"
 	walk_up
 # 125 "data/maps/Weirford_Gym/scripts.pory"
+	walk_right
+# 125 "data/maps/Weirford_Gym/scripts.pory"
+	walk_right
+# 125 "data/maps/Weirford_Gym/scripts.pory"
+	walk_right
+# 126 "data/maps/Weirford_Gym/scripts.pory"
+	walk_up
+# 126 "data/maps/Weirford_Gym/scripts.pory"
+	walk_up
+# 127 "data/maps/Weirford_Gym/scripts.pory"
 	step_end
 
-# 128 "data/maps/Weirford_Gym/scripts.pory"
+# 130 "data/maps/Weirford_Gym/scripts.pory"
 Movement_CameraMoveUp:
-# 130 "data/maps/Weirford_Gym/scripts.pory"
-	walk_up
-# 130 "data/maps/Weirford_Gym/scripts.pory"
-	walk_up
-# 131 "data/maps/Weirford_Gym/scripts.pory"
-	walk_right
-# 131 "data/maps/Weirford_Gym/scripts.pory"
-	walk_right
 # 132 "data/maps/Weirford_Gym/scripts.pory"
+	walk_up
+# 132 "data/maps/Weirford_Gym/scripts.pory"
+	walk_up
+# 133 "data/maps/Weirford_Gym/scripts.pory"
+	walk_right
+# 133 "data/maps/Weirford_Gym/scripts.pory"
+	walk_right
+# 134 "data/maps/Weirford_Gym/scripts.pory"
 	step_end
 
-# 135 "data/maps/Weirford_Gym/scripts.pory"
-Movement_MiloFaceDown:
 # 137 "data/maps/Weirford_Gym/scripts.pory"
+Movement_CameraReset:
+# 139 "data/maps/Weirford_Gym/scripts.pory"
+	walk_down
+# 140 "data/maps/Weirford_Gym/scripts.pory"
+	walk_left
+# 141 "data/maps/Weirford_Gym/scripts.pory"
+	step_end
+
+# 144 "data/maps/Weirford_Gym/scripts.pory"
+Movement_MiloFaceDown:
+# 146 "data/maps/Weirford_Gym/scripts.pory"
 	face_down
-# 138 "data/maps/Weirford_Gym/scripts.pory"
+# 147 "data/maps/Weirford_Gym/scripts.pory"
 	step_end
 
 Weirford_Gym_MapScripts_MiloInteraction_Text_0:
@@ -206,7 +219,7 @@ Weirford_Gym_MapScripts_MiloInteraction_Text_3:
 	.string "not, we won't go down easily.$"
 
 Weirford_Gym_MapScripts_MiloAfterFirstEntry_Text_0:
-# 105 "data/maps/Weirford_Gym/scripts.pory"
+# 107 "data/maps/Weirford_Gym/scripts.pory"
 	.string "Dusting off the old arena... I can\n"
 	.string "actually feel the spirit of this place\l"
 	.string "stirring again.\p"

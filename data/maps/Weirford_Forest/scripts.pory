@@ -214,7 +214,7 @@ text Weirford_Forest_MapScripts_BugCatcherSam_TrainerPreBattle {
 
 text Weirford_Forest_MapScripts_BugCatcherSam_TrainerPostBattle {
     format(
-        "There are bug Pokemon here... I can feel them crawling up my OH SHI-\p"
+        "There are bug Pokémon here... I can feel them crawling up my OH SHI-\p"
     )
 }
 

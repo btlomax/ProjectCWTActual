@@ -20,5 +20,5 @@ Alderbrook_Town_MapScripts_PathSign_Text_0:
 
 Alderbrook_Town_MapScripts_LabSign_Text_0:
 # 9 "data/maps/Alderbrook_Town/scripts.pory"
-	.string "Alderbrook Pokemon Research Lab\n"
+	.string "Alderbrook Pokémon Research Lab\n"
 	.string "Professor Larch's Lab$"

@@ -106,7 +106,7 @@ script Weirford_Jonas_House_Interact_QuestReturn_TobySaved
     msgbox(format("You found him! He's safe! He just appeared out of thin air, I...I thought I was seeing things! Please, tell me what happened.\p"
             "...\p"
            "A SHUPPET? It was keeping TOBY trapped in there? What for? No, never mind that...my brother is safe, thanks to you.\p"
-           "Please, take this, it was hidden in the back of TOBY's journal.\p"))
+           "Please, take this, it was hidden in the back of TOBY's journal.\p"), MSGBOX_DEFAULT)
     giveitem(ITEM_CLEANSE_TAG)
     release
 
@@ -126,7 +126,7 @@ script Weirford_Jonas_House_Interact_QuestReturn_TobyLost
                   "{FONT_NARROW}Jonas's hands drop to his sides. Tears spill down his face, but his expression turns entirely blank as recognition dawns on him.{FONT_NORMAL}\p"
                   "You captured it... You caught the thing that took him...but he died, and you're keeping it?\p"
                   "{FONT_NARROW}He backs away slowly, wiping his eyes with a trembling hand.{FONT_NORMAL}\p"
-                  "Just...get out. Please. I never want to see you or that monster again.\p"))
+                  "Just...get out. Please. I never want to see you or that monster again.\p"), MSGBOX_DEFAULT)
     release
 
     setvar(VAR_0x8004, QUEST_THE_HOUSE_IN_THE_WOODS)

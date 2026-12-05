@@ -46,9 +46,9 @@ script PlayerHouse_Inside_Dinner {
     fadescreen(FADE_FROM_BLACK)
 
     msgbox(format("Happy birthday {PLAYER}! Make a wish!\pNow, what have you been up to?"), MSGBOX_DEFAULT)
-    msgbox(format("...\p...\pYou found a what?\p...\p...\pYou found a Pokemon?\pLet me see...\p...\pA surprise gift on your birthday no less.\pHmmmm I wonder..."), MSGBOX_DEFAULT)
+    msgbox(format("...\p...\pYou found a what?\p...\p...\pYou found a Pokémon?\pLet me see...\p...\pA surprise gift on your birthday no less.\pHmmmm I wonder..."), MSGBOX_DEFAULT)
     msgbox(format("...\pI think you should go and see Professor Larch, he's an old friend.\pIf he's not at his lab, he'll be in Westlock Village library, past Route 1."), MSGBOX_DEFAULT)
-    msgbox(format("He'll be able to tell you more about Pokemon.\pBe careful in the tall grass, wild Pokémon are sure to jump out at you!"), MSGBOX_DEFAULT)
+    msgbox(format("He'll be able to tell you more about Pokémon.\pBe careful in the tall grass, wild Pokémon are sure to jump out at you!"), MSGBOX_DEFAULT)
     msgbox(format("Come and see me when you've spoken to the Professor, and please,\pdo be careful dear."), MSGBOX_DEFAULT)
 
     setvar(VAR_ALDERBROOK_TOWN_STATE, 2)
@@ -90,7 +90,7 @@ script PlayerHouse_Inside_Birthday {
             goto(PlayerHouse_Inside_Dinner)
             break
         case 2:
-            msgbox(format("{PLAYER}, go and see Professor Larch in Westlock Village.\pI'm sure he will want to see your new Pokemon!"), MSGBOX_DEFAULT)
+            msgbox(format("{PLAYER}, go and see Professor Larch in Westlock Village.\pI'm sure he will want to see your new Pokémon!"), MSGBOX_DEFAULT)
             break
         case 3:
             goto(PlayerHouse_Inside_GrandmotherAfterPokedex)
@@ -126,7 +126,7 @@ script PlayerHouse_Inside_GrandmotherAfterPokedex {
     "Be careful, {PLAYER}. There are people out"
     "there who mean ill to those who are,"
     "different.\p"
-    "Trust your Pokemon, and trust yourself,"
+    "Trust your Pokémon, and trust yourself,"
     "and I know you will live up to your"
     "potential.\p"
     "You can always come and see me, and tell"
@@ -154,7 +154,7 @@ script PlayerHouse_Inside_GrandmotherAfterPokedex {
     msgbox(format("So it begins again...\p Walk worthy, {PLAYER}.\p"), MSGBOX_DEFAULT)
     msgbox(format(
            "You can always come home if you need to."
-           "I'd be happy to see you and your Pokemon!\p"), MSGBOX_DEFAULT)
+           "I'd be happy to see you and your Pokémon!\p"), MSGBOX_DEFAULT)
 
     setvar(VAR_ALDERBROOK_TOWN_STATE, 4)
 

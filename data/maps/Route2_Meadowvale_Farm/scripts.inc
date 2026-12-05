@@ -182,7 +182,7 @@ Route2_Meadowvale_Farm_MapScripts_FarmhandGeorge_TrainerDefeated::
 Route2_Meadowvale_Farm_MapScripts_FarmhandGeorge_TrainerPostBattle::
 # 156 "data/maps/Route2_Meadowvale_Farm/scripts.pory"
 	.string "Farms are so boring, at least there are\n"
-	.string "Pokemon to find.$"
+	.string "Pokémon to find.$"
 
 Route2_Meadowvale_Farm_MapScripts_FarmhandJenny_TrainerPreBattle::
 # 162 "data/maps/Route2_Meadowvale_Farm/scripts.pory"

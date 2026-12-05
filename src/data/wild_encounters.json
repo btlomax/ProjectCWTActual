@@ -14988,38 +14988,28 @@
         {
           "map": "MAP_ROUTE1_WILLBEND_CANAL",
           "base_label": "gRoute1_WillbendCanal",
-          "land_mons_6": {
-            "encounter_rate": 18,
+          "land_mons_4": {
+            "encounter_rate": 22,
             "mons": [
               {
-                "min_level": 3,
+                "min_level": 5,
                 "max_level": 5,
                 "species": "SPECIES_ROOKIDEE"
               },
               {
-                "min_level": 3,
-                "max_level": 5,
-                "species": "SPECIES_ZIGZAGOON"
-              },
-              {
-                "min_level": 3,
+                "min_level": 5,
                 "max_level": 5,
                 "species": "SPECIES_POOCHYENA"
               },
               {
-                "min_level": 3,
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_ZIGZAGOON"
+              },
+              {
+                "min_level": 5,
                 "max_level": 5,
                 "species": "SPECIES_GROWLITHE"
-              },
-              {
-                "min_level": 3,
-                "max_level": 5,
-                "species": "SPECIES_FLABEBE"
-              },
-              {
-                "min_level": 3,
-                "max_level": 5,
-                "species": "SPECIES_RALTS"
               }
             ]
           }
@@ -15031,52 +15021,13 @@
         {
           "map": "MAP_ROUTE2_MEADOWVALE_FARM",
           "base_label": "gRoute2_Meadowvale_Farm",
-          "land_mons_6": {
-            "encounter_rate": 18,
-            "mons": [
-              {
-                "min_level": 4,
-                "max_level": 6,
-                "species": "SPECIES_POOCHYENA"
-              },
-              {
-                "min_level": 4,
-                "max_level": 6,
-                "species": "SPECIES_ROOKIDEE"
-              },
-              {
-                "min_level": 4,
-                "max_level": 6,
-                "species": "SPECIES_STARLY"
-              },
-              {
-                "min_level": 4,
-                "max_level": 6,
-                "species": "SPECIES_MANKEY"
-              },
-              {
-                "min_level": 4,
-                "max_level": 6,
-                "species": "SPECIES_SHINX"
-              },
-              {
-                "min_level": 4,
-                "max_level": 6,
-                "species": "SPECIES_LILLIPUP"
-              }
-            ]
-          }
-        },
-        {
-          "map": "MAP_WEIRFORD_FOREST",
-          "base_label": "gWeirford_Forest",
-          "land_mons_8": {
-            "encounter_rate": 20,
+          "land_mons_4": {
+            "encounter_rate": 22,
             "mons": [
               {
                 "min_level": 5,
                 "max_level": 5,
-                "species": "SPECIES_WURMPLE"
+                "species": "SPECIES_ROOKIDEE"
               },
               {
                 "min_level": 5,
@@ -15086,12 +15037,26 @@
               {
                 "min_level": 5,
                 "max_level": 5,
-                "species": "SPECIES_ZIGZAGOON"
+                "species": "SPECIES_MANKEY"
               },
               {
                 "min_level": 5,
                 "max_level": 5,
-                "species": "SPECIES_CASCOON"
+                "species": "SPECIES_SHINX"
+              }
+            ]
+          }
+        },
+        {
+          "map": "MAP_WEIRFORD_FOREST",
+          "base_label": "gWeirford_Forest",
+          "land_mons_6": {
+            "encounter_rate": 18,
+            "mons": [
+              {
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_WURMPLE"
               },
               {
                 "min_level": 5,
@@ -15101,17 +15066,22 @@
               {
                 "min_level": 5,
                 "max_level": 5,
-                "species": "SPECIES_SILCOON"
+                "species": "SPECIES_ODDISH"
               },
               {
                 "min_level": 5,
                 "max_level": 5,
-                "species": "SPECIES_SCRAGGY"
+                "species": "SPECIES_KRICKETOT"
               },
               {
                 "min_level": 5,
                 "max_level": 5,
-                "species": "SPECIES_ABRA"
+                "species": "SPECIES_MANKEY"
+              },
+              {
+                "min_level": 5,
+                "max_level": 5,
+                "species": "SPECIES_RALTS"
               }
             ]
           }

@@ -1,4 +1,13 @@
-mapscripts Weirford_PC_MapScripts {}
+mapscripts Weirford_PC_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION: Weirford_PC_MapScripts_OnTransition
+    MAP_SCRIPT_ON_RESUME: CableClub_OnResume
+}
+
+script Weirford_PC_MapScripts_OnTransition
+{
+    setrespawn(HEAL_LOCATION_WEIRFORD_PC)
+    end
+}
 
 script Weirford_PokeCentre_EventScript_Nurse
 {

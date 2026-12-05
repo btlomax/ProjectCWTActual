@@ -120,7 +120,7 @@ Route3_Actual_MapScript_RiverMan_Text_1:
 
 Route3_Actual_MapScript_RiverMan_Text_2:
 # 63 "data/maps/Route3_Actual/scripts.pory"
-	.string "Your loved ones, your Pokemon, all are\n"
+	.string "Your loved ones, your Pokémon, all are\n"
 	.string "fleeting.$"
 
 Route3_Actual_MapScripts_HikerBlock_Text_0:

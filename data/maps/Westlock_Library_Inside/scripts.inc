@@ -306,7 +306,7 @@ Westlock_Library_Inside_EventScripts_MeetProfLarch_Text_9:
 
 Westlock_Library_Inside_EventScripts_MeetProfLarch_Text_10:
 # 93 "data/maps/Westlock_Library_Inside/scripts.pory"
-	.string "{FONT_NARROW}Your new Pokemon waits patiently. The\n"
+	.string "{FONT_NARROW}Your new Pokémon waits patiently. The\n"
 	.string "Professor hovers and fusses over it,\l"
 	.string "but it is absolutely focused on you.{FONT_NORMAL}$"
 

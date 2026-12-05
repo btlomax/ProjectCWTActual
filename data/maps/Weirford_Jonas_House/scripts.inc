@@ -138,7 +138,7 @@ Weirford_Jonas_House_Interact_QuestReturn_TobySaved::
 # 105 "data/maps/Weirford_Jonas_House/scripts.pory"
 	lock
 # 106 "data/maps/Weirford_Jonas_House/scripts.pory"
-	msgbox Weirford_Jonas_House_Interact_QuestReturn_TobySaved_Text_0
+	msgbox Weirford_Jonas_House_Interact_QuestReturn_TobySaved_Text_0, MSGBOX_DEFAULT
 # 110 "data/maps/Weirford_Jonas_House/scripts.pory"
 	giveitem ITEM_CLEANSE_TAG
 # 111 "data/maps/Weirford_Jonas_House/scripts.pory"
@@ -152,7 +152,7 @@ Weirford_Jonas_House_Interact_QuestReturn_TobySaved::
 
 Weirford_Jonas_House_Interact_QuestReturn_TobyLost::
 # 121 "data/maps/Weirford_Jonas_House/scripts.pory"
-	msgbox Weirford_Jonas_House_Interact_QuestReturn_TobyLost_Text_0
+	msgbox Weirford_Jonas_House_Interact_QuestReturn_TobyLost_Text_0, MSGBOX_DEFAULT
 # 130 "data/maps/Weirford_Jonas_House/scripts.pory"
 	release
 # 132 "data/maps/Weirford_Jonas_House/scripts.pory"

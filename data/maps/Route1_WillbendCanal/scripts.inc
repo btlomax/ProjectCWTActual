@@ -649,7 +649,7 @@ Route1_EventScript_Catch_Pokemon_Tutorial_Text_7:
 Route1_EventScript_Catch_Pokemon_Tutorial_Text_8:
 # 195 "data/maps/Route1_WillbendCanal/scripts.pory"
 	.string "Come to my house on this route after\n"
-	.string "you've caught 15 Pokemon, I'll have a\l"
+	.string "you've caught 15 Pokémon, I'll have a\l"
 	.string "gift ready for you.\p"
 	.string "$"
 
@@ -659,4 +659,4 @@ Route1_WillbendCanal_MapScripts_PathSign_Text_0:
 
 Route1_WillbendCanal_MapScripts_TutorSign_Text_0:
 # 217 "data/maps/Route1_WillbendCanal/scripts.pory"
-	.string "Free Pokemon! <-- Inside$"
+	.string "Free Pokémon! <-- Inside$"

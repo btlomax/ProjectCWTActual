@@ -192,7 +192,7 @@ script Route1_EventScript_Catch_Pokemon_Tutorial{
     }
    
     msgbox(format("Some Pokémon are hard to find, but they are out there!\pListen out for the cries of wild POKéMON, you never know what you might find!"), MSGBOX_DEFAULT)
-    msgbox(format("Come to my house on this route after you've caught 15 Pokemon, I'll have a gift ready for you.\p"), MSGBOX_DEFAULT)
+    msgbox(format("Come to my house on this route after you've caught 15 Pokémon, I'll have a gift ready for you.\p"), MSGBOX_DEFAULT)
     setvar(VAR_0x8004, QUEST_TUTOR_CATCH)
     special(Quest_Add)
 
@@ -214,7 +214,7 @@ script Route1_WillbendCanal_MapScripts_PathSign {
 }
 
 script Route1_WillbendCanal_MapScripts_TutorSign {
-    msgbox(format("Free Pokemon! <-- Inside"), MSGBOX_SIGN)
+    msgbox(format("Free Pokémon! <-- Inside"), MSGBOX_SIGN)
     end
 }
 #region Movement Data

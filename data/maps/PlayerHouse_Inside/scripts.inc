@@ -261,7 +261,7 @@ PlayerHouse_Inside_Dinner_Text_2:
 	.string "You found a what?\p"
 	.string "...\p"
 	.string "...\p"
-	.string "You found a Pokemon?\p"
+	.string "You found a Pokémon?\p"
 	.string "Let me see...\p"
 	.string "...\p"
 	.string "A surprise gift on your birthday no\n"
@@ -279,7 +279,7 @@ PlayerHouse_Inside_Dinner_Text_3:
 PlayerHouse_Inside_Dinner_Text_4:
 # 51 "data/maps/PlayerHouse_Inside/scripts.pory"
 	.string "He'll be able to tell you more about\n"
-	.string "Pokemon.\p"
+	.string "Pokémon.\p"
 	.string "Be careful in the tall grass, wild\n"
 	.string "Pokémon are sure to jump out at you!$"
 
@@ -306,7 +306,7 @@ PlayerHouse_Inside_Birthday_Text_1:
 	.string "{PLAYER}, go and see Professor Larch in\n"
 	.string "Westlock Village.\p"
 	.string "I'm sure he will want to see your new\n"
-	.string "Pokemon!$"
+	.string "Pokémon!$"
 
 PlayerHouse_Inside_GrandmotherAfterPokedex_Text_0:
 # 106 "data/maps/PlayerHouse_Inside/scripts.pory"
@@ -346,7 +346,7 @@ PlayerHouse_Inside_GrandmotherAfterPokedex_Text_2:
 	.string "Be careful, {PLAYER}. There are people\n"
 	.string "out there who mean ill to those who are,\l"
 	.string "different.\p"
-	.string "Trust your Pokemon, and trust yourself,\n"
+	.string "Trust your Pokémon, and trust yourself,\n"
 	.string "and I know you will live up to your\l"
 	.string "potential.\p"
 	.string "You can always come and see me, and tell\n"
@@ -407,7 +407,7 @@ PlayerHouse_Inside_GrandmotherAfterPokedex_Text_11:
 # 156 "data/maps/PlayerHouse_Inside/scripts.pory"
 	.string "You can always come home if you need\n"
 	.string "to. I'd be happy to see you and your\l"
-	.string "Pokemon!\p"
+	.string "Pokémon!\p"
 	.string "$"
 
 PlayerHouse_Inside_GrandmotherOfferRest_Text_0:

@@ -60,7 +60,7 @@ script Route3_Actual_MapScript_RiverMan {
         setflag(FLAG_ROUTE3_RECEIVED_SOOTHE_BELL)
     }
 
-    msgbox(format("Your loved ones, your Pokemon, all are fleeting."))
+    msgbox(format("Your loved ones, your Pokémon, all are fleeting."))
     release
     end
 }

@@ -6,6 +6,6 @@ script Alderbrook_Town_MapScripts_PathSign {
 }
 
 script Alderbrook_Town_MapScripts_LabSign {
-    msgbox(format("Alderbrook Pokemon Research Lab Professor Larch's Lab"), MSGBOX_SIGN)
+    msgbox(format("Alderbrook Pokémon Research Lab Professor Larch's Lab"), MSGBOX_SIGN)
     end
 }
