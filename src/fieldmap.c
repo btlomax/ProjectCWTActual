@@ -54,25 +54,26 @@ static inline u16 GetBorderBlockAt(int x, int y)
 {
     const struct MapLayout *mapLayout = gMapHeader.mapLayout;
 
-    if (mapLayout->isFrlg)
+    s32 xprime;
+    s32 yprime;
+
+    if (mapLayout->borderWidth == 0 || mapLayout->borderHeight == 0)
     {
-        s32 xprime;
-        s32 yprime;
-
-        xprime = x - MAP_OFFSET;
-        xprime += 8 * mapLayout->borderWidth;
-        xprime %= mapLayout->borderWidth;
-
-        yprime = y - MAP_OFFSET;
-        yprime += 8 * mapLayout->borderHeight;
-        yprime %= mapLayout->borderHeight;
-
-        return mapLayout->border[xprime + yprime * mapLayout->borderWidth] | MAPGRID_COLLISION_MASK;
+        xprime = (x + 1) & 1;
+        yprime = (y + 1) & 1;
+        return mapLayout->border[xprime + yprime * 2] | MAPGRID_IMPASSABLE;
     }
 
-    int i = (x + 1) & 1;
-    i += ((y + 1) & 1) * 2;
-    return gMapHeader.mapLayout->border[i] | MAPGRID_IMPASSABLE;
+    xprime = x - MAP_OFFSET;
+    xprime += 8 * mapLayout->borderWidth;
+    xprime %= mapLayout->borderWidth;
+
+    yprime = y - MAP_OFFSET;
+    yprime += 8 * mapLayout->borderHeight;
+    yprime %= mapLayout->borderHeight;
+
+    return mapLayout->border[xprime + yprime * mapLayout->borderWidth]
+        | (mapLayout->isFrlg ? MAPGRID_COLLISION_MASK : MAPGRID_IMPASSABLE);
 }
 
 #define AreCoordsWithinMapGridBounds(x, y) (x >= 0 && x < gBackupMapLayout.width && y >= 0 && y < gBackupMapLayout.height)

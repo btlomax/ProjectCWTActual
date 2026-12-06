@@ -25,7 +25,7 @@
     },
     {
       "map": "MAP_ROUTE4_MOUNTAIN_PASS",
-      "offset": 0,
+      "offset": -5,
       "direction": "left"
     }
   ],

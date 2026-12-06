@@ -16863,7 +16863,6 @@ Ability: No Guard
 
 Scraggy
 Level: 11
-Ability: Moxie
 
 === TRAINER_ROUTE3_LASS_SARA  ===
 Name: SARA
@@ -16943,7 +16942,7 @@ Level: 5
 === TRAINER_ROUTE2_MEADOWVALE_JENNY ===
 Name: JENNY
 Class: Farmhand
-Pic: Tuber F
+Pic: Schoolkid F
 Gender: Female
 Music: Girl
 Double Battle: No
