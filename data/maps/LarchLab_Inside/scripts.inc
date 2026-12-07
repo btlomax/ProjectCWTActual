@@ -63,7 +63,13 @@ LarchLab_Inside_MapScripts_ProfessorLarch::
 	msgbox LarchLab_Inside_MapScripts_ProfessorLarch_Text_0
 # 70 "data/maps/LarchLab_Inside/scripts.pory"
 	setvar VAR_ALDERBROOK_TOWN_STATE, 3
+# 71 "data/maps/LarchLab_Inside/scripts.pory"
+	setvar VAR_0x8004, QUEST_A_NEW_BEGINNING
 # 72 "data/maps/LarchLab_Inside/scripts.pory"
+	setvar VAR_0x8005, QUEST_A_NEW_BEGINNING_STAGE_TALK_TO_RHONA
+# 73 "data/maps/LarchLab_Inside/scripts.pory"
+	special Quest_SetStage
+# 76 "data/maps/LarchLab_Inside/scripts.pory"
 	release
 	end
 
@@ -76,38 +82,38 @@ LarchLab_Inside_MapScripts_ProfessorLarch_2:
 
 
 LarchLab_Inside_MapScripts_WallNote::
-# 77 "data/maps/LarchLab_Inside/scripts.pory"
+# 81 "data/maps/LarchLab_Inside/scripts.pory"
 	msgbox LarchLab_Inside_MapScripts_WallNote_Text_0, MSGBOX_SIGN
 	end
 
 
 LarchLab_Inside_MapScripts_ProfessorAide::
-# 82 "data/maps/LarchLab_Inside/scripts.pory"
+# 86 "data/maps/LarchLab_Inside/scripts.pory"
 	lock
-# 83 "data/maps/LarchLab_Inside/scripts.pory"
+# 87 "data/maps/LarchLab_Inside/scripts.pory"
 	faceplayer
-# 85 "data/maps/LarchLab_Inside/scripts.pory"
+# 89 "data/maps/LarchLab_Inside/scripts.pory"
 	compare VAR_WESTLOCK_LIBRARY_STATE, 0
 	goto_if_eq LarchLab_Inside_MapScripts_ProfessorAide_2
-# 99 "data/maps/LarchLab_Inside/scripts.pory"
+# 103 "data/maps/LarchLab_Inside/scripts.pory"
 	msgbox LarchLab_Inside_MapScripts_ProfessorAide_Text_3, MSGBOX_DEFAULT
 LarchLab_Inside_MapScripts_ProfessorAide_1:
-# 107 "data/maps/LarchLab_Inside/scripts.pory"
+# 111 "data/maps/LarchLab_Inside/scripts.pory"
 	release
 	end
 
 LarchLab_Inside_MapScripts_ProfessorAide_2:
-# 87 "data/maps/LarchLab_Inside/scripts.pory"
+# 91 "data/maps/LarchLab_Inside/scripts.pory"
 	msgbox LarchLab_Inside_MapScripts_ProfessorAide_Text_0, MSGBOX_YESNO
-# 88 "data/maps/LarchLab_Inside/scripts.pory"
+# 92 "data/maps/LarchLab_Inside/scripts.pory"
 	compare VAR_RESULT, YES
 	goto_if_eq LarchLab_Inside_MapScripts_ProfessorAide_5
-# 94 "data/maps/LarchLab_Inside/scripts.pory"
+# 98 "data/maps/LarchLab_Inside/scripts.pory"
 	msgbox LarchLab_Inside_MapScripts_ProfessorAide_Text_2, MSGBOX_DEFAULT
 	goto LarchLab_Inside_MapScripts_ProfessorAide_1
 
 LarchLab_Inside_MapScripts_ProfessorAide_5:
-# 90 "data/maps/LarchLab_Inside/scripts.pory"
+# 94 "data/maps/LarchLab_Inside/scripts.pory"
 	msgbox LarchLab_Inside_MapScripts_ProfessorAide_Text_1, MSGBOX_DEFAULT
 	goto LarchLab_Inside_MapScripts_ProfessorAide_1
 
@@ -193,27 +199,27 @@ LarchLab_Inside_MapScripts_ProfessorLarch_Text_10:
 	.string "$"
 
 LarchLab_Inside_MapScripts_WallNote_Text_0:
-# 77 "data/maps/LarchLab_Inside/scripts.pory"
+# 81 "data/maps/LarchLab_Inside/scripts.pory"
 	.string "Gone to Westlock Village - AOPL$"
 
 LarchLab_Inside_MapScripts_ProfessorAide_Text_0:
-# 87 "data/maps/LarchLab_Inside/scripts.pory"
+# 91 "data/maps/LarchLab_Inside/scripts.pory"
 	.string "Are you looking for the Professor?$"
 
 LarchLab_Inside_MapScripts_ProfessorAide_Text_1:
-# 90 "data/maps/LarchLab_Inside/scripts.pory"
+# 94 "data/maps/LarchLab_Inside/scripts.pory"
 	.string "I'm afraid he's not here right now.\p"
 	.string "He has been acting a bit strange\n"
 	.string "recently... I'm not sure when he'll be\l"
 	.string "back.$"
 
 LarchLab_Inside_MapScripts_ProfessorAide_Text_2:
-# 94 "data/maps/LarchLab_Inside/scripts.pory"
+# 98 "data/maps/LarchLab_Inside/scripts.pory"
 	.string "Ah, well enjoy your visit to the lab\n"
 	.string "then!$"
 
 LarchLab_Inside_MapScripts_ProfessorAide_Text_3:
-# 100 "data/maps/LarchLab_Inside/scripts.pory"
+# 104 "data/maps/LarchLab_Inside/scripts.pory"
 	.string "Hello, I'm the Professor's aide!\p"
 	.string "I mostly help with research, but he has\n"
 	.string "been sending me on a lot of errands\l"

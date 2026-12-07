@@ -7,6 +7,8 @@ static const u8 sText_ANewBeginningTalkToLarchLocation[] = _("WESTLOCK VILLAGE")
 static const u8 sText_ANewBeginningTalkToLarchDetail[] = _("Speak with Professor Larch");
 static const u8 sText_ANewBeginningLarchPokedexLocation[] = _("ALDERBROOK TOWN");
 static const u8 sText_ANewBeginningLarchPokedexDetail[] = _("Meet with Professor Larch at his laboratory");
+static const u8 sText_ANewBeginningTalkToRhonaLocation[] = _("ALDERBROOK TOWN");
+static const u8 sText_ANewBeginningTalkToRhonaDetail[] = _("Speak with your grandmother");
 static const u8 sText_ANewBeginningBeatWeirfordGymLocation[] = _("WEIRFORD TOWN");
 static const u8 sText_ANewBeginningBeatWeirfordGymDetail[] = _("Defeat the Weirford Gym Leader");
 static const u8 sText_ANewBeginningWeirfordConventLocation[] = _("WEIRFORD CONVENT");
@@ -36,6 +38,13 @@ static const struct QuestStageDefinition sQuestANewBeginningStages[] =
     {
         .objective = sText_ANewBeginningLarchPokedexDetail,
         .location = sText_ANewBeginningLarchPokedexLocation,
+        .objectiveType = QUEST_OBJECTIVE_NONE,
+        .target = 0,
+    },
+    [QUEST_A_NEW_BEGINNING_STAGE_TALK_TO_RHONA] =
+    {
+        .objective = sText_ANewBeginningTalkToRhonaDetail,
+        .location = sText_ANewBeginningTalkToRhonaLocation,
         .objectiveType = QUEST_OBJECTIVE_NONE,
         .target = 0,
     },

@@ -497,6 +497,25 @@ static bool8 AreWildEncountersLockedInWeirfordHouse(void)
     }
 }
 
+static bool8 IsWeirfordHouseEncounterMap(void)
+{
+    if (VarGet(VAR_WEIRFORD_HOUSE_STATE) < 4
+     || gSaveBlock1Ptr->location.mapGroup != MAP_GROUP(MAP_WEIRFORD_HOUSE))
+    {
+        return FALSE;
+    }
+
+    switch (gSaveBlock1Ptr->location.mapNum)
+    {
+    case MAP_NUM(MAP_WEIRFORD_HOUSE):
+    case MAP_NUM(MAP_WEIRFORD_HOUSE_UPSTAIRS):
+    case MAP_NUM(MAP_WEIRFORD_HOUSE_BASEMENT):
+        return TRUE;
+    default:
+        return FALSE;
+    }
+}
+
 const struct WildPokemonInfo *GetMapLandWildMonInfo(u32 headerId, enum TimeOfDay timeOfDay)
 {
     const struct WildEncounterTypes *encounters = &gWildMonHeaders[headerId].encounterTypes[timeOfDay];
@@ -922,7 +941,8 @@ bool8 StandardWildEncounter(u16 curMetatileBehavior, u16 prevMetatileBehavior)
     }
     else
     {
-        if (MetatileBehavior_IsLandWildEncounter(curMetatileBehavior) == TRUE)
+        if (MetatileBehavior_IsLandWildEncounter(curMetatileBehavior) == TRUE
+         || IsWeirfordHouseEncounterMap())
         {
             timeOfDay = GetTimeOfDayForEncounters(headerId, WILD_AREA_LAND);
             landArea = GetMapLandWildMonArea(headerId, timeOfDay);

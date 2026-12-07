@@ -128,7 +128,7 @@ Route3_Actual_MapScripts_HikerBlock_Text_0:
 	.string "There's been a landslide ahead on the\n"
 	.string "mountain pass, we're clearing it but it\l"
 	.string "will be some time before the route is\l"
-	.string "clear.\p"
+	.string "open again.\p"
 	.string "$"
 
 Route3_Actual_SouthWest_Sign_Text_0:

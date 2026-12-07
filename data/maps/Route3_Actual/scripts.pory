@@ -69,7 +69,7 @@ script Route3_Actual_MapScripts_HikerBlock
 {
     lock
     faceplayer
-    msgbox(format("There's been a landslide ahead on the mountain pass, we're clearing it but it will be some time before the route is clear.\p"), MSGBOX_DEFAULT)
+    msgbox(format("There's been a landslide ahead on the mountain pass, we're clearing it but it will be some time before the route is open again.\p"), MSGBOX_DEFAULT)
     release
     end
 }

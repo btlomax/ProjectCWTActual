@@ -65,7 +65,7 @@ script Weirford_Jonas_House_Interact_StartQuest
         msgbox(format("Thank you! You've a kind heart. OK, here we go..."), MSGBOX_DEFAULT)
         msgbox(format("My little brother, Toby, vanished two years ago after going into Weirford Forest. The whole town joined the search, but after weeks of nothing... everyone just gave up.\p"
                   "Then came the storm last night. I don't know where it came from, but Toby's journal was on the floor outside when I got home today...\p"
-                  "Toby wrote about losing his favorite doll, he dropped it in the old stone basin and it was washed away... and how right after, something began stalking him..\p"
+                  "Toby wrote about losing his favorite doll, he dropped it in the old stone well and it was washed away... and how right after, something began stalking him..\p"
                   "A Pokémon. He said it was watching him every night through the window...\p"
                   "The last entry just says, 'Itsinthehouseitsinthehouseitsinthehouse'\p"
                   "{FONT_NARROW}choked sobs{FONT_NORMAL}\p"
