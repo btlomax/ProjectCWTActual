@@ -81,15 +81,7 @@
       "flag": "FLAG_HIDE_ROUTE1_TUTOR"
     }
   ],
-  "warp_events": [
-    {
-      "x": 14,
-      "y": 3,
-      "elevation": 0,
-      "dest_map": "MAP_POKEMON_TUTOR_INSIDE",
-      "dest_warp_id": "0"
-    }
-  ],
+  "warp_events": [],
   "coord_events": [
     {
       "type": "trigger",

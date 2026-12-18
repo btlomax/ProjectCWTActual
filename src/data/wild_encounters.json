@@ -15205,6 +15205,35 @@
               }
             ]
           }
+        },
+        {
+          "map": "MAP_ROUTE4_MOUNTAIN_PASS",
+          "base_label": "gRoute4_MountainPass",
+          "land_mons_4": {
+            "encounter_rate": 25,
+            "mons": [
+              {
+                "min_level": 8,
+                "max_level": 12,
+                "species": "SPECIES_GEODUDE"
+              },
+              {
+                "min_level": 8,
+                "max_level": 12,
+                "species": "SPECIES_MACHOP"
+              },
+              {
+                "min_level": 10,
+                "max_level": 10,
+                "species": "SPECIES_NOSEPASS"
+              },
+              {
+                "min_level": 8,
+                "max_level": 12,
+                "species": "SPECIES_ARON"
+              }
+            ]
+          }
         }
       ]
     },
