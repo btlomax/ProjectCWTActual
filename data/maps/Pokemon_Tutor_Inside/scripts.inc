@@ -136,11 +136,11 @@ Pokemon_Tutor_Inside_MapScripts_Check_Pokemon_Caught::
 # 91 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
 	specialvar VAR_0x800B, Quest_GetStage
 # 92 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
-	compare VAR_0x800B, QUEST_TUTOR_CATCH_STAGE_RETURN_15
+	compare VAR_0x800B, QUEST_TUTOR_CATCH_STAGE_RETURN_25
 	goto_if_eq Pokemon_Tutor_Inside_MapScripts_Check_Pokemon_Caught_5
 Pokemon_Tutor_Inside_MapScripts_Check_Pokemon_Caught_4:
 # 95 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
-	compare VAR_0x800B, QUEST_TUTOR_CATCH_STAGE_RETURN_35
+	compare VAR_0x800B, QUEST_TUTOR_CATCH_STAGE_RETURN_45
 	goto_if_eq Pokemon_Tutor_Inside_MapScripts_Check_Pokemon_Caught_8
 Pokemon_Tutor_Inside_MapScripts_Check_Pokemon_Caught_7:
 # 98 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
@@ -158,55 +158,55 @@ Pokemon_Tutor_Inside_MapScripts_Check_Pokemon_Caught_2:
 
 Pokemon_Tutor_Inside_MapScripts_Check_Pokemon_Caught_5:
 # 93 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
-	goto Pokemon_Tutor_Inside_Script_HandleQuestReturn15
+	goto Pokemon_Tutor_Inside_Script_HandleQuestReturn25
 	goto Pokemon_Tutor_Inside_MapScripts_Check_Pokemon_Caught_4
 
 Pokemon_Tutor_Inside_MapScripts_Check_Pokemon_Caught_8:
 # 96 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
-	goto Pokemon_Tutor_Inside_Script_HandleQuestReturn35
+	goto Pokemon_Tutor_Inside_Script_HandleQuestReturn45
 	goto Pokemon_Tutor_Inside_MapScripts_Check_Pokemon_Caught_7
 
 
-Pokemon_Tutor_Inside_Script_HandleQuestReturn15::
+Pokemon_Tutor_Inside_Script_HandleQuestReturn25::
 # 105 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
 	call Pokemon_Tutor_Inside_Script_CheckRewardTiers
 # 106 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
-	goto_if_set FLAG_RECEIVED_TUTOR_REWARD_15, Pokemon_Tutor_Inside_Script_HandleQuestReturn15_2
-Pokemon_Tutor_Inside_Script_HandleQuestReturn15_1:
+	goto_if_set FLAG_RECEIVED_TUTOR_REWARD_15, Pokemon_Tutor_Inside_Script_HandleQuestReturn25_2
+Pokemon_Tutor_Inside_Script_HandleQuestReturn25_1:
 # 112 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
 	release
 	end
 
-Pokemon_Tutor_Inside_Script_HandleQuestReturn15_2:
+Pokemon_Tutor_Inside_Script_HandleQuestReturn25_2:
 # 107 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
 	setvar VAR_0x8004, QUEST_TUTOR_CATCH
 # 108 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
-	setvar VAR_0x8005, QUEST_TUTOR_CATCH_STAGE_CATCH_35
+	setvar VAR_0x8005, QUEST_TUTOR_CATCH_STAGE_CATCH_45
 # 109 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
 	special Quest_SetStage
 # 110 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
-	msgbox Pokemon_Tutor_Inside_Script_HandleQuestReturn15_Text_0, MSGBOX_DEFAULT
-	goto Pokemon_Tutor_Inside_Script_HandleQuestReturn15_1
+	msgbox Pokemon_Tutor_Inside_Script_HandleQuestReturn25_Text_0, MSGBOX_DEFAULT
+	goto Pokemon_Tutor_Inside_Script_HandleQuestReturn25_1
 
 
-Pokemon_Tutor_Inside_Script_HandleQuestReturn35::
+Pokemon_Tutor_Inside_Script_HandleQuestReturn45::
 # 117 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
 	call Pokemon_Tutor_Inside_Script_CheckRewardTiers
 # 118 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
-	goto_if_set FLAG_RECEIVED_TUTOR_REWARD_35, Pokemon_Tutor_Inside_Script_HandleQuestReturn35_2
-Pokemon_Tutor_Inside_Script_HandleQuestReturn35_1:
+	goto_if_set FLAG_RECEIVED_TUTOR_REWARD_35, Pokemon_Tutor_Inside_Script_HandleQuestReturn45_2
+Pokemon_Tutor_Inside_Script_HandleQuestReturn45_1:
 # 123 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
 	release
 	end
 
-Pokemon_Tutor_Inside_Script_HandleQuestReturn35_2:
+Pokemon_Tutor_Inside_Script_HandleQuestReturn45_2:
 # 119 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
 	setvar VAR_0x8004, QUEST_TUTOR_CATCH
 # 120 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
 	special Quest_Complete
 # 121 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
-	msgbox Pokemon_Tutor_Inside_Script_HandleQuestReturn35_Text_0, MSGBOX_DEFAULT
-	goto Pokemon_Tutor_Inside_Script_HandleQuestReturn35_1
+	msgbox Pokemon_Tutor_Inside_Script_HandleQuestReturn45_Text_0, MSGBOX_DEFAULT
+	goto Pokemon_Tutor_Inside_Script_HandleQuestReturn45_1
 
 
 Pokemon_Tutor_Inside_Script_CheckRewardTiers::
@@ -228,7 +228,7 @@ Pokemon_Tutor_Inside_Script_CheckRewardTiers::
 
 Pokemon_Tutor_Inside_Script_CheckRewardTiers_2:
 # 129 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
-	compare VAR_0x8009, 15
+	compare VAR_0x8009, 25
 	goto_if_ge Pokemon_Tutor_Inside_Script_CheckRewardTiers_8
 # 136 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
 	msgbox Pokemon_Tutor_Inside_Script_CheckRewardTiers_Text_1, MSGBOX_DEFAULT
@@ -237,7 +237,7 @@ Pokemon_Tutor_Inside_Script_CheckRewardTiers_7:
 
 Pokemon_Tutor_Inside_Script_CheckRewardTiers_5:
 # 142 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
-	compare VAR_0x8009, 35
+	compare VAR_0x8009, 45
 	goto_if_ge Pokemon_Tutor_Inside_Script_CheckRewardTiers_15
 # 149 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
 	msgbox Pokemon_Tutor_Inside_Script_CheckRewardTiers_Text_3, MSGBOX_DEFAULT
@@ -431,33 +431,33 @@ Pokemon_Tutor_Inside_MapScripts_Check_Pokemon_Caught_Text_2:
 	.string "and caught {STR_VAR_2} Pokémon!\p"
 	.string "$"
 
-Pokemon_Tutor_Inside_Script_HandleQuestReturn15_Text_0:
+Pokemon_Tutor_Inside_Script_HandleQuestReturn25_Text_0:
 # 110 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
-	.string "Your next challenge is to catch 35\n"
+	.string "Your next challenge is to catch 45\n"
 	.string "Pokémon. Keep it up!$"
 
-Pokemon_Tutor_Inside_Script_HandleQuestReturn35_Text_0:
+Pokemon_Tutor_Inside_Script_HandleQuestReturn45_Text_0:
 # 121 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
 	.string "You've completed my challenges for now.\n"
 	.string "Come back when I have another for you!$"
 
 Pokemon_Tutor_Inside_Script_CheckRewardTiers_Text_0:
 # 130 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
-	.string "Wonderful! You've caught 15 Pokémon!$"
+	.string "Wonderful! You've caught 25 Pokémon!$"
 
 Pokemon_Tutor_Inside_Script_CheckRewardTiers_Text_1:
 # 136 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
-	.string "Your first goal is to catch 15 Pokémon.\n"
+	.string "Your first goal is to catch 25 Pokémon.\n"
 	.string "Come back when you've caught a few\l"
 	.string "more!$"
 
 Pokemon_Tutor_Inside_Script_CheckRewardTiers_Text_2:
 # 143 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
-	.string "Wow! You've caught 35 Pokémon!$"
+	.string "Wow! You've caught 45 Pokémon!$"
 
 Pokemon_Tutor_Inside_Script_CheckRewardTiers_Text_3:
 # 149 "data/maps/Pokemon_Tutor_Inside/scripts.pory"
-	.string "Your next goal is to catch 35 Pokémon.\n"
+	.string "Your next goal is to catch 45 Pokémon.\n"
 	.string "Come back when you've caught a few\l"
 	.string "more!$"
 

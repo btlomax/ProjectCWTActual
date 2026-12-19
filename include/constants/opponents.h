@@ -870,13 +870,17 @@
 #define TRAINER_WEIRFORDFOREST_CORPO_ERIC 862
 #define TRAINER_WEIRFORDFOREST_ACOLYTE_LIN 863
 #define TRAINER_WEIRFORD_GYM_MILO           864
+#define TRAINER_ROUTE4_HIKER_HUGH           865
+#define TRAINER_ROUTE4_HIKER_BRAD            866
+#define TRAINER_ROUTE4_CAMPER_JAMIE          867
+#define TRAINER_ROUTE4_LASS_MIA              868
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 10 additional trainers before trainer flag space overflows
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT_EMERALD     865
-#define MAX_TRAINERS_COUNT_EMERALD 865
+#define TRAINERS_COUNT_EMERALD     869
+#define MAX_TRAINERS_COUNT_EMERALD 869
 
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG

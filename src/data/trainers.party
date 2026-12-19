@@ -16906,6 +16906,68 @@ Level: 7
 Lillipup
 Level: 7
 
+/* ROUTE 4 - MOUNTAIN PASS */
+
+=== TRAINER_ROUTE4_HIKER_HUGH ===
+Name: HUGH
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+Geodude
+Level: 10
+
+Machop
+Level: 11
+
+=== TRAINER_ROUTE4_HIKER_BRAD ===
+Name: BRAD
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+Sandshrew
+Level: 11
+
+Machop
+Level: 12
+
+=== TRAINER_ROUTE4_CAMPER_JAMIE ===
+Name: JAMIE
+Class: Camper
+Pic: Camper
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Lillipup
+Level: 10
+
+Starly
+Level: 10
+
+Oddish
+Level: 11
+
+=== TRAINER_ROUTE4_LASS_MIA ===
+Name: MIA
+Class: Lass
+Pic: Lass
+Gender: Female
+Music: Female
+Double Battle: No
+AI: Basic Trainer
+
+Fletchling
+Level: 12
+
 /*
 * PROJECT CWT TRAINERS
 */

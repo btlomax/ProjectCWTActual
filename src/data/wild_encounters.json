@@ -15225,12 +15225,12 @@
               {
                 "min_level": 10,
                 "max_level": 10,
-                "species": "SPECIES_NOSEPASS"
+                "species": "SPECIES_SANDSHREW"
               },
               {
                 "min_level": 8,
                 "max_level": 12,
-                "species": "SPECIES_ARON"
+                "species": "SPECIES_FLETCHLING"
               }
             ]
           }

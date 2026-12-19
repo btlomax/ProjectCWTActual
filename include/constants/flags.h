@@ -670,6 +670,7 @@
 #define FLAG_HIDDEN_ITEM_WEIRFORD_FOREST_ESCAPE_ROPE (FLAG_HIDDEN_ITEMS_START + 0x73)
 #define FLAG_HIDDEN_ITEM_ROUTE3_GREATBALL (FLAG_HIDDEN_ITEMS_START + 0x74)
 #define FLAG_HIDDEN_ITEM_ROUTE3_ECHOEDVOICE (FLAG_HIDDEN_ITEMS_START + 0x75)
+#define FLAG_HIDDEN_ITEM_ROUTE4_MOUNTAIN_PASS_ESCAPE_ROPE (FLAG_HIDDEN_ITEMS_START + 0x76)
 #define FLAG_UNUSED_0x26A  0x26A // Unused Flag
 #define FLAG_UNUSED_0x26B  0x26B // Unused Flag
 #define FLAG_UNUSED_0x26C  0x26C // Unused Flag
@@ -1286,10 +1287,9 @@
 #define FLAG_ROUTE1_WILLBEND_CANAL_CUT_TREE                        0x4C8
 #define FLAG_ROUTE2_MEADOWVALE_FARM_CUT_TREE                       0x4C9
 #define FLAG_WESTLOCK_VILLAGE_CUT_TREE                              0x4CA
-#define FLAG_UNUSED_0x4CA                                           0x4CA // Unused Flag
-#define FLAG_UNUSED_0x4CB                                           0x4CB // Unused Flag
-#define FLAG_UNUSED_0x4CC                                           0x4CC // Unused Flag
-#define FLAG_UNUSED_0x4CD                                           0x4CD // Unused Flag
+#define FLAG_ITEM_ROUTE4_MOUNTAIN_PASS_SUPER_POTION                 0x4CB
+#define FLAG_ITEM_ROUTE4_MOUNTAIN_PASS_HARD_STONE                   0x4CC
+#define FLAG_ITEM_ROUTE4_MOUNTAIN_PASS_TM_ROCK_TOMB                 0x4CD
 #define FLAG_UNUSED_0x4CE                                           0x4CE // Unused Flag
 #define FLAG_UNUSED_0x4CF                                           0x4CF // Unused Flag
 #define FLAG_UNUSED_0x4D0                                           0x4D0 // Unused Flag

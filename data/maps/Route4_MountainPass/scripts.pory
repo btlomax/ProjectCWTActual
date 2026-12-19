@@ -1,1 +1,125 @@
 mapscripts Route4_MountainPass_MapScripts {}
+
+script Route4_MountainPass_Item_SuperPotion {
+    lock
+    finditem(ITEM_SUPER_POTION)
+    release
+    end
+}
+
+script Route4_MountainPass_Item_EscapeRope {
+    lock
+    finditem(ITEM_ESCAPE_ROPE)
+    release
+    end
+}
+
+script Route4_MountainPass_Item_HardStone {
+    lock
+    finditem(ITEM_HARD_STONE)
+    release
+    end
+}
+
+script Route4_MountainPass_Item_TM_RockTomb {
+    lock
+    finditem(ITEM_TM39)
+    release
+    end
+}
+
+script Route4_MountainPass_HikerHugh
+{
+    trainerbattle_single(
+        TRAINER_ROUTE4_HIKER_HUGH,
+        Route4_MountainPass_HikerHugh_TrainerPreBattle,
+        Route4_MountainPass_HikerHugh_TrainerDefeated
+    )
+
+    msgbox(Route4_MountainPass_HikerHugh_TrainerPostBattle, MSGBOX_AUTOCLOSE)
+    end
+}
+
+script Route4_MountainPass_HikerBrad
+{
+    trainerbattle_single(
+        TRAINER_ROUTE4_HIKER_BRAD,
+        Route4_MountainPass_HikerBrad_TrainerPreBattle,
+        Route4_MountainPass_HikerBrad_TrainerDefeated
+    )
+
+    msgbox(Route4_MountainPass_HikerBrad_TrainerPostBattle, MSGBOX_AUTOCLOSE)
+    end
+}
+
+script Route4_MountainPass_CamperJamie
+{
+    trainerbattle_single(
+        TRAINER_ROUTE4_CAMPER_JAMIE,
+        Route4_MountainPass_CamperJamie_TrainerPreBattle,
+        Route4_MountainPass_CamperJamie_TrainerDefeated
+    )
+
+    msgbox(Route4_MountainPass_CamperJamie_TrainerPostBattle, MSGBOX_AUTOCLOSE)
+    end
+}
+
+script Route4_MountainPass_LassMia
+{
+    trainerbattle_single(
+        TRAINER_ROUTE4_LASS_MIA,
+        Route4_MountainPass_LassMia_TrainerPreBattle,
+        Route4_MountainPass_LassMia_TrainerDefeated
+    )
+
+    msgbox(Route4_MountainPass_LassMia_TrainerPostBattle, MSGBOX_AUTOCLOSE)
+    end
+}
+
+text Route4_MountainPass_HikerHugh_TrainerPreBattle {
+    format("These mountains are no place for a beginner!")
+}
+
+text Route4_MountainPass_HikerHugh_TrainerDefeated {
+    format("You climbed higher than I expected.")
+}
+
+text Route4_MountainPass_HikerHugh_TrainerPostBattle {
+    format("There's an odd man in the house to the north. He kept asking how many Pokémon I've caught...")
+}
+
+text Route4_MountainPass_HikerBrad_TrainerPreBattle {
+    format("Ah a young trainer. Help me prepare for my climb!")
+}
+
+text Route4_MountainPass_HikerBrad_TrainerDefeated {
+    format("Ahahaha, that's the spirit!")
+}
+
+text Route4_MountainPass_HikerBrad_TrainerPostBattle {
+    format("This pass gets blocked regularly thanks to landslides.")
+}
+
+text Route4_MountainPass_CamperJamie_TrainerPreBattle {
+    format("The fresh air in these hills is invigorating!")
+}
+
+text Route4_MountainPass_CamperJamie_TrainerDefeated {
+    format("And now I feel like I need a break.")
+}
+
+text Route4_MountainPass_CamperJamie_TrainerPostBattle {
+    format("I should have packed more snacks...")
+}
+
+text Route4_MountainPass_LassMia_TrainerPreBattle {
+    format("Who says you need more than one Pokémon?")
+}
+
+text Route4_MountainPass_LassMia_TrainerDefeated {
+    format("Well now it's awkward...")
+}
+
+text Route4_MountainPass_LassMia_TrainerPostBattle {
+    format("I really should catch more Pokémon, but FLETCHLING is so cute!")
+}

@@ -79,42 +79,42 @@ static const struct QuestStageDefinition sQuestANewBeginningStages[] =
 };
 
 static const u8 sText_TutorCatchTitle[] = _("Tutor Challenge");
-static const u8 sText_TutorCatchCatch15Location[] = _("ROUTE 1");
-static const u8 sText_TutorCatchCatch15Detail[] = _("Pokémon caught: {STR_VAR_1}/{STR_VAR_2}");
-static const u8 sText_TutorCatchReturn15Location[] = _("Pokémon Tutor");
-static const u8 sText_TutorCatchReturn15Detail[] = _("Return to Tutor");
-static const u8 sText_TutorCatchCatch35Location[] = _("ROUTE 1");
-static const u8 sText_TutorCatchCatch35Detail[] = _("Pokémon caught: {STR_VAR_1}/{STR_VAR_2}");
-static const u8 sText_TutorCatchReturn35Location[] = _("Pokémon Tutor");
-static const u8 sText_TutorCatchReturn35Detail[] = _("Return to Tutor");
+static const u8 sText_TutorCatchCatch25Location[] = _("ROUTE 1");
+static const u8 sText_TutorCatchCatch25Detail[] = _("Pokémon caught: {STR_VAR_1}/{STR_VAR_2}");
+static const u8 sText_TutorCatchReturn25Location[] = _("Pokémon Tutor");
+static const u8 sText_TutorCatchReturn25Detail[] = _("Return to Tutor");
+static const u8 sText_TutorCatchCatch45Location[] = _("ROUTE 1");
+static const u8 sText_TutorCatchCatch45Detail[] = _("Pokémon caught: {STR_VAR_1}/{STR_VAR_2}");
+static const u8 sText_TutorCatchReturn45Location[] = _("Pokémon Tutor");
+static const u8 sText_TutorCatchReturn45Detail[] = _("Return to Tutor");
 
 static const struct QuestStageDefinition sQuestTutorCatchStages[] =
 {
-    [QUEST_TUTOR_CATCH_STAGE_CATCH_15] =
+    [QUEST_TUTOR_CATCH_STAGE_CATCH_25] =
     {
-        .objective = sText_TutorCatchCatch15Detail,
-        .location = sText_TutorCatchCatch15Location,
+        .objective = sText_TutorCatchCatch25Detail,
+        .location = sText_TutorCatchCatch25Location,
         .objectiveType = QUEST_OBJECTIVE_CAUGHT_SPECIES,
-        .target = 15,
+        .target = 25,
     },
-    [QUEST_TUTOR_CATCH_STAGE_RETURN_15] =
+    [QUEST_TUTOR_CATCH_STAGE_RETURN_25] =
     {
-        .objective = sText_TutorCatchReturn15Detail,
-        .location = sText_TutorCatchReturn15Location,
+        .objective = sText_TutorCatchReturn25Detail,
+        .location = sText_TutorCatchReturn25Location,
         .objectiveType = QUEST_OBJECTIVE_NONE,
         .target = 0,
     },
-    [QUEST_TUTOR_CATCH_STAGE_CATCH_35] =
+    [QUEST_TUTOR_CATCH_STAGE_CATCH_45] =
     {
-        .objective = sText_TutorCatchCatch35Detail,
-        .location = sText_TutorCatchCatch35Location,
+        .objective = sText_TutorCatchCatch45Detail,
+        .location = sText_TutorCatchCatch45Location,
         .objectiveType = QUEST_OBJECTIVE_CAUGHT_SPECIES,
-        .target = 35,
+        .target = 45,
     },
-    [QUEST_TUTOR_CATCH_STAGE_RETURN_35] =
+    [QUEST_TUTOR_CATCH_STAGE_RETURN_45] =
     {
-        .objective = sText_TutorCatchReturn35Detail,
-        .location = sText_TutorCatchReturn35Location,
+        .objective = sText_TutorCatchReturn45Detail,
+        .location = sText_TutorCatchReturn45Location,
         .objectiveType = QUEST_OBJECTIVE_NONE,
         .target = 0,
     },
@@ -213,7 +213,7 @@ static const struct QuestDefinition sQuestDefinitions[QUEST_COUNT] =
         .category = QUEST_CATEGORY_SECONDARY,
         .stateVar = VAR_QUEST_TUTOR_CATCH_STATE,
         .progressVar = 0,
-        .firstStage = QUEST_TUTOR_CATCH_STAGE_CATCH_15,
+        .firstStage = QUEST_TUTOR_CATCH_STAGE_CATCH_25,
         .completeStage = QUEST_TUTOR_CATCH_STAGE_COMPLETE,
         .stages = sQuestTutorCatchStages,
     },

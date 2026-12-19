@@ -648,8 +648,8 @@ Route1_EventScript_Catch_Pokemon_Tutorial_Text_7:
 
 Route1_EventScript_Catch_Pokemon_Tutorial_Text_8:
 # 195 "data/maps/Route1_WillbendCanal/scripts.pory"
-	.string "Come to my house on this route after\n"
-	.string "you've caught 15 Pokémon, I'll have a\l"
+	.string "Come to my house on Route 4 after\n"
+	.string "you've caught 20 Pokémon, I'll have a\l"
 	.string "gift ready for you.\p"
 	.string "$"
 

@@ -1373,3 +1373,4 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/WestlockVillage_House2/scripts.inc"
 
 	.include "data/maps/Route4_MountainPass/scripts.inc"
+	.include "data/maps/Pokemon_Caretaker_Inside/scripts.inc"
