@@ -1,5 +1,21 @@
 mapscripts Route4_MountainPass_MapScripts {}
 
+script Route4_MountainPass_AcolyteLinExpShare
+{
+    lockall
+
+    if (flag(FLAG_ROUTE4_ACOLYTE_LIN_EXP_SHARE))
+    {
+        releaseall
+        end
+    }
+
+    msgbox(format("ACOLYTE LIN'S EXP SHARE EVENT PLACEHOLDER."), MSGBOX_DEFAULT)
+    setflag(FLAG_ROUTE4_ACOLYTE_LIN_EXP_SHARE)
+    releaseall
+    end
+}
+
 script Route4_MountainPass_Item_SuperPotion {
     lock
     finditem(ITEM_SUPER_POTION)

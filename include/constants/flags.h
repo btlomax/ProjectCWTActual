@@ -1290,7 +1290,7 @@
 #define FLAG_ITEM_ROUTE4_MOUNTAIN_PASS_SUPER_POTION                 0x4CB
 #define FLAG_ITEM_ROUTE4_MOUNTAIN_PASS_HARD_STONE                   0x4CC
 #define FLAG_ITEM_ROUTE4_MOUNTAIN_PASS_TM_ROCK_TOMB                 0x4CD
-#define FLAG_UNUSED_0x4CE                                           0x4CE // Unused Flag
+#define FLAG_ROUTE4_ACOLYTE_LIN_EXP_SHARE                           0x4CE
 #define FLAG_UNUSED_0x4CF                                           0x4CF // Unused Flag
 #define FLAG_UNUSED_0x4D0                                           0x4D0 // Unused Flag
 #define FLAG_UNUSED_0x4D1                                           0x4D1 // Unused Flag
