@@ -200,7 +200,7 @@ movement Route4_MountainPass_PlayerFaceDown
 movement Route4_MountainPass_PlayerStepAside
 {
     walk_left
-    face_left
+    face_right
 }
 
 movement Route4_MountainPass_LinLeave

@@ -31,29 +31,29 @@ Route4_MountainPass_AcolyteLinExpShare::
 	waitmovement OBJ_EVENT_ID_PLAYER
 # 30 "data/maps/Route4_MountainPass/scripts.pory"
 	msgbox Route4_MountainPass_AcolyteLinExpShare_Text_0, MSGBOX_DEFAULT
-# 38 "data/maps/Route4_MountainPass/scripts.pory"
-	giveitem ITEM_EXP_SHARE
 # 39 "data/maps/Route4_MountainPass/scripts.pory"
-	setflag FLAG_EXP_SHARE_ENABLED
+	giveitem ITEM_EXP_SHARE
 # 40 "data/maps/Route4_MountainPass/scripts.pory"
+	setflag FLAG_EXP_SHARE_ENABLED
+# 41 "data/maps/Route4_MountainPass/scripts.pory"
 	setflag FLAG_ROUTE4_ACOLYTE_LIN_EXP_SHARE
-# 42 "data/maps/Route4_MountainPass/scripts.pory"
+# 43 "data/maps/Route4_MountainPass/scripts.pory"
 	msgbox Route4_MountainPass_AcolyteLinExpShare_Text_1, MSGBOX_DEFAULT
-# 49 "data/maps/Route4_MountainPass/scripts.pory"
-	applymovement OBJ_EVENT_ID_PLAYER, Route4_MountainPass_PlayerStepAside
 # 50 "data/maps/Route4_MountainPass/scripts.pory"
+	applymovement OBJ_EVENT_ID_PLAYER, Route4_MountainPass_PlayerStepAside
+# 51 "data/maps/Route4_MountainPass/scripts.pory"
 	waitmovement OBJ_EVENT_ID_PLAYER
-# 52 "data/maps/Route4_MountainPass/scripts.pory"
-	applymovement LOCALID_LIN_ROUTE4, Route4_MountainPass_LinLeave
 # 53 "data/maps/Route4_MountainPass/scripts.pory"
+	applymovement LOCALID_LIN_ROUTE4, Route4_MountainPass_LinLeave
+# 54 "data/maps/Route4_MountainPass/scripts.pory"
 	waitmovement LOCALID_LIN_ROUTE4
-# 55 "data/maps/Route4_MountainPass/scripts.pory"
+# 56 "data/maps/Route4_MountainPass/scripts.pory"
 	playse SE_EXIT
-# 57 "data/maps/Route4_MountainPass/scripts.pory"
-	setflag FLAG_HIDE_ROUTE4_ACOLYTE_LIN
 # 58 "data/maps/Route4_MountainPass/scripts.pory"
+	setflag FLAG_HIDE_ROUTE4_ACOLYTE_LIN
+# 59 "data/maps/Route4_MountainPass/scripts.pory"
 	removeobject LOCALID_LIN_ROUTE4
-# 60 "data/maps/Route4_MountainPass/scripts.pory"
+# 61 "data/maps/Route4_MountainPass/scripts.pory"
 	release
 	end
 
@@ -62,150 +62,151 @@ Route4_MountainPass_AcolyteLinExpShare_2:
 
 
 Route4_MountainPass_Item_SuperPotion::
-# 65 "data/maps/Route4_MountainPass/scripts.pory"
-	lock
 # 66 "data/maps/Route4_MountainPass/scripts.pory"
-	finditem ITEM_SUPER_POTION
+	lock
 # 67 "data/maps/Route4_MountainPass/scripts.pory"
+	finditem ITEM_SUPER_POTION
+# 68 "data/maps/Route4_MountainPass/scripts.pory"
 	release
 	end
 
 
 Route4_MountainPass_Item_EscapeRope::
-# 72 "data/maps/Route4_MountainPass/scripts.pory"
-	lock
 # 73 "data/maps/Route4_MountainPass/scripts.pory"
-	finditem ITEM_ESCAPE_ROPE
+	lock
 # 74 "data/maps/Route4_MountainPass/scripts.pory"
+	finditem ITEM_ESCAPE_ROPE
+# 75 "data/maps/Route4_MountainPass/scripts.pory"
 	release
 	end
 
 
 Route4_MountainPass_Item_HardStone::
-# 79 "data/maps/Route4_MountainPass/scripts.pory"
-	lock
 # 80 "data/maps/Route4_MountainPass/scripts.pory"
-	finditem ITEM_HARD_STONE
+	lock
 # 81 "data/maps/Route4_MountainPass/scripts.pory"
+	finditem ITEM_HARD_STONE
+# 82 "data/maps/Route4_MountainPass/scripts.pory"
 	release
 	end
 
 
 Route4_MountainPass_Item_TM_RockTomb::
-# 86 "data/maps/Route4_MountainPass/scripts.pory"
-	lock
 # 87 "data/maps/Route4_MountainPass/scripts.pory"
-	finditem ITEM_TM39
+	lock
 # 88 "data/maps/Route4_MountainPass/scripts.pory"
+	finditem ITEM_TM39
+# 89 "data/maps/Route4_MountainPass/scripts.pory"
 	release
 	end
 
 
 Route4_MountainPass_HikerHugh::
-# 94 "data/maps/Route4_MountainPass/scripts.pory"
+# 95 "data/maps/Route4_MountainPass/scripts.pory"
 	trainerbattle_single TRAINER_ROUTE4_HIKER_HUGH, Route4_MountainPass_HikerHugh_TrainerPreBattle, Route4_MountainPass_HikerHugh_TrainerDefeated
-# 100 "data/maps/Route4_MountainPass/scripts.pory"
+# 101 "data/maps/Route4_MountainPass/scripts.pory"
 	msgbox Route4_MountainPass_HikerHugh_TrainerPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 
 Route4_MountainPass_HikerBrad::
-# 106 "data/maps/Route4_MountainPass/scripts.pory"
+# 107 "data/maps/Route4_MountainPass/scripts.pory"
 	trainerbattle_single TRAINER_ROUTE4_HIKER_BRAD, Route4_MountainPass_HikerBrad_TrainerPreBattle, Route4_MountainPass_HikerBrad_TrainerDefeated
-# 112 "data/maps/Route4_MountainPass/scripts.pory"
+# 113 "data/maps/Route4_MountainPass/scripts.pory"
 	msgbox Route4_MountainPass_HikerBrad_TrainerPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 
 Route4_MountainPass_CamperJamie::
-# 118 "data/maps/Route4_MountainPass/scripts.pory"
+# 119 "data/maps/Route4_MountainPass/scripts.pory"
 	trainerbattle_single TRAINER_ROUTE4_CAMPER_JAMIE, Route4_MountainPass_CamperJamie_TrainerPreBattle, Route4_MountainPass_CamperJamie_TrainerDefeated
-# 124 "data/maps/Route4_MountainPass/scripts.pory"
+# 125 "data/maps/Route4_MountainPass/scripts.pory"
 	msgbox Route4_MountainPass_CamperJamie_TrainerPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 
 Route4_MountainPass_LassMia::
-# 130 "data/maps/Route4_MountainPass/scripts.pory"
+# 131 "data/maps/Route4_MountainPass/scripts.pory"
 	trainerbattle_single TRAINER_ROUTE4_LASS_MIA, Route4_MountainPass_LassMia_TrainerPreBattle, Route4_MountainPass_LassMia_TrainerDefeated
-# 136 "data/maps/Route4_MountainPass/scripts.pory"
+# 137 "data/maps/Route4_MountainPass/scripts.pory"
 	msgbox Route4_MountainPass_LassMia_TrainerPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 
-# 188 "data/maps/Route4_MountainPass/scripts.pory"
+# 189 "data/maps/Route4_MountainPass/scripts.pory"
 Route4_MountainPass_Lin:
-# 190 "data/maps/Route4_MountainPass/scripts.pory"
-	walk_left
-# 190 "data/maps/Route4_MountainPass/scripts.pory"
-	walk_left
-# 190 "data/maps/Route4_MountainPass/scripts.pory"
-	walk_left
-# 190 "data/maps/Route4_MountainPass/scripts.pory"
-	walk_left
-# 190 "data/maps/Route4_MountainPass/scripts.pory"
-	walk_left
-# 190 "data/maps/Route4_MountainPass/scripts.pory"
-	walk_left
-# 190 "data/maps/Route4_MountainPass/scripts.pory"
-	walk_left
-# 190 "data/maps/Route4_MountainPass/scripts.pory"
+# 191 "data/maps/Route4_MountainPass/scripts.pory"
 	walk_left
 # 191 "data/maps/Route4_MountainPass/scripts.pory"
+	walk_left
+# 191 "data/maps/Route4_MountainPass/scripts.pory"
+	walk_left
+# 191 "data/maps/Route4_MountainPass/scripts.pory"
+	walk_left
+# 191 "data/maps/Route4_MountainPass/scripts.pory"
+	walk_left
+# 191 "data/maps/Route4_MountainPass/scripts.pory"
+	walk_left
+# 191 "data/maps/Route4_MountainPass/scripts.pory"
+	walk_left
+# 191 "data/maps/Route4_MountainPass/scripts.pory"
+	walk_left
+# 192 "data/maps/Route4_MountainPass/scripts.pory"
 	walk_up
-# 191 "data/maps/Route4_MountainPass/scripts.pory"
+# 192 "data/maps/Route4_MountainPass/scripts.pory"
 	walk_up
-# 191 "data/maps/Route4_MountainPass/scripts.pory"
+# 192 "data/maps/Route4_MountainPass/scripts.pory"
 	walk_up
 	step_end
 
-# 194 "data/maps/Route4_MountainPass/scripts.pory"
+# 195 "data/maps/Route4_MountainPass/scripts.pory"
 Route4_MountainPass_PlayerFaceDown:
-# 196 "data/maps/Route4_MountainPass/scripts.pory"
+# 197 "data/maps/Route4_MountainPass/scripts.pory"
 	face_down
 	step_end
 
-# 199 "data/maps/Route4_MountainPass/scripts.pory"
+# 200 "data/maps/Route4_MountainPass/scripts.pory"
 Route4_MountainPass_PlayerStepAside:
-# 201 "data/maps/Route4_MountainPass/scripts.pory"
-	walk_left
 # 202 "data/maps/Route4_MountainPass/scripts.pory"
+	walk_left
+# 203 "data/maps/Route4_MountainPass/scripts.pory"
 	face_left
 	step_end
 
-# 205 "data/maps/Route4_MountainPass/scripts.pory"
+# 206 "data/maps/Route4_MountainPass/scripts.pory"
 Route4_MountainPass_LinLeave:
-# 207 "data/maps/Route4_MountainPass/scripts.pory"
+# 208 "data/maps/Route4_MountainPass/scripts.pory"
 	walk_up
-# 207 "data/maps/Route4_MountainPass/scripts.pory"
+# 208 "data/maps/Route4_MountainPass/scripts.pory"
 	walk_up
 	step_end
 
 Route4_MountainPass_AcolyteLinExpShare_Text_0:
 # 30 "data/maps/Route4_MountainPass/scripts.pory"
 	.string "{FONT_NARROW}Puff...gasp...wheeze{FONT_NORMAL}\p"
-	.string "...This is all YOUR fault! I should be\n"
+	.string "This is all YOUR fault! I should be\n"
 	.string "wrapped up in a blanket in the Convent,\l"
 	.string "hot cocoa in one hand and a nice book in\l"
 	.string "the other, but NOOOO instead I'm\l"
 	.string "trudging through the dirt and grass,\l"
 	.string "fighting off wild Pokémon, fighting to\l"
 	.string "keep my balance, fighting TRAINERS, all\l"
-	.string "because of you! You're lucky I have no\l"
-	.string "problems with authority, otherwise I'd\l"
-	.string "tell the Abbess to shove this whole\l"
-	.string "ordeal up her saintly derrière!\p"
+	.string "because of you!\p"
+	.string "You're lucky I have no problems with\n"
+	.string "authority, otherwise I'd tell the\l"
+	.string "Abbess to shove this whole ordeal up\l"
+	.string "her saintly derrière!\p"
 	.string "{FONT_NARROW}heavy breathing...more heavy\n"
-	.string "breathing...Lin takes a moment to\l"
-	.string "compose himself before visibly\l"
-	.string "relaxing.{FONT_NORMAL}\p"
+	.string "breathing...{FONT_NORMAL}\p"
+	.string "{FONT_NARROW}Lin takes a moment to compose himself\n"
+	.string "before visibly relaxing.{FONT_NORMAL}\p"
 	.string "Well I feel MUCH better now for getting\n"
 	.string "that off my chest.\p"
 	.string "I have a gift for you, compliments of\n"
 	.string "the Abbess. Take it, you'll need it.$"
 
 Route4_MountainPass_AcolyteLinExpShare_Text_1:
-# 42 "data/maps/Route4_MountainPass/scripts.pory"
+# 43 "data/maps/Route4_MountainPass/scripts.pory"
 	.string "You should have been given that at the\n"
 	.string "start of your journey by your sponsor,\l"
 	.string "but this whole thing has been anything\l"
@@ -233,57 +234,57 @@ Route4_MountainPass_AcolyteLinExpShare_Text_1:
 	.string "course. We can only hope.$"
 
 Route4_MountainPass_HikerHugh_TrainerPreBattle::
-# 140 "data/maps/Route4_MountainPass/scripts.pory"
+# 141 "data/maps/Route4_MountainPass/scripts.pory"
 	.string "These mountains are no place for a\n"
 	.string "beginner!$"
 
 Route4_MountainPass_HikerHugh_TrainerDefeated::
-# 144 "data/maps/Route4_MountainPass/scripts.pory"
+# 145 "data/maps/Route4_MountainPass/scripts.pory"
 	.string "You climbed higher than I expected.$"
 
 Route4_MountainPass_HikerHugh_TrainerPostBattle::
-# 148 "data/maps/Route4_MountainPass/scripts.pory"
+# 149 "data/maps/Route4_MountainPass/scripts.pory"
 	.string "There's an odd man in the house to the\n"
 	.string "north. He kept asking how many Pokémon\l"
 	.string "I've caught...$"
 
 Route4_MountainPass_HikerBrad_TrainerPreBattle::
-# 152 "data/maps/Route4_MountainPass/scripts.pory"
+# 153 "data/maps/Route4_MountainPass/scripts.pory"
 	.string "Ah a young trainer. Help me prepare for\n"
 	.string "my climb!$"
 
 Route4_MountainPass_HikerBrad_TrainerDefeated::
-# 156 "data/maps/Route4_MountainPass/scripts.pory"
+# 157 "data/maps/Route4_MountainPass/scripts.pory"
 	.string "Ahahaha, that's the spirit!$"
 
 Route4_MountainPass_HikerBrad_TrainerPostBattle::
-# 160 "data/maps/Route4_MountainPass/scripts.pory"
+# 161 "data/maps/Route4_MountainPass/scripts.pory"
 	.string "This pass gets blocked regularly\n"
 	.string "thanks to landslides.$"
 
 Route4_MountainPass_CamperJamie_TrainerPreBattle::
-# 164 "data/maps/Route4_MountainPass/scripts.pory"
+# 165 "data/maps/Route4_MountainPass/scripts.pory"
 	.string "The fresh air in these hills is\n"
 	.string "invigorating!$"
 
 Route4_MountainPass_CamperJamie_TrainerDefeated::
-# 168 "data/maps/Route4_MountainPass/scripts.pory"
+# 169 "data/maps/Route4_MountainPass/scripts.pory"
 	.string "And now I feel like I need a break.$"
 
 Route4_MountainPass_CamperJamie_TrainerPostBattle::
-# 172 "data/maps/Route4_MountainPass/scripts.pory"
+# 173 "data/maps/Route4_MountainPass/scripts.pory"
 	.string "I should have packed more snacks...$"
 
 Route4_MountainPass_LassMia_TrainerPreBattle::
-# 176 "data/maps/Route4_MountainPass/scripts.pory"
+# 177 "data/maps/Route4_MountainPass/scripts.pory"
 	.string "Who says you need more than one\n"
 	.string "Pokémon?$"
 
 Route4_MountainPass_LassMia_TrainerDefeated::
-# 180 "data/maps/Route4_MountainPass/scripts.pory"
+# 181 "data/maps/Route4_MountainPass/scripts.pory"
 	.string "Well now it's awkward...$"
 
 Route4_MountainPass_LassMia_TrainerPostBattle::
-# 184 "data/maps/Route4_MountainPass/scripts.pory"
+# 185 "data/maps/Route4_MountainPass/scripts.pory"
 	.string "I really should catch more Pokémon, but\n"
 	.string "FLETCHLING is so cute!$"
