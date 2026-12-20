@@ -1,18 +1,64 @@
-mapscripts Route4_MountainPass_MapScripts {}
+mapscripts Route4_MountainPass_MapScripts {
+    MAP_SCRIPT_ON_TRANSITION: Route4_MountainPass_OnTransition
+}
+
+script Route4_MountainPass_OnTransition
+{
+    setflag(FLAG_HIDE_ROUTE4_ACOLYTE_LIN)
+    removeobject(LOCALID_LIN_ROUTE4)
+    end
+}
 
 script Route4_MountainPass_AcolyteLinExpShare
 {
-    lockall
-
     if (flag(FLAG_ROUTE4_ACOLYTE_LIN_EXP_SHARE))
     {
-        releaseall
         end
     }
 
-    msgbox(format("ACOLYTE LIN'S EXP SHARE EVENT PLACEHOLDER."), MSGBOX_DEFAULT)
+    lock
+
+    clearflag(FLAG_HIDE_ROUTE4_ACOLYTE_LIN)
+    addobject(LOCALID_LIN_ROUTE4)
+
+    applymovement(LOCALID_LIN_ROUTE4, Route4_MountainPass_Lin)
+    waitmovement(LOCALID_LIN_ROUTE4)
+
+    applymovement(OBJ_EVENT_ID_PLAYER, Route4_MountainPass_PlayerFaceDown)
+    waitmovement(OBJ_EVENT_ID_PLAYER)
+
+    msgbox(format("{FONT_NARROW}Puff...gasp...wheeze{FONT_NORMAL}\p"
+    "This is all YOUR fault! I should be wrapped up in a blanket in the Convent, hot cocoa in one hand and a nice book in the other, but NOOOO instead"
+    "I'm trudging through the dirt and grass, fighting off wild Pokémon, fighting to keep my balance, fighting TRAINERS, all because of you!\p"
+    "You're lucky I have no problems with authority, otherwise I'd tell the Abbess to shove this whole ordeal up her saintly derrière!\p"
+    "{FONT_NARROW}heavy breathing...more heavy breathing...{FONT_NORMAL}\p"
+    "{FONT_NARROW}Lin takes a moment to compose himself before visibly relaxing.{FONT_NORMAL}\p"
+    "Well I feel MUCH better now for getting that off my chest.\p"
+    "I have a gift for you, compliments of the Abbess. Take it, you'll need it."), MSGBOX_DEFAULT)
+
+    giveitem(ITEM_EXP_SHARE)
+    setflag(FLAG_EXP_SHARE_ENABLED)
     setflag(FLAG_ROUTE4_ACOLYTE_LIN_EXP_SHARE)
-    releaseall
+
+    msgbox(format("You should have been given that at the start of your journey by your sponsor, but this whole thing has been anything but straightforward.\p"
+    "Your Pokemon will benefit greatly from this. It is on by default but you could always turn it off if you feel like doing things the hard way...\p"
+    "Now, the second Gym is in Fernwell. It's damp, overgrown, and half the town smells like wet stone, so don't expect a grand welcome.\p"
+    "There've been strangers snooping around up there lately so do mind your step. I'm thoroughly looking forward to tell the Abbess ALL about your failure, and I'd much rather it be down to incompetence rather than because you fell off a cliff.\p"
+    "Now get on with it, the sooner this is over, the sooner I can get back to my scrolls.\p"
+    "I'll be waiting in Fernwell, unless you mysteriously disappear before then of course. We can only hope."), MSGBOX_DEFAULT)
+
+    applymovement(OBJ_EVENT_ID_PLAYER, Route4_MountainPass_PlayerStepAside)
+    waitmovement(OBJ_EVENT_ID_PLAYER)
+
+    applymovement(LOCALID_LIN_ROUTE4, Route4_MountainPass_LinLeave)
+    waitmovement(LOCALID_LIN_ROUTE4)
+
+    playse(SE_EXIT)
+
+    setflag(FLAG_HIDE_ROUTE4_ACOLYTE_LIN)
+    removeobject(LOCALID_LIN_ROUTE4)
+
+    release
     end
 }
 
@@ -138,4 +184,26 @@ text Route4_MountainPass_LassMia_TrainerDefeated {
 
 text Route4_MountainPass_LassMia_TrainerPostBattle {
     format("I really should catch more Pokémon, but FLETCHLING is so cute!")
+}
+
+movement Route4_MountainPass_Lin
+{
+    walk_left * 8
+    walk_up * 3
+}
+
+movement Route4_MountainPass_PlayerFaceDown
+{
+    face_down
+}
+
+movement Route4_MountainPass_PlayerStepAside
+{
+    walk_left
+    face_left
+}
+
+movement Route4_MountainPass_LinLeave
+{
+    walk_up * 2
 }

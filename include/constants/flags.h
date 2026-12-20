@@ -1291,8 +1291,8 @@
 #define FLAG_ITEM_ROUTE4_MOUNTAIN_PASS_HARD_STONE                   0x4CC
 #define FLAG_ITEM_ROUTE4_MOUNTAIN_PASS_TM_ROCK_TOMB                 0x4CD
 #define FLAG_ROUTE4_ACOLYTE_LIN_EXP_SHARE                           0x4CE
-#define FLAG_UNUSED_0x4CF                                           0x4CF // Unused Flag
-#define FLAG_UNUSED_0x4D0                                           0x4D0 // Unused Flag
+#define FLAG_HIDE_ROUTE4_ACOLYTE_LIN                                0x4CF
+#define FLAG_EXP_SHARE_ENABLED                                      0x4D0
 #define FLAG_UNUSED_0x4D1                                           0x4D1 // Unused Flag
 #define FLAG_UNUSED_0x4D2                                           0x4D2 // Unused Flag
 #define FLAG_UNUSED_0x4D3                                           0x4D3 // Unused Flag

@@ -13,8 +13,8 @@ static const u8 sText_ANewBeginningBeatWeirfordGymLocation[] = _("WEIRFORD TOWN"
 static const u8 sText_ANewBeginningBeatWeirfordGymDetail[] = _("Defeat the Weirford Gym Leader");
 static const u8 sText_ANewBeginningWeirfordConventLocation[] = _("WEIRFORD CONVENT");
 static const u8 sText_ANewBeginningWeirfordConventDetail[] = _("Speak with the Abbess at the Weirford Convent");
-static const u8 sText_ANewBeginningBeatGymTwoLocation[] = _("?");
-static const u8 sText_ANewBeginningBeatGymTwoDetail[] = _("Defeat the second Gym Leader");
+static const u8 sText_ANewBeginningBeatGymTwoLocation[] = _("FERNWELL");
+static const u8 sText_ANewBeginningBeatGymTwoDetail[] = _("Defeat the Fernwell Gym Leader");
 static const u8 sText_ANewBeginningFinalObjectiveLocation[] = _("ROUTE 1");
 static const u8 sText_ANewBeginningFinalObjectiveDetail[] = _("Complete your legendary quest");
 
