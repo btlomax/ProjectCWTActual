@@ -41,12 +41,12 @@ script Route4_MountainPass_AcolyteLinExpShare
     setflag(FLAG_ROUTE4_ACOLYTE_LIN_EXP_SHARE)
 
     msgbox(format("You should have been given that at the start of your journey by your sponsor, but this whole thing has been anything but straightforward.\p"
-    "Your Pokemon will benefit greatly from this. It is on by default but you could always turn it off if you feel like doing things the hard way...\p"
+    "Your Pokémon will benefit greatly from this. It is on by default but you could always turn it off if you feel like doing things the hard way...\p"
     "Now, the second Gym is in Fernwell. It's damp, overgrown, and half the town smells like wet stone, so don't expect a grand welcome.\p"
     "First though, you need to make it through the Barrowdeep. It's a cave, the rest should be obvious.\p"
-    "There've been strangers snooping around in there lately, and on the clifftops towards Fernwell, so do mind your step. I'm thoroughly looking forward to tell the Abbess ALL about your failure, and I'd much rather it be down to incompetence rather than because you fell off a cliff.\p"
-    "Now get on with it, the sooner this is over, the sooner I can get back to my scrolls.\p"
-    "I'll be waiting in Fernwell, unless you mysteriously disappear before then of course. We can only hope."), MSGBOX_DEFAULT)
+    "There've been strangers snooping around in there lately, and on the clifftops towards Fernwell, so do mind your step. I'm thoroughly looking forward to telling the Abbess ALL about your failure, and I'd much rather it be down to incompetence rather than because you fell down a hole, or off a cliff.\p"
+    "Now, get on with it, the sooner this is over, the sooner I can get back to my scrolls.\p"
+    "I'll be waiting in Fernwell, unless you mysteriously disappear before then, of course. We can only hope."), MSGBOX_DEFAULT)
 
     applymovement(OBJ_EVENT_ID_PLAYER, Route4_MountainPass_PlayerStepAside)
     waitmovement(OBJ_EVENT_ID_PLAYER)
