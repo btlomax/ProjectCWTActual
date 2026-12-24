@@ -16968,6 +16968,86 @@ AI: Basic Trainer
 Fletchling
 Level: 12
 
+/* BARROWDEEP */
+
+=== TRAINER_BARROWDEEP_HIKER_OWEN ===
+Name: OWEN
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+Geodude
+Level: 11
+
+Sandshrew
+Level: 12
+
+=== TRAINER_BARROWDEEP_HIKER_CLIFF ===
+Name: CLIFF
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+Sandshrew
+Level: 11
+
+Drilbur
+Level: 12
+
+=== TRAINER_BARROWDEEP_COLLECTOR_MARVIN ===
+Name: MARVIN
+Class: Collector
+Pic: Collector
+Gender: Male
+Music: Suspicious
+Double Battle: No
+AI: Basic Trainer
+
+Zubat
+Level: 10
+
+Houndour
+Level: 11
+
+Litwick
+Level: 12
+
+=== TRAINER_BARROWDEEP_BLACK_BELT_DAISUKE ===
+Name: DAISUKE
+Class: Black Belt
+Pic: Black Belt
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Basic Trainer
+
+Machop
+Level: 12
+
+Mankey
+Level: 13
+
+=== TRAINER_BARROWDEEP_RUIN_MANIAC_EDGAR ===
+Name: EDGAR
+Class: Ruin Maniac
+Pic: Ruin Maniac
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+Rhyhorn
+Level: 13
+
+Sandshrew
+Level: 14
+
 /*
 * PROJECT CWT TRAINERS
 */

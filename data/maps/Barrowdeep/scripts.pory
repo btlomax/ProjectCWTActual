@@ -1,1 +1,116 @@
 mapscripts Barrowdeep_MapScripts {}
+
+script Barrowdeep_HikerOwen
+{
+    trainerbattle_single(
+        TRAINER_BARROWDEEP_HIKER_OWEN,
+        Barrowdeep_HikerOwen_TrainerPreBattle,
+        Barrowdeep_HikerOwen_TrainerDefeated
+    )
+    msgbox(Barrowdeep_HikerOwen_TrainerPostBattle, MSGBOX_AUTOCLOSE)
+    end
+}
+
+script Barrowdeep_HikerCliff
+{
+    trainerbattle_single(
+        TRAINER_BARROWDEEP_HIKER_CLIFF,
+        Barrowdeep_HikerCliff_TrainerPreBattle,
+        Barrowdeep_HikerCliff_TrainerDefeated
+    )
+    msgbox(Barrowdeep_HikerCliff_TrainerPostBattle, MSGBOX_AUTOCLOSE)
+    end
+}
+
+script Barrowdeep_CollectorMarvin
+{
+    trainerbattle_single(
+        TRAINER_BARROWDEEP_COLLECTOR_MARVIN,
+        Barrowdeep_CollectorMarvin_TrainerPreBattle,
+        Barrowdeep_CollectorMarvin_TrainerDefeated
+    )
+    msgbox(Barrowdeep_CollectorMarvin_TrainerPostBattle, MSGBOX_AUTOCLOSE)
+    end
+}
+
+script Barrowdeep_BlackBeltDaisuke
+{
+    trainerbattle_single(
+        TRAINER_BARROWDEEP_BLACK_BELT_DAISUKE,
+        Barrowdeep_BlackBeltDaisuke_TrainerPreBattle,
+        Barrowdeep_BlackBeltDaisuke_TrainerDefeated
+    )
+    msgbox(Barrowdeep_BlackBeltDaisuke_TrainerPostBattle, MSGBOX_AUTOCLOSE)
+    end
+}
+
+script Barrowdeep_RuinManiacEdgar
+{
+    trainerbattle_single(
+        TRAINER_BARROWDEEP_RUIN_MANIAC_EDGAR,
+        Barrowdeep_RuinManiacEdgar_TrainerPreBattle,
+        Barrowdeep_RuinManiacEdgar_TrainerDefeated
+    )
+    msgbox(Barrowdeep_RuinManiacEdgar_TrainerPostBattle, MSGBOX_AUTOCLOSE)
+    end
+}
+
+text Barrowdeep_HikerOwen_TrainerPreBattle {
+    format("Placeholder battle text.")
+}
+
+text Barrowdeep_HikerOwen_TrainerDefeated {
+    format("Placeholder defeat text.")
+}
+
+text Barrowdeep_HikerOwen_TrainerPostBattle {
+    format("Placeholder post-battle text.")
+}
+
+text Barrowdeep_HikerCliff_TrainerPreBattle {
+    format("Placeholder battle text.")
+}
+
+text Barrowdeep_HikerCliff_TrainerDefeated {
+    format("Placeholder defeat text.")
+}
+
+text Barrowdeep_HikerCliff_TrainerPostBattle {
+    format("Placeholder post-battle text.")
+}
+
+text Barrowdeep_CollectorMarvin_TrainerPreBattle {
+    format("Placeholder battle text.")
+}
+
+text Barrowdeep_CollectorMarvin_TrainerDefeated {
+    format("Placeholder defeat text.")
+}
+
+text Barrowdeep_CollectorMarvin_TrainerPostBattle {
+    format("Placeholder post-battle text.")
+}
+
+text Barrowdeep_BlackBeltDaisuke_TrainerPreBattle {
+    format("Placeholder battle text.")
+}
+
+text Barrowdeep_BlackBeltDaisuke_TrainerDefeated {
+    format("Placeholder defeat text.")
+}
+
+text Barrowdeep_BlackBeltDaisuke_TrainerPostBattle {
+    format("Placeholder post-battle text.")
+}
+
+text Barrowdeep_RuinManiacEdgar_TrainerPreBattle {
+    format("Placeholder battle text.")
+}
+
+text Barrowdeep_RuinManiacEdgar_TrainerDefeated {
+    format("Placeholder defeat text.")
+}
+
+text Barrowdeep_RuinManiacEdgar_TrainerPostBattle {
+    format("Placeholder post-battle text.")
+}
