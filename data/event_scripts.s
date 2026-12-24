@@ -1374,3 +1374,5 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 
 	.include "data/maps/Route4_MountainPass/scripts.inc"
 	.include "data/maps/Pokemon_Caretaker_Inside/scripts.inc"
+
+	.include "data/maps/Barrowdeep/scripts.inc"

@@ -65,15 +65,31 @@ static void Task_DoFieldMove_Init(u8 taskId)
             // Skip field move pose underwater, or if arg3 is nonzero
             if (gFieldEffectArguments[3])
                 gFieldEffectArguments[3] = 0;
-            FieldEffectStart(FLDEFF_FIELD_MOVE_SHOW_MON_INIT);
-            gTasks[taskId].func = Task_DoFieldMove_WaitForMon;
+            if (gFieldEffectArguments[4])
+            {
+                gFieldEffectArguments[4] = 0;
+                gTasks[taskId].func = Task_DoFieldMove_RunFunc;
+            }
+            else
+            {
+                FieldEffectStart(FLDEFF_FIELD_MOVE_SHOW_MON_INIT);
+                gTasks[taskId].func = Task_DoFieldMove_WaitForMon;
+            }
         }
         else
         {
-            // Do field move pose
-            SetPlayerAvatarFieldMove();
-            ObjectEventSetHeldMovement(&gObjectEvents[objEventId], MOVEMENT_ACTION_START_ANIM_IN_DIRECTION);
-            gTasks[taskId].func = Task_DoFieldMove_ShowMonAfterPose;
+            if (gFieldEffectArguments[4])
+            {
+                gFieldEffectArguments[4] = 0;
+                gTasks[taskId].func = Task_DoFieldMove_RunFunc;
+            }
+            else
+            {
+                // Do field move pose
+                SetPlayerAvatarFieldMove();
+                ObjectEventSetHeldMovement(&gObjectEvents[objEventId], MOVEMENT_ACTION_START_ANIM_IN_DIRECTION);
+                gTasks[taskId].func = Task_DoFieldMove_ShowMonAfterPose;
+            }
         }
     }
 }
@@ -82,8 +98,16 @@ static void Task_DoFieldMove_ShowMonAfterPose(u8 taskId)
 {
     if (ObjectEventCheckHeldMovementStatus(&gObjectEvents[gPlayerAvatar.objectEventId]) == TRUE)
     {
-        FieldEffectStart(FLDEFF_FIELD_MOVE_SHOW_MON_INIT);
-        gTasks[taskId].func = Task_DoFieldMove_WaitForMon;
+        if (gFieldEffectArguments[4])
+        {
+            gFieldEffectArguments[4] = 0;
+            gTasks[taskId].func = Task_DoFieldMove_RunFunc;
+        }
+        else
+        {
+            FieldEffectStart(FLDEFF_FIELD_MOVE_SHOW_MON_INIT);
+            gTasks[taskId].func = Task_DoFieldMove_WaitForMon;
+        }
     }
 }
 
@@ -152,6 +176,7 @@ bool8 FldEff_UseRockSmash(void)
 {
     u8 taskId = CreateFieldMoveTask();
 
+    gFieldEffectArguments[4] = TRUE;
     gTasks[taskId].data[8] = (u32)FieldMove_RockSmash >> 16;
     gTasks[taskId].data[9] = (u32)FieldMove_RockSmash;
     IncrementGameStat(GAME_STAT_USED_ROCK_SMASH);

@@ -10198,8 +10198,8 @@
       "name": "AlderbrookTown_Layout",
       "width": 38,
       "height": 24,
-      "border_width": 0,
-      "border_height": 0,
+      "border_width": 2,
+      "border_height": 2,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Petalburg",
       "border_filepath": "data/layouts/AlderbrookTown/border.bin",
@@ -10270,8 +10270,8 @@
       "name": "Westlock_Village_Layout",
       "width": 36,
       "height": 20,
-      "border_width": 0,
-      "border_height": 0,
+      "border_width": 2,
+      "border_height": 2,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Petalburg",
       "border_filepath": "data/layouts/Westlock_Village/border.bin",
@@ -10318,8 +10318,8 @@
       "name": "Route2_Meadowvale_Farm_Layout",
       "width": 36,
       "height": 66,
-      "border_width": 0,
-      "border_height": 0,
+      "border_width": 2,
+      "border_height": 2,
       "primary_tileset": "gTileset_General",
       "secondary_tileset": "gTileset_Petalburg",
       "border_filepath": "data/layouts/Route2_Meadowvale_Farm/border.bin",
@@ -10564,6 +10564,18 @@
       "secondary_tileset": "gTileset_BrendansMaysHouse",
       "border_filepath": "data/layouts/Pokemon_Caretaker_Inside/border.bin",
       "blockdata_filepath": "data/layouts/Pokemon_Caretaker_Inside/map.bin"
+    },
+    {
+      "id": "LAYOUT_BARROWDEEP",
+      "name": "Barrowdeep_Layout",
+      "width": 50,
+      "height": 68,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_Cave",
+      "border_filepath": "data/layouts/Barrowdeep/border.bin",
+      "blockdata_filepath": "data/layouts/Barrowdeep/map.bin"
     }
   ]
 }
