@@ -114,3 +114,27 @@ text Barrowdeep_RuinManiacEdgar_TrainerDefeated {
 text Barrowdeep_RuinManiacEdgar_TrainerPostBattle {
     format("Placeholder post-battle text.")
 }
+
+script Barrowdeep_Item_EscapeRope {
+    finditem(ITEM_ESCAPE_ROPE)
+}
+
+script Barrowdeep_Item_SuperPotion {
+    finditem(ITEM_SUPER_POTION)
+}
+
+script Barrowdeep_Item_XSpeed {
+    finditem(ITEM_X_SPEED)
+}
+
+script Barrowdeep_Item_RareBone {
+    finditem(ITEM_RARE_BONE)
+}
+
+script Barrowdeep_Item_Stardust {
+    finditem(ITEM_STARDUST)
+}
+
+script Barrowdeep_Item_Charcoal {
+    finditem(ITEM_CHARCOAL)
+}

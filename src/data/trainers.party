@@ -17033,12 +17033,12 @@ Level: 12
 Mankey
 Level: 13
 
-=== TRAINER_BARROWDEEP_RUIN_MANIAC_EDGAR ===
+=== TRAINER_BARROWDEEP_CONSERVATORY_RANGER_EDGAR ===
 Name: EDGAR
-Class: Ruin Maniac
-Pic: Ruin Maniac
+Class: Pkmn Ranger
+Pic: Pokemon Ranger M
 Gender: Male
-Music: Hiker
+Music: Suspicious
 Double Battle: No
 AI: Basic Trainer
 

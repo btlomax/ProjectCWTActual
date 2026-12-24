@@ -42,6 +42,42 @@ Barrowdeep_RuinManiacEdgar::
 	end
 
 
+Barrowdeep_Item_EscapeRope::
+# 119 "data/maps/Barrowdeep/scripts.pory"
+	finditem ITEM_ESCAPE_ROPE
+	return
+
+
+Barrowdeep_Item_SuperPotion::
+# 123 "data/maps/Barrowdeep/scripts.pory"
+	finditem ITEM_SUPER_POTION
+	return
+
+
+Barrowdeep_Item_XSpeed::
+# 127 "data/maps/Barrowdeep/scripts.pory"
+	finditem ITEM_X_SPEED
+	return
+
+
+Barrowdeep_Item_RareBone::
+# 131 "data/maps/Barrowdeep/scripts.pory"
+	finditem ITEM_RARE_BONE
+	return
+
+
+Barrowdeep_Item_Stardust::
+# 135 "data/maps/Barrowdeep/scripts.pory"
+	finditem ITEM_STARDUST
+	return
+
+
+Barrowdeep_Item_Charcoal::
+# 139 "data/maps/Barrowdeep/scripts.pory"
+	finditem ITEM_CHARCOAL
+	return
+
+
 Barrowdeep_HikerOwen_TrainerPreBattle::
 # 58 "data/maps/Barrowdeep/scripts.pory"
 	.string "Placeholder battle text.$"
