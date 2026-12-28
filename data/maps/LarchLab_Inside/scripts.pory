@@ -71,7 +71,6 @@ script LarchLab_Inside_MapScripts_ProfessorLarch {
     setvar(VAR_0x8004, QUEST_A_NEW_BEGINNING)
     setvar(VAR_0x8005, QUEST_A_NEW_BEGINNING_STAGE_TALK_TO_RHONA)
     special(Quest_SetStage)
-
    
     release
     end

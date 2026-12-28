@@ -16985,6 +16985,9 @@ Level: 11
 Sandshrew
 Level: 12
 
+Geodude
+Level: 11
+
 === TRAINER_BARROWDEEP_HIKER_CLIFF ===
 Name: CLIFF
 Class: Hiker
@@ -17033,8 +17036,8 @@ Level: 12
 Mankey
 Level: 13
 
-=== TRAINER_BARROWDEEP_CONSERVATORY_RANGER_EDGAR ===
-Name: EDGAR
+=== TRAINER_BARROWDEEP_CONSERVATORY_RANGER_KYLE ===
+Name: KYLE
 Class: Pkmn Ranger
 Pic: Pokemon Ranger M
 Gender: Male
@@ -17042,10 +17045,10 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer
 
-Rhyhorn
+Drilbur
 Level: 13
 
-Sandshrew
+Houndour
 Level: 14
 
 /*
