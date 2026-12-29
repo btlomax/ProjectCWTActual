@@ -1376,3 +1376,5 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/Pokemon_Caretaker_Inside/scripts.inc"
 
 	.include "data/maps/Barrowdeep/scripts.inc"
+
+	.include "data/maps/Route5_Gales_Edge/scripts.inc"

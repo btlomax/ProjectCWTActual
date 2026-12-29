@@ -180,6 +180,13 @@
       "elevation": 0,
       "dest_map": "MAP_ROUTE4_MOUNTAIN_PASS",
       "dest_warp_id": "1"
+    },
+    {
+      "x": 22,
+      "y": 59,
+      "elevation": 0,
+      "dest_map": "MAP_ROUTE5_GALES_EDGE",
+      "dest_warp_id": "0"
     }
   ],
   "coord_events": [

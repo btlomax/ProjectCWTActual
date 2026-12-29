@@ -10576,6 +10576,18 @@
       "secondary_tileset": "gTileset_Cave",
       "border_filepath": "data/layouts/Barrowdeep/border.bin",
       "blockdata_filepath": "data/layouts/Barrowdeep/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE5_GALES_EDGE",
+      "name": "Route5_Gales_Edge_Layout",
+      "width": 48,
+      "height": 40,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Fortree",
+      "border_filepath": "data/layouts/Route5_Gales_Edge/border.bin",
+      "blockdata_filepath": "data/layouts/Route5_Gales_Edge/map.bin"
     }
   ]
 }

@@ -314,8 +314,7 @@ Barrowdeep_Conservatory_Encounter_Text_1:
 	.string "lackey, I have more pressing matters to\l"
 	.string "attend to.\p"
 	.string "Ranger: It would be my pleasure, Chief\n"
-	.string "Surveyor.\p"
-	.string "$"
+	.string "Surveyor.$"
 
 Barrowdeep_Conservatory_Encounter_Text_2:
 # 145 "data/maps/Barrowdeep/scripts.pory"
