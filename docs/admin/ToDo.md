@@ -28,3 +28,6 @@ Number of trainers defeated during Max quest doesn't update - FIXED but need tes
 Look at Larch lab dialogue - CHANGED
 Replace Oddish with Starly on Route 2
 Encounter rates too high - REDUCED
+
+TO DO
+Edit NPCs so Conservatory members are unique

@@ -1295,7 +1295,7 @@
 #define FLAG_ROUTE4_ACOLYTE_LIN_EXP_SHARE                           0x4CE
 #define FLAG_HIDE_ROUTE4_ACOLYTE_LIN                                0x4CF
 #define FLAG_EXP_SHARE_ENABLED                                      0x4D0
-#define FLAG_BARROWDEEP_CONSERVATORY_ENCOUNTER                      0x4D1
+#define FLAG_HIDE_BARROWDEEP_CONSERVATORY_NPCS                      0x4D1
 #define FLAG_UNUSED_0x4D2                                           0x4D2 // Unused Flag
 #define FLAG_UNUSED_0x4D3                                           0x4D3 // Unused Flag
 #define FLAG_UNUSED_0x4D4                                           0x4D4 // Unused Flag

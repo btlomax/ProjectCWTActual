@@ -4,13 +4,20 @@ mapscripts Barrowdeep_MapScripts {
 
 script Barrowdeep_OnTransition
 {
-    if (flag(FLAG_BARROWDEEP_CONSERVATORY_ENCOUNTER))
+    if (flag(FLAG_HIDE_BARROWDEEP_CONSERVATORY_NPCS))
     {
+        setvar(VAR_BARROWDEEP_STATE, 1)
+    }
+
+    if (var(VAR_BARROWDEEP_STATE) == 1)
+    {
+        setflag(FLAG_HIDE_BARROWDEEP_CONSERVATORY_NPCS)
         removeobject(LOCALID_CONSERVATORY_SCIENTIST)
         removeobject(LOCALID_CONSERVATORY_RANGER)
     }
     else
     {
+        clearflag(FLAG_HIDE_BARROWDEEP_CONSERVATORY_NPCS)
         addobject(LOCALID_CONSERVATORY_SCIENTIST)
         addobject(LOCALID_CONSERVATORY_RANGER)
     }
@@ -86,13 +93,9 @@ script Barrowdeep_RuinManiacEdgar
 
 script Barrowdeep_Conservatory_Encounter
 {
-    if (flag(FLAG_BARROWDEEP_CONSERVATORY_ENCOUNTER))
-    {
-        end
-    }
-
     lock
-    setflag(FLAG_BARROWDEEP_CONSERVATORY_ENCOUNTER)
+    setvar(VAR_BARROWDEEP_STATE, 1)
+    setflag(FLAG_HIDE_BARROWDEEP_CONSERVATORY_NPCS)
 
     special(SpawnCameraObject)
     applymovement(OBJ_EVENT_ID_CAMERA, Move_CameraDown)
@@ -104,10 +107,11 @@ script Barrowdeep_Conservatory_Encounter
     "Ranger: Of course he did, we don't call him Iron Fist Jeff for nothing!\p"
     "Scientist: I see...\pAh yes, I'm receiving signals now, we can start documenting the local wildlife for our conservation efforts."), MSGBOX_AUTOCLOSE)
 
-    delay(60)
+    delay(30)
     playse(SE_PIN)
     applymovement(LOCALID_CONSERVATORY_SCIENTIST, Common_Movement_ExclamationMark)
     waitmovement(LOCALID_CONSERVATORY_SCIENTIST)
+    delay(30)
 
     applymovement(LOCALID_CONSERVATORY_SCIENTIST, Common_Movement_FaceNorth)
     waitmovement(LOCALID_CONSERVATORY_SCIENTIST)
@@ -129,7 +133,7 @@ script Barrowdeep_Conservatory_Encounter
     "Ranger?\p"
     "Ranger: Yes, Chief Surveyor?\p"
     "Chief Surveyor: Deal with this industry lackey, I have more pressing matters to attend to.\p"
-    "Ranger: It would be my pleasure, Chief Surveyor.\p"), MSGBOX_AUTOCLOSE)
+    "Ranger: It would be my pleasure, Chief Surveyor."), MSGBOX_AUTOCLOSE)
 
     applymovement(LOCALID_CONSERVATORY_SCIENTIST, Chief_Surveyor_Leave)
     waitmovement(LOCALID_CONSERVATORY_SCIENTIST)
@@ -137,6 +141,8 @@ script Barrowdeep_Conservatory_Encounter
 
     applymovement(LOCALID_CONSERVATORY_RANGER, Ranger_Move_Across)
     waitmovement(LOCALID_CONSERVATORY_RANGER)
+
+    msgbox(format("People like you shouldn't be allowed to have Pokémon! I'll take you down and then take them off your hands, for the good of the natural world!"), MSGBOX_AUTOCLOSE)
 
     trainerbattle(
         TRAINER_BATTLE_SINGLE,
@@ -168,7 +174,8 @@ script Barrowdeep_ConservatoryRangerKyle_AfterBattle
 
     removeobject(LOCALID_CONSERVATORY_RANGER)
 
-    release
+    special(RemoveCameraObject)
+    releaseall
     end
 }
 
