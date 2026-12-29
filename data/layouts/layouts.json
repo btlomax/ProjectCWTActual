@@ -10580,8 +10580,8 @@
     {
       "id": "LAYOUT_ROUTE5_GALES_EDGE",
       "name": "Route5_Gales_Edge_Layout",
-      "width": 48,
-      "height": 40,
+      "width": 80,
+      "height": 54,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_General",

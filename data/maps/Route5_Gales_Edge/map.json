@@ -16,8 +16,8 @@
   "object_events": [],
   "warp_events": [
     {
-      "x": 38,
-      "y": 4,
+      "x": 63,
+      "y": 9,
       "elevation": 0,
       "dest_map": "MAP_BARROWDEEP",
       "dest_warp_id": "1"
