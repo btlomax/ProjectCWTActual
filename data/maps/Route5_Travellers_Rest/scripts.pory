@@ -1,0 +1,6 @@
+mapscripts Route5_Travellers_Rest_MapScripts {}
+
+script Route5_Travellers_Rest_Heal
+{
+    
+}

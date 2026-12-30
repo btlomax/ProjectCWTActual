@@ -10450,8 +10450,8 @@
       "name": "Weirford_House_Layout",
       "width": 15,
       "height": 12,
-      "border_width": 0,
-      "border_height": 0,
+      "border_width": 2,
+      "border_height": 2,
       "primary_tileset": "gTileset_Building",
       "secondary_tileset": "gTileset_GenericBuilding",
       "border_filepath": "data/layouts/Weirford_House/border.bin",
@@ -10588,6 +10588,18 @@
       "secondary_tileset": "gTileset_Fortree",
       "border_filepath": "data/layouts/Route5_Gales_Edge/border.bin",
       "blockdata_filepath": "data/layouts/Route5_Gales_Edge/map.bin"
+    },
+    {
+      "id": "LAYOUT_ROUTE5_TRAVELLERS_REST",
+      "name": "Route5_Travellers_Rest_Layout",
+      "width": 10,
+      "height": 10,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_Building",
+      "secondary_tileset": "gTileset_HoennBuilding",
+      "border_filepath": "data/layouts/Route5_Travellers_Rest/border.bin",
+      "blockdata_filepath": "data/layouts/Route5_Travellers_Rest/map.bin"
     }
   ]
 }

@@ -1,1 +1,11 @@
 mapscripts Route5_Gales_Edge_MapScripts {}
+
+script Route5_Gales_Edge_HealerSignPost
+{
+    msgbox(format("Traveller's Rest - Come inside and take a break!"), MSGBOX_SIGN)
+}
+
+script Route5_Gales_Edge_DirectionSignPost
+{
+    msgbox(format("<- Fernwell\p-> Barrowdeep"), MSGBOX_SIGN)
+}

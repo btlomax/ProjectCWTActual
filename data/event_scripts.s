@@ -1378,3 +1378,5 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/Barrowdeep/scripts.inc"
 
 	.include "data/maps/Route5_Gales_Edge/scripts.inc"
+
+	.include "data/maps/Route5_Travellers_Rest/scripts.inc"

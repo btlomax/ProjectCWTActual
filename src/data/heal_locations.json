@@ -383,6 +383,12 @@
       "map": "MAP_ALDERBROOK_TOWN_2",
       "x": 9,
       "y": 7
+    },
+    {
+      "id": "HEAL_LOCATION_ROUTE5_GALES_EDGE",
+      "map": "MAP_ROUTE5_GALES_EDGE",
+      "x": 41,
+      "y": 12
     }
   ]
 }
