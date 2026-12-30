@@ -2,5 +2,25 @@ mapscripts Route5_Travellers_Rest_MapScripts {}
 
 script Route5_Travellers_Rest_Heal
 {
+    lock
+    faceplayer
     
+    msgbox(format("Why hello dear, have you just come through the Barrowdeep? Feel free to rest up here.\p"
+        "Would you like to rest and heal your Pokémon?"), MSGBOX_YESNO)
+
+    if (var(VAR_RESULT) == YES) {
+        special(HealPlayerParty)
+        playfanfare(MUS_HEAL)
+        waitfanfare
+        setrespawn(HEAL_LOCATION_ROUTE5_GALES_EDGE)
+
+        msgbox(format("Much better, come back whenever you need to!"), MSGBOX_DEFAULT)
+    }
+    else
+    {
+        msgbox(format("Very well, come back if you change your mind."), MSGBOX_DEFAULT)
+    }
+
+    release
+    end
 }

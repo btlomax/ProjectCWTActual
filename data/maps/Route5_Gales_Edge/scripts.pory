@@ -7,5 +7,150 @@ script Route5_Gales_Edge_HealerSignPost
 
 script Route5_Gales_Edge_DirectionSignPost
 {
-    msgbox(format("<- Fernwell\p-> Barrowdeep"), MSGBOX_SIGN)
+    msgbox(format("<- Fernwell\n-> Barrowdeep"), MSGBOX_SIGN)
+}
+
+script Route5_Gales_Edge_Item_NetBall
+{
+    lock
+    finditem(ITEM_NET_BALL)
+    release
+    end
+}
+
+script Route5_Gales_Edge_Item_Antidote
+{
+    lock
+    finditem(ITEM_ANTIDOTE)
+    release
+    end
+}
+
+script Route5_Gales_Edge_Item_SuperPotion
+{
+    lock
+    finditem(ITEM_SUPER_POTION)
+    release
+    end
+}
+
+script Route5_Gales_Edge_Item_TM_Air_Slash
+{
+    lock
+    finditem(ITEM_TM_HURRICANE)
+    release
+    end
+}
+
+script Route5_Gales_Edge_HikerHenry
+{
+    trainerbattle_single(
+        TRAINER_ROUTE5_HIKER_HENRY,
+        Route5_Gales_Edge_HikerHenry_TrainerPreBattle,
+        Route5_Gales_Edge_HikerHenry_TrainerDefeated
+    )
+    msgbox(Route5_Gales_Edge_HikerHenry_TrainerPostBattle, MSGBOX_AUTOCLOSE)
+    end
+}
+
+script Route5_Gales_Edge_BirdKeeperArthur
+{
+    trainerbattle_single(
+        TRAINER_ROUTE5_BIRD_KEEPER_ARTHUR,
+        Route5_Gales_Edge_BirdKeeperArthur_TrainerPreBattle,
+        Route5_Gales_Edge_BirdKeeperArthur_TrainerDefeated
+    )
+    msgbox(Route5_Gales_Edge_BirdKeeperArthur_TrainerPostBattle, MSGBOX_AUTOCLOSE)
+    end
+}
+
+script Route5_Gales_Edge_YoungsterJamie
+{
+    trainerbattle_single(
+        TRAINER_ROUTE5_YOUNGSTER_JAMIE,
+        Route5_Gales_Edge_YoungsterJamie_TrainerPreBattle,
+        Route5_Gales_Edge_YoungsterJamie_TrainerDefeated
+    )
+    msgbox(Route5_Gales_Edge_YoungsterJamie_TrainerPostBattle, MSGBOX_AUTOCLOSE)
+    end
+}
+
+script Route5_Gales_Edge_GentlemanWalter
+{
+    trainerbattle_single(
+        TRAINER_ROUTE5_GENTLEMAN_WALTER,
+        Route5_Gales_Edge_GentlemanWalter_TrainerPreBattle,
+        Route5_Gales_Edge_GentlemanWalter_TrainerDefeated
+    )
+    msgbox(Route5_Gales_Edge_GentlemanWalter_TrainerPostBattle, MSGBOX_AUTOCLOSE)
+    end
+}
+
+script Route5_Gales_Edge_GetOldRod
+{
+    lock
+    faceplayer
+
+    if (!flag(FLAG_RECEIVED_OLD_ROD))
+    {
+        msgbox(format("'Lo there young trainer, there's nothing like a bit of fishing to calm the mind. Take this Old Rod and give it a try!"), MSGBOX_DEFAULT)
+        giveitem(ITEM_OLD_ROD)
+        setflag(FLAG_RECEIVED_OLD_ROD)
+        msgbox(format("{PLAYER} received the OLD ROD!"), MSGBOX_DEFAULT)
+    }
+    else
+    {
+        msgbox(format("How is the fishing going?"), MSGBOX_DEFAULT)
+    }
+
+    release
+    end
+}
+
+text Route5_Gales_Edge_HikerHenry_TrainerPreBattle {
+    format("There's nothing like a stiff breeze to invigorate you after a long hike!")
+}
+
+text Route5_Gales_Edge_HikerHenry_TrainerDefeated {
+    format("Blown away!")
+}
+
+text Route5_Gales_Edge_HikerHenry_TrainerPostBattle {
+    format("A slight downer after such a refreshing hike.")
+}
+
+text Route5_Gales_Edge_BirdKeeperArthur_TrainerPreBattle {
+    format("The cliffs are the perfect spot for my flying Pokémon!")
+}
+
+text Route5_Gales_Edge_BirdKeeperArthur_TrainerDefeated {
+    format("My wings have been clipped...")
+}
+
+text Route5_Gales_Edge_BirdKeeperArthur_TrainerPostBattle {
+    format("I did have a STARLY, but it flew off when I let it out of its Poké Ball...")
+}
+
+text Route5_Gales_Edge_YoungsterJamie_TrainerPreBattle {
+    format("Check out what I found in the grass!")
+}
+
+text Route5_Gales_Edge_YoungsterJamie_TrainerDefeated {
+    format("No way! I lost?")
+}
+
+text Route5_Gales_Edge_YoungsterJamie_TrainerPostBattle {
+    format("There's a cave down the cliff path, but it's blocked by rocks.")
+}
+
+text Route5_Gales_Edge_GentlemanWalter_TrainerPreBattle {
+    format("You have disturbed my tranquil walk along the cliffs, prepare yourself youngster.")
+}
+
+text Route5_Gales_Edge_GentlemanWalter_TrainerDefeated {
+    format("How thoroughly unexpected.")
+}
+
+text Route5_Gales_Edge_GentlemanWalter_TrainerPostBattle {
+    format("I come here most days, there is a certain peace to be found along the cliffs.")
 }

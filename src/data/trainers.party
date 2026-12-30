@@ -17003,6 +17003,68 @@ Level: 11
 Drilbur
 Level: 12
 
+/* ROUTE 5 - GALES EDGE */
+
+=== TRAINER_ROUTE5_HIKER_HENRY ===
+Name: HENRY
+Class: Hiker
+Pic: Hiker
+Gender: Male
+Music: Hiker
+Double Battle: No
+AI: Basic Trainer
+
+Geodude
+Level: 13
+
+Rockruff
+Level: 14
+
+=== TRAINER_ROUTE5_BIRD_KEEPER_ARTHUR ===
+Name: ARTHUR
+Class: Bird Keeper
+Pic: Bird Keeper
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Rookidee
+Level: 13
+
+Fletchling
+Level: 12
+
+Natu
+Level: 12
+
+=== TRAINER_ROUTE5_YOUNGSTER_JAMIE ===
+Name: JAMIE
+Class: Youngster
+Pic: Youngster
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Electrike
+Level: 15
+
+=== TRAINER_ROUTE5_GENTLEMAN_WALTER ===
+Name: WALTER
+Class: Gentleman
+Pic: Gentleman
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Lotad
+Level: 14
+
+Azurill
+Level: 13
+
 === TRAINER_BARROWDEEP_COLLECTOR_MARVIN ===
 Name: MARVIN
 Class: Collector

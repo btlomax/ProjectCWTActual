@@ -1296,16 +1296,16 @@
 #define FLAG_HIDE_ROUTE4_ACOLYTE_LIN                                0x4CF
 #define FLAG_EXP_SHARE_ENABLED                                      0x4D0
 #define FLAG_HIDE_BARROWDEEP_CONSERVATORY_NPCS                      0x4D1
-#define FLAG_UNUSED_0x4D2                                           0x4D2 // Unused Flag
-#define FLAG_UNUSED_0x4D3                                           0x4D3 // Unused Flag
-#define FLAG_UNUSED_0x4D4                                           0x4D4 // Unused Flag
-#define FLAG_UNUSED_0x4D5                                           0x4D5 // Unused Flag
-#define FLAG_UNUSED_0x4D6                                           0x4D6 // Unused Flag
-#define FLAG_UNUSED_0x4D7                                           0x4D7 // Unused Flag
-#define FLAG_UNUSED_0x4D8                                           0x4D8 // Unused Flag
-#define FLAG_UNUSED_0x4D9                                           0x4D9 // Unused Flag
-#define FLAG_UNUSED_0x4DA                                           0x4DA // Unused Flag
-#define FLAG_UNUSED_0x4DB                                           0x4DB // Unused Flag
+#define FLAG_ITEM_BARROWDEEP_SUPER_POTION                           0x4D2
+#define FLAG_ITEM_BARROWDEEP_STARDUST                               0x4D3
+#define FLAG_ITEM_BARROWDEEP_X_SPEED                                0x4D4
+#define FLAG_ITEM_ROUTE5_GALES_EDGE_NET_BALL                        0x4D5
+#define FLAG_ITEM_ROUTE5_GALES_EDGE_ANTIDOTE                        0x4D6
+#define FLAG_ITEM_ROUTE5_GALES_EDGE_SUPER_POTION                    0x4D7
+#define FLAG_HIDDEN_ITEM_ROUTE5_GALES_EDGE_SHARP_BEAK               0x4D8
+#define FLAG_HIDDEN_ITEM_ROUTE5_GALES_EDGE_TINY_MUSHROOM             0x4D9
+#define FLAG_HIDDEN_ITEM_ROUTE5_GALES_EDGE_REPEL                    0x4DA
+#define FLAG_ITEM_ROUTE5_GALES_EDGE_TM_AIR_SLASH                    0x4DB
 #define FLAG_UNUSED_0x4DC                                           0x4DC // Unused Flag
 #define FLAG_UNUSED_0x4DD                                           0x4DD // Unused Flag
 #define FLAG_UNUSED_0x4DE                                           0x4DE // Unused Flag
