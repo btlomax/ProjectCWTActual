@@ -1269,7 +1269,7 @@
 #define FLAG_WEIRFORD_HOUSE_INITIAL_CLUE_3                          0x4B4
 #define FLAG_WEIRFORD_HOUSE_ALTERED_CLUE_1                          0x4B5
 #define FLAG_WEIRFORD_HOUSE_ALTERED_CLUE_2                          0x4B6
-#define FLAG_WEIRFORD_ACOLYTE_LIN_APPEARS                           0x4B7 // Unused Flag
+#define FLAG_WEIRFORD_ACOLYTE_LIN_APPEARS                           0x4B7 
 #define FLAG_WEIRFORD_HOUSE_DOOR_SEALED                             0x4B8
 #define FLAG_HIDE_WEIRFORD_HOUSE_TOBY                               0x4B9
 #define FLAG_HIDE_WEIRFORD_HOUSE_DOWNSTAIRS_TOBY                    0x4BA
@@ -1305,7 +1305,7 @@
 #define FLAG_HIDDEN_ITEM_ROUTE5_GALES_EDGE_SHARP_BEAK               0x4D8
 #define FLAG_HIDDEN_ITEM_ROUTE5_GALES_EDGE_TINY_MUSHROOM             0x4D9
 #define FLAG_HIDDEN_ITEM_ROUTE5_GALES_EDGE_REPEL                    0x4DA
-#define FLAG_ITEM_ROUTE5_GALES_EDGE_TM_AIR_SLASH                    0x4DB
+#define FLAG_ITEM_ROUTE5_GALES_EDGE_TM_ROCK_SLIDE                   0x4DB
 #define FLAG_UNUSED_0x4DC                                           0x4DC // Unused Flag
 #define FLAG_UNUSED_0x4DD                                           0x4DD // Unused Flag
 #define FLAG_UNUSED_0x4DE                                           0x4DE // Unused Flag

@@ -18,9 +18,10 @@ enum TMHMIndex
 {
     FOREACH_TM(UNPACK_TM_HM_ENUM)
     ENUM_TM_HM_FEINT_ATTACK = 61,
+    ENUM_TM_HM_ROCK_SLIDE = 79,
     FOREACH_HM(UNPACK_TM_HM_ENUM)
     NUM_ALL_MACHINES,
-    NUM_TECHNICAL_MACHINES = 62,
+    NUM_TECHNICAL_MACHINES = 80,
     NUM_HIDDEN_MACHINES = (0 FOREACH_HM(PLUS_ONE)),
 };
 #undef UNPACK_TM_HM_ENUM
@@ -129,6 +130,7 @@ static inline enum TMHMIndex GetItemTMHMIndex(enum Item item)
     FOREACH_TM(UNPACK_ITEM_TO_TM_INDEX)
     FOREACH_HM(UNPACK_ITEM_TO_HM_INDEX)
     case ITEM_TM_FEINT_ATTACK: return ENUM_TM_HM_FEINT_ATTACK + 1;
+    case ITEM_TM80: return ENUM_TM_HM_ROCK_SLIDE + 1;
     default:
         return 0;
     }
@@ -147,6 +149,7 @@ static inline enum Move GetItemTMHMMoveId(enum Item item)
     FOREACH_TM(UNPACK_ITEM_TO_TM_MOVE_ID)
     FOREACH_HM(UNPACK_ITEM_TO_HM_MOVE_ID)
     case ITEM_TM_FEINT_ATTACK: return MOVE_FEINT_ATTACK;
+    case ITEM_TM80: return MOVE_ROCK_SLIDE;
     default:
         return MOVE_NONE;
     }
@@ -165,6 +168,7 @@ static inline enum Item GetTMHMItemIdFromMoveId(enum Move move)
     FOREACH_TM(UNPACK_TM_MOVE_TO_ITEM_ID)
     FOREACH_HM(UNPACK_HM_MOVE_TO_ITEM_ID)
     case MOVE_FEINT_ATTACK: return ITEM_TM_FEINT_ATTACK;
+    case MOVE_ROCK_SLIDE: return ITEM_TM80;
     default:
         return ITEM_NONE;
     }

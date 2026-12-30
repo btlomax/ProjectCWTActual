@@ -44,36 +44,70 @@ Route5_Gales_Edge_Item_SuperPotion::
 	end
 
 
-Route5_Gales_Edge_HikerHenry::
+Route5_Gales_Edge_Item_TM_Rock_Slide::
 # 39 "data/maps/Route5_Gales_Edge/scripts.pory"
+	lock
+# 40 "data/maps/Route5_Gales_Edge/scripts.pory"
+	finditem ITEM_TM_ROCK_SLIDE
+# 41 "data/maps/Route5_Gales_Edge/scripts.pory"
+	release
+	end
+
+
+Route5_Gales_Edge_HikerHenry::
+# 47 "data/maps/Route5_Gales_Edge/scripts.pory"
 	trainerbattle_single TRAINER_ROUTE5_HIKER_HENRY, Route5_Gales_Edge_HikerHenry_TrainerPreBattle, Route5_Gales_Edge_HikerHenry_TrainerDefeated
-# 44 "data/maps/Route5_Gales_Edge/scripts.pory"
+# 52 "data/maps/Route5_Gales_Edge/scripts.pory"
 	msgbox Route5_Gales_Edge_HikerHenry_TrainerPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 
 Route5_Gales_Edge_BirdKeeperArthur::
-# 50 "data/maps/Route5_Gales_Edge/scripts.pory"
+# 58 "data/maps/Route5_Gales_Edge/scripts.pory"
 	trainerbattle_single TRAINER_ROUTE5_BIRD_KEEPER_ARTHUR, Route5_Gales_Edge_BirdKeeperArthur_TrainerPreBattle, Route5_Gales_Edge_BirdKeeperArthur_TrainerDefeated
-# 55 "data/maps/Route5_Gales_Edge/scripts.pory"
+# 63 "data/maps/Route5_Gales_Edge/scripts.pory"
 	msgbox Route5_Gales_Edge_BirdKeeperArthur_TrainerPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 
 Route5_Gales_Edge_YoungsterJamie::
-# 61 "data/maps/Route5_Gales_Edge/scripts.pory"
+# 69 "data/maps/Route5_Gales_Edge/scripts.pory"
 	trainerbattle_single TRAINER_ROUTE5_YOUNGSTER_JAMIE, Route5_Gales_Edge_YoungsterJamie_TrainerPreBattle, Route5_Gales_Edge_YoungsterJamie_TrainerDefeated
-# 66 "data/maps/Route5_Gales_Edge/scripts.pory"
+# 74 "data/maps/Route5_Gales_Edge/scripts.pory"
 	msgbox Route5_Gales_Edge_YoungsterJamie_TrainerPostBattle, MSGBOX_AUTOCLOSE
 	end
 
 
 Route5_Gales_Edge_GentlemanWalter::
-# 72 "data/maps/Route5_Gales_Edge/scripts.pory"
+# 80 "data/maps/Route5_Gales_Edge/scripts.pory"
 	trainerbattle_single TRAINER_ROUTE5_GENTLEMAN_WALTER, Route5_Gales_Edge_GentlemanWalter_TrainerPreBattle, Route5_Gales_Edge_GentlemanWalter_TrainerDefeated
-# 77 "data/maps/Route5_Gales_Edge/scripts.pory"
+# 85 "data/maps/Route5_Gales_Edge/scripts.pory"
 	msgbox Route5_Gales_Edge_GentlemanWalter_TrainerPostBattle, MSGBOX_AUTOCLOSE
 	end
+
+
+Route5_Gales_Edge_GetOldRod::
+# 91 "data/maps/Route5_Gales_Edge/scripts.pory"
+	lock
+# 92 "data/maps/Route5_Gales_Edge/scripts.pory"
+	faceplayer
+# 94 "data/maps/Route5_Gales_Edge/scripts.pory"
+	goto_if_unset FLAG_RECEIVED_OLD_ROD, Route5_Gales_Edge_GetOldRod_2
+# 102 "data/maps/Route5_Gales_Edge/scripts.pory"
+	msgbox Route5_Gales_Edge_GetOldRod_Text_1, MSGBOX_DEFAULT
+Route5_Gales_Edge_GetOldRod_1:
+# 105 "data/maps/Route5_Gales_Edge/scripts.pory"
+	release
+	end
+
+Route5_Gales_Edge_GetOldRod_2:
+# 96 "data/maps/Route5_Gales_Edge/scripts.pory"
+	msgbox Route5_Gales_Edge_GetOldRod_Text_0, MSGBOX_DEFAULT
+# 97 "data/maps/Route5_Gales_Edge/scripts.pory"
+	giveitem ITEM_OLD_ROD
+# 98 "data/maps/Route5_Gales_Edge/scripts.pory"
+	setflag FLAG_RECEIVED_OLD_ROD
+	goto Route5_Gales_Edge_GetOldRod_1
 
 
 Route5_Gales_Edge_HealerSignPost_Text_0:
@@ -86,51 +120,70 @@ Route5_Gales_Edge_DirectionSignPost_Text_0:
 	.string "<- Fernwell\n"
 	.string "-> Barrowdeep$"
 
+Route5_Gales_Edge_GetOldRod_Text_0:
+# 96 "data/maps/Route5_Gales_Edge/scripts.pory"
+	.string "'Lo there young trainer, there's nothing\n"
+	.string "like a bit of fishing to calm the mind.\l"
+	.string "Take this Old Rod and give it a try!$"
+
+Route5_Gales_Edge_GetOldRod_Text_1:
+# 102 "data/maps/Route5_Gales_Edge/scripts.pory"
+	.string "How is the fishing going?$"
+
 Route5_Gales_Edge_HikerHenry_TrainerPreBattle::
-# 81 "data/maps/Route5_Gales_Edge/scripts.pory"
-	.string "Let's see what you can do!$"
+# 109 "data/maps/Route5_Gales_Edge/scripts.pory"
+	.string "There's nothing like a stiff breeze to\n"
+	.string "invigorate you after a long hike!$"
 
 Route5_Gales_Edge_HikerHenry_TrainerDefeated::
-# 85 "data/maps/Route5_Gales_Edge/scripts.pory"
-	.string "You were stronger than I expected.$"
+# 113 "data/maps/Route5_Gales_Edge/scripts.pory"
+	.string "Blown away!$"
 
 Route5_Gales_Edge_HikerHenry_TrainerPostBattle::
-# 89 "data/maps/Route5_Gales_Edge/scripts.pory"
-	.string "The road ahead is full of surprises.$"
+# 117 "data/maps/Route5_Gales_Edge/scripts.pory"
+	.string "I found an item hidden in one of the\n"
+	.string "boulders lying around, you should have\l"
+	.string "a look yourself.$"
 
 Route5_Gales_Edge_BirdKeeperArthur_TrainerPreBattle::
-# 93 "data/maps/Route5_Gales_Edge/scripts.pory"
-	.string "My Pokémon are ready to soar!$"
+# 121 "data/maps/Route5_Gales_Edge/scripts.pory"
+	.string "The cliffs are the perfect spot for my\n"
+	.string "flying Pokémon!$"
 
 Route5_Gales_Edge_BirdKeeperArthur_TrainerDefeated::
-# 97 "data/maps/Route5_Gales_Edge/scripts.pory"
+# 125 "data/maps/Route5_Gales_Edge/scripts.pory"
 	.string "My wings have been clipped...$"
 
 Route5_Gales_Edge_BirdKeeperArthur_TrainerPostBattle::
-# 101 "data/maps/Route5_Gales_Edge/scripts.pory"
-	.string "I need to train harder.$"
+# 129 "data/maps/Route5_Gales_Edge/scripts.pory"
+	.string "I did have a STARLY, but it flew off\n"
+	.string "when I let it out of its Poké Ball...$"
 
 Route5_Gales_Edge_YoungsterJamie_TrainerPreBattle::
-# 105 "data/maps/Route5_Gales_Edge/scripts.pory"
-	.string "Check out my Pokémon!$"
+# 133 "data/maps/Route5_Gales_Edge/scripts.pory"
+	.string "Check out what I found in the grass!$"
 
 Route5_Gales_Edge_YoungsterJamie_TrainerDefeated::
-# 109 "data/maps/Route5_Gales_Edge/scripts.pory"
+# 137 "data/maps/Route5_Gales_Edge/scripts.pory"
 	.string "No way! I lost?$"
 
 Route5_Gales_Edge_YoungsterJamie_TrainerPostBattle::
-# 113 "data/maps/Route5_Gales_Edge/scripts.pory"
-	.string "I'll be ready next time.$"
+# 141 "data/maps/Route5_Gales_Edge/scripts.pory"
+	.string "There's a cave down the cliff path, but\n"
+	.string "it's blocked by rocks.$"
 
 Route5_Gales_Edge_GentlemanWalter_TrainerPreBattle::
-# 117 "data/maps/Route5_Gales_Edge/scripts.pory"
-	.string "Allow me to demonstrate proper\n"
-	.string "technique.$"
+# 145 "data/maps/Route5_Gales_Edge/scripts.pory"
+	.string "You have disturbed my tranquil walk\n"
+	.string "along the cliffs, prepare yourself\l"
+	.string "youngster.$"
 
 Route5_Gales_Edge_GentlemanWalter_TrainerDefeated::
-# 121 "data/maps/Route5_Gales_Edge/scripts.pory"
+# 149 "data/maps/Route5_Gales_Edge/scripts.pory"
 	.string "How thoroughly unexpected.$"
 
 Route5_Gales_Edge_GentlemanWalter_TrainerPostBattle::
-# 125 "data/maps/Route5_Gales_Edge/scripts.pory"
-	.string "A most informative battle.$"
+# 153 "data/maps/Route5_Gales_Edge/scripts.pory"
+	.string "I come here most days, there is a\n"
+	.string "certain peace to be found along the\l"
+	.string "cliffs.$"

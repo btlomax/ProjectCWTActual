@@ -838,6 +838,7 @@ enum __attribute__((packed)) Item
     #undef TO_TMHM_NUMS
 
     ITEM_TM_FEINT_ATTACK = ITEM_TM62,
+    ITEM_TM_ROCK_SLIDE = ITEM_TM80,
 
     // Charms
     ITEM_OVAL_CHARM = 690,

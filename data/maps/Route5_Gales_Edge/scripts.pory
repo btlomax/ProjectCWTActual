@@ -34,10 +34,10 @@ script Route5_Gales_Edge_Item_SuperPotion
     end
 }
 
-script Route5_Gales_Edge_Item_TM_Air_Slash
+script Route5_Gales_Edge_Item_TM_Rock_Slide
 {
     lock
-    finditem(ITEM_TM_HURRICANE)
+    finditem(ITEM_TM_ROCK_SLIDE)
     release
     end
 }
@@ -96,7 +96,6 @@ script Route5_Gales_Edge_GetOldRod
         msgbox(format("'Lo there young trainer, there's nothing like a bit of fishing to calm the mind. Take this Old Rod and give it a try!"), MSGBOX_DEFAULT)
         giveitem(ITEM_OLD_ROD)
         setflag(FLAG_RECEIVED_OLD_ROD)
-        msgbox(format("{PLAYER} received the OLD ROD!"), MSGBOX_DEFAULT)
     }
     else
     {
@@ -116,7 +115,7 @@ text Route5_Gales_Edge_HikerHenry_TrainerDefeated {
 }
 
 text Route5_Gales_Edge_HikerHenry_TrainerPostBattle {
-    format("A slight downer after such a refreshing hike.")
+    format("I found an item hidden in one of the boulders lying around, you should have a look yourself.")
 }
 
 text Route5_Gales_Edge_BirdKeeperArthur_TrainerPreBattle {
