@@ -117,7 +117,7 @@ Route5_Gales_Edge_HealerSignPost_Text_0:
 
 Route5_Gales_Edge_DirectionSignPost_Text_0:
 # 10 "data/maps/Route5_Gales_Edge/scripts.pory"
-	.string "<- Fernwell\n"
+	.string "<- Mosswell\n"
 	.string "-> Barrowdeep$"
 
 Route5_Gales_Edge_GetOldRod_Text_0:

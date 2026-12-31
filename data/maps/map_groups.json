@@ -42,7 +42,8 @@
     "gMapGroup_Route3",
     "gMapGroup_WeirfordTown",
     "gMapGroup_Route4MountainPass",
-    "gMapGroup_Route5_Gales_Edge"
+    "gMapGroup_Route5_Gales_Edge",
+    "gMapGroup_Fernwell"
   ],
   "gMapGroup_TownsAndRoutes": [
     "PetalburgCity",
@@ -681,5 +682,9 @@
   "gMapGroup_Route5_Gales_Edge": [
     "Route5_Gales_Edge",
     "Route5_Travellers_Rest"
+  ],
+  "gMapGroup_Fernwell": [
+    "Fernwell",
+    "Fernwell_GymArea"
   ]
 }

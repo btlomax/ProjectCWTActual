@@ -389,6 +389,18 @@
       "map": "MAP_ROUTE5_GALES_EDGE",
       "x": 41,
       "y": 12
+    },
+    {
+      "id": "HEAL_LOCATION_FERNWELL",
+      "map": "MAP_FERNWELL",
+      "x": 33,
+      "y": 11
+    },
+    {
+      "id": "HEAL_LOCATION_ROUTE5_GALES_EDGE_2",
+      "map": "MAP_ROUTE5_GALES_EDGE",
+      "x": 32,
+      "y": 26
     }
   ]
 }

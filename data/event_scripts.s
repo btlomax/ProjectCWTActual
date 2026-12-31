@@ -1380,3 +1380,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/Route5_Gales_Edge/scripts.inc"
 
 	.include "data/maps/Route5_Travellers_Rest/scripts.inc"
+
+	.include "data/maps/Fernwell/scripts.inc"
+
+	.include "data/maps/Fernwell_GymArea/scripts.inc"

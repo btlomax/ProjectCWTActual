@@ -417,4 +417,4 @@ Barrowdeep_RuinManiacEdgar_TrainerPostBattle::
 # 250 "data/maps/Barrowdeep/scripts.pory"
 	.string "There are some rocks that look like\n"
 	.string "they could be broken, but I don't have\l"
-	.string "the badge from Fernwell...$"
+	.string "the badge from Mosswell...$"

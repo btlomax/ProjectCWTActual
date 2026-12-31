@@ -248,7 +248,7 @@ text Barrowdeep_RuinManiacEdgar_TrainerDefeated {
 }
 
 text Barrowdeep_RuinManiacEdgar_TrainerPostBattle {
-    format("There are some rocks that look like they could be broken, but I don't have the badge from Fernwell...")
+    format("There are some rocks that look like they could be broken, but I don't have the badge from Mosswell...")
 }
 
 script Barrowdeep_Item_EscapeRope {

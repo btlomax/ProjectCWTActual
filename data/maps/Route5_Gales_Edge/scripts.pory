@@ -7,7 +7,7 @@ script Route5_Gales_Edge_HealerSignPost
 
 script Route5_Gales_Edge_DirectionSignPost
 {
-    msgbox(format("<- Fernwell\n-> Barrowdeep"), MSGBOX_SIGN)
+    msgbox(format("<- Mosswell\n-> Barrowdeep"), MSGBOX_SIGN)
 }
 
 script Route5_Gales_Edge_Item_NetBall

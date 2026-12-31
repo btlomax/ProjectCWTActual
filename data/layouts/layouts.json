@@ -10600,6 +10600,30 @@
       "secondary_tileset": "gTileset_GenericBuilding",
       "border_filepath": "data/layouts/Route5_Travellers_Rest/border.bin",
       "blockdata_filepath": "data/layouts/Route5_Travellers_Rest/map.bin"
+    },
+    {
+      "id": "LAYOUT_FERNWELL",
+      "name": "Fernwell_Layout",
+      "width": 46,
+      "height": 53,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Petalburg",
+      "border_filepath": "data/layouts/Fernwell/border.bin",
+      "blockdata_filepath": "data/layouts/Fernwell/map.bin"
+    },
+    {
+      "id": "LAYOUT_FERNWELL_GYM_AREA",
+      "name": "Fernwell_GymArea_Layout",
+      "width": 26,
+      "height": 20,
+      "border_width": 2,
+      "border_height": 2,
+      "primary_tileset": "gTileset_General",
+      "secondary_tileset": "gTileset_Petalburg",
+      "border_filepath": "data/layouts/Fernwell_GymArea/border.bin",
+      "blockdata_filepath": "data/layouts/Fernwell_GymArea/map.bin"
     }
   ]
 }
