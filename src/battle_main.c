@@ -423,6 +423,7 @@ const struct TrainerClass gTrainerClasses[TRAINER_CLASS_COUNT] =
     [TRAINER_CLASS_ACOLYTE] =              { _("ACOLYTE"), 8, BALL_POKE },
     [TRAINER_CLASS_ABBESS] =               { _("ABBESS"), 25, BALL_POKE },
     [TRAINER_CLASS_CORPO] =                { _("CORPO"), 10, BALL_POKE },
+    [TRAINER_CLASS_GREYSTOKE_HEIR] =     { _("GREYSTOKE HEIR"), 35, BALL_ULTRA },
 };
 
 static void (*const sTurnActionsFuncsTable[])(void) =

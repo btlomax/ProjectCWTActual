@@ -1384,3 +1384,7 @@ EventScript_PalletTown_PlayersHouse_2F_TurnOnPC::
 	.include "data/maps/Fernwell/scripts.inc"
 
 	.include "data/maps/Fernwell_GymArea/scripts.inc"
+
+	.include "data/maps/Fernwell_PokeCentre/scripts.inc"
+
+	.include "data/maps/Fernwell_PokeMart/scripts.inc"

@@ -685,6 +685,8 @@
   ],
   "gMapGroup_Fernwell": [
     "Fernwell",
-    "Fernwell_GymArea"
+    "Fernwell_GymArea",
+    "Fernwell_PokeCentre",
+    "Fernwell_PokeMart"
   ]
 }

@@ -276,8 +276,9 @@
 #define VAR_WEIRFORD_HOUSE_STATE                          0x40FE
 #define VAR_PLAYER_MORALITY                               0x40FF
 #define VAR_BARROWDEEP_STATE                              0x4100
+#define VAR_FERNWELL_STATE                                0x4101
 
-#define VARS_END                                         0x4100
+#define VARS_END                                         0x4101
 #define VARS_COUNT                                       (VARS_END - VARS_START + 1)
 
 #define SPECIAL_VARS_START            0x8000

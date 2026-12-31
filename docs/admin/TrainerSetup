@@ -33,6 +33,40 @@ Pictures (92 unique entries)
  Music
   Aqua ,  Cool ,  Elite Four ,  Female ,  Girl ,  Hiker ,  Intense ,  Interviewer ,  Magma ,  Male ,  Rich ,  Suspicious ,  Swimmer ,  Twins
 
+AI
+
+ CHECK_BAD_MOVE — avoids ineffective or failing moves.
+• TRY_TO_FAINT — prioritizes KO moves.
+• CHECK_VIABILITY — evaluates damage and move effects.
+• FORCE_SETUP_FIRST_TURN — prioritizes setup on turn one.
+• RISKY — favors aggressive, high-damage, lower-accuracy plays.
+• TRY_TO_2HKO — favors OHKO/2HKO moves.
+• PREFER_BATON_PASS — favors setup and Baton Pass.
+• HP_AWARE — considers HP thresholds when choosing moves.
+• POWERFUL_STATUS — prioritizes weather, terrain, hazards, screens, etc.
+• WILL_SUICIDE — favors Explosion, Memento, Final Gambit, and similar moves.
+• PREFER_STATUS_MOVES — favors status moves.
+• STALL — favors trapping, defensive boosts, poison, and Protect.
+• SMART_SWITCHING — makes more intelligent mid-battle switches.
+• SMART_MON_CHOICES — chooses better Pokémon after switches or KOs.
+• SEQUENCE_SWITCHING — sends Pokémon out in party order and never voluntarily switches.
+• ACE_POKEMON — reserves the final Pokémon until last.
+• DOUBLE_ACE_POKEMON — reserves the final two Pokémon.
+• OMNISCIENT — knows the player’s moves, items, and abilities.
+• KNOW_OPPONENT_PARTY — knows the player’s entire species lineup.
+• ASSUME_STAB — assumes the player has STAB moves.
+• ASSUME_STATUS_MOVES — probabilistically assumes certain status moves.
+• CONSERVATIVE — assumes minimum damage rolls.
+• PREFER_HIGHEST_DAMAGE_MOVE — favors maximum damage regardless of accuracy/effects.
+• PREDICT_SWITCH — predicts player switches.
+• PREDICT_INCOMING_MON — scores moves against the predicted switch-in.
+• PREDICT_MOVE — predicts the player’s move.
+• PP_STALL_PREVENTION — adapts to repeated immunity-switching.
+• WEIGH_ABILITY_PREDICTION — predicts abilities using their AI ratings.
+• RANDOMIZE_SWITCHIN — randomizes between equally suitable switch-ins.
+• RANDOMIZE_PARTY_INDICES — randomizes the trainer’s party order.
+• ATTACKS_PARTNER — allows attacking its partner in doubles.
+
  SFX
  SE_USE_ITEM, SE_PC_LOGIN, SE_PC_OFF, SE_PC_ON, SE_SELECT, SE_WIN_OPEN,
 SE_WALL_HIT, SE_DOOR, SE_EXIT, SE_LEDGE, SE_BIKE_BELL, SE_NOT_EFFECTIVE,

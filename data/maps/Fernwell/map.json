@@ -24,18 +24,40 @@
       "direction": "up"
     }
   ],
-  "object_events": [],
+  "object_events": [
+    {
+      "local_id": "LOCALID_MOSSWELL_LIN",
+      "graphics_id": "OBJ_EVENT_GFX_EXPERT_M",
+      "x": 20,
+      "y": 14,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_NONE",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "Fernwell_Acolyte_Lin_First_Rival_Battle",
+      "flag": "FLAG_ACOLYTE_LIN_FERNWELL"
+    },
+    {
+      "local_id": "LOCALID_MOSSWELL_GREYSTOKE_HEIR_ALDRIC",
+      "graphics_id": "OBJ_EVENT_GFX_STEVEN",
+      "x": 30,
+      "y": 14,
+      "elevation": 0,
+      "movement_type": "MOVEMENT_TYPE_FACE_LEFT",
+      "movement_range_x": 0,
+      "movement_range_y": 0,
+      "trainer_type": "TRAINER_TYPE_NONE",
+      "trainer_sight_or_berry_tree_id": "0",
+      "script": "NULL",
+      "flag": "FLAG_ALDRIC_GREYSTOKE_FERNWELL"
+    }
+  ],
   "warp_events": [
     {
       "x": 33,
       "y": 10,
-      "elevation": 0,
-      "dest_map": "MAP_FERNWELL",
-      "dest_warp_id": "0"
-    },
-    {
-      "x": 36,
-      "y": 18,
       "elevation": 0,
       "dest_map": "MAP_FERNWELL",
       "dest_warp_id": "0"
@@ -51,15 +73,8 @@
       "x": 20,
       "y": 13,
       "elevation": 0,
-      "dest_map": "MAP_FERNWELL",
-      "dest_warp_id": "0"
-    },
-    {
-      "x": 5,
-      "y": 17,
-      "elevation": 0,
-      "dest_map": "MAP_FERNWELL",
-      "dest_warp_id": "0"
+      "dest_map": "MAP_FERNWELL_POKE_CENTRE",
+      "dest_warp_id": "1"
     },
     {
       "x": 1,
@@ -72,7 +87,7 @@
       "x": 9,
       "y": 17,
       "elevation": 0,
-      "dest_map": "MAP_FERNWELL",
+      "dest_map": "MAP_FERNWELL_POKE_MART",
       "dest_warp_id": "0"
     }
   ],

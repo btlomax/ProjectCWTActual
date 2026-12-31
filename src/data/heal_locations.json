@@ -393,8 +393,8 @@
     {
       "id": "HEAL_LOCATION_FERNWELL",
       "map": "MAP_FERNWELL",
-      "x": 33,
-      "y": 11
+      "x": 20,
+      "y": 14
     },
     {
       "id": "HEAL_LOCATION_ROUTE5_GALES_EDGE_2",

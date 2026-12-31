@@ -31,3 +31,5 @@ Encounter rates too high - REDUCED
 
 TO DO
 Edit NPCs so Conservatory members are unique
+Add NPCs to Poke Centres and Poke Marts
+Redo Weirford Gym interior

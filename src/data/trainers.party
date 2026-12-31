@@ -17113,9 +17113,27 @@ Level: 13
 Houndour
 Level: 14
 
-/*
-* PROJECT CWT TRAINERS
-*/
+/* MOSSWELL - ALDRIC GREYSTOKE */
+
+=== TRAINER_MOSSWELL_ALDRIC_GREYSTOKE ===
+Name: ALDRIC
+Class: Greystoke Heir
+Pic: Steven
+Gender: Male
+Music: Intense
+Double Battle: No
+AI: Check Bad Move / Ace Pokemon
+
+Lombre
+Level: 16
+
+Rockruff
+Level: 16
+
+Absol
+Level: 17
+
+/* PROJECT CWT TRAINERS */
 
 /* ROUTE 2 - MEADOWVALE FARM */
 

@@ -1,0 +1,39 @@
+mapscripts Fernwell_PokeMart_MapScripts {}
+
+script Fernwell_PokeMart_EventScript_MartEmployee
+{
+    lock
+    faceplayer
+    message("How may I help you?$")
+    waitmessage
+    if (flag(FLAG_SYS_POKEDEX_GET)) {
+        pokemart(Fernwell_PokeMart_ItemsWithPokeBalls)
+    }
+    else {
+        pokemart(Fernwell_PokeMart_Items)
+    }
+    msgbox(format("Thank you, please come again!"), MSGBOX_DEFAULT)
+    release
+    end
+}
+
+raw `
+.align 2
+Fernwell_PokeMart_Items::
+    .2byte ITEM_POTION
+    .2byte ITEM_ANTIDOTE
+    .2byte ITEM_PARALYZE_HEAL
+    .2byte ITEM_REPEL
+    .2byte ITEM_ESCAPE_ROPE
+    .2byte ITEM_NONE
+
+.align 2
+Fernwell_PokeMart_ItemsWithPokeBalls::
+    .2byte ITEM_POKE_BALL
+    .2byte ITEM_POTION
+    .2byte ITEM_ANTIDOTE
+    .2byte ITEM_PARALYZE_HEAL
+    .2byte ITEM_REPEL
+    .2byte ITEM_ESCAPE_ROPE
+    .2byte ITEM_NONE
+`

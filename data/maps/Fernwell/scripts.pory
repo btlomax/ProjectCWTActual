@@ -1,1 +1,165 @@
-mapscripts Fernwell_MapScripts {}
+mapscripts Fernwell_MapScripts
+{
+    MAP_SCRIPT_ON_TRANSITION: Fernwell_OnTransition
+}
+
+script Fernwell_OnTransition
+{
+    if (var(VAR_FERNWELL_STATE) > 0)
+    {
+        setflag(FLAG_ACOLYTE_LIN_FERNWELL)
+        removeobject(LOCALID_MOSSWELL_LIN)
+        setflag(FLAG_ALDRIC_GREYSTOKE_FERNWELL)
+        removeobject(LOCALID_MOSSWELL_GREYSTOKE_HEIR_ALDRIC)
+    }
+    else
+    {
+        clearflag(FLAG_ACOLYTE_LIN_FERNWELL)
+        addobject(LOCALID_MOSSWELL_LIN)
+        setflag(FLAG_ALDRIC_GREYSTOKE_FERNWELL)
+        removeobject(LOCALID_MOSSWELL_GREYSTOKE_HEIR_ALDRIC)
+    }
+
+    end
+}
+
+script Fernwell_Acolyte_Lin_First_Rival_Battle
+{
+    lock
+    faceplayer
+
+    msgbox(format("Ah, I see you've made it...\p"
+    "...\p"
+    "I won't lie to you child, I'm thoroughly disappointed to see you, I-\p"
+    "{FONT_NARROW}Lin stops abruptly and looks over your shoulder at something in the distance.{FONT_NORMAL}\p"
+    "...\p"
+    "I take it back actually, this might just make up for standing in the rain, waiting for you.\p"
+    "Prepare yourself, an heir approaches.") MSGBOX_DEFAULT)
+
+    clearflag(FLAG_ALDRIC_GREYSTOKE_FERNWELL)
+    addobject(LOCALID_MOSSWELL_GREYSTOKE_HEIR_ALDRIC)
+
+    applymovement(LOCALID_MOSSWELL_GREYSTOKE_HEIR_ALDRIC, Fernwell_Aldric_Move_Towards_Player)
+    waitmovement(LOCALID_MOSSWELL_GREYSTOKE_HEIR_ALDRIC)
+
+    applymovement(LOCALID_PLAYER, Fernwell_Player_Turn_Right)
+    waitmovement(LOCALID_PLAYER)
+
+    msgbox(format("{FONT_NARROW}A young man stands before you, grey of hair, grey of eye.\p"
+    "He's wearing a finely tailored, waterproof coat, one that makes him seem entirely at home in the rain-heavy quiet of Mosswell."
+    "As the rain continues to fall, the world seems to close in around you both, the weight of his presence wrapping you in an invisible shroud. Then, he speaks.{FONT_NORMAL}"), MSGBOX_DEFAULT)
+
+    msgbox(format("GREY HEIR: Not exactly dressed for the weather, are you?\p"
+    "Yet, something about you... something familiar, perhaps? I feel a certain kinship, though you most certainly aren't a Greystoke.\p"
+    "...\p"
+    "You don't recognise the name? The name of one of the Great Houses? No?\p"
+    "...\p"
+    "{FONT_NARROW}The grey heir's eyes flicker over your shoulder towards Lin, before settling back on you.{FONT_NORMAL}\p"
+    "You have a Convent Arbiter standing behind you, yet you know nothing of the history that brought us here?\p"
+    "...\p"
+    "Well, since you're standing on Greystoke ground, allow me to educate you."), MSGBOX_DEFAULT)
+
+    trainerbattle_single(
+        TRAINER_MOSSWELL_ALDRIC_GREYSTOKE,
+        Fernwell_Aldric_TrainerPreBattle,
+        Fernwell_Aldric_TrainerDefeated,
+        Fernwell_Aldric_PostBattle
+    )
+}
+
+script Fernwell_Aldric_PostBattle
+{
+    msgbox(format("ALDRIC: A thorough education, indeed. But that wasn't luck, who are you? Where have you come from?"), MSGBOX_DEFAULT)
+
+    applymovement(LOCALID_PLAYER, Fernwell_Player_Move_Down)
+    waitmovement(LOCALID_PLAYER)
+
+    applymovement(LOCALID_MOSSWELL_LIN, Fernwell_Lin_Move_Forward)
+    waitmovement(LOCALID_MOSSWELL_LIN)
+
+    msgbox(format("LIN: That's enough, Greystoke.\p"
+    "Who they are and where they've come from is Convent business.\p"
+    "You got sloppy on your own turf, and a stranger took advantage of it. Don't flatter yourself by inventing mysteries. Leave it at that."), MSGBOX_DEFAULT)
+
+    msgbox(format("{FONT_NARROW}The sudden steel in Lin's voice catches you, and Aldric, off guard. There is more to this, and him, than meets the eye.{FONT_NORMAL}"), MSGBOX_DEFAULT)
+    msgbox(format("ALDRIC: Hmph, very well, Arbiter. It's been a long time since the Convent walked these roads. I'd hoped the stories about your kind were exaggerated. Alas, Grandmother was right.\p"
+    "As for you, stranger, I hope you've learned something today. I may be the first of the Houses you've encountered, but the others will follow in due time.\p"
+    "See you on the Path."), MSGBOX_DEFAULT)
+
+    applymovement(LOCALID_MOSSWELL_GREYSTOKE_HEIR_ALDRIC, Fernwell_Aldric_Move_Away)
+    waitmovement(LOCALID_MOSSWELL_GREYSTOKE_HEIR_ALDRIC)
+
+    setflag(FLAG_ALDRIC_GREYSTOKE_FERNWELL)
+    removeobject(LOCALID_MOSSWELL_GREYSTOKE_HEIR_ALDRIC)
+
+    applymovement(LOCALID_MOSSWELL_LIN, Fernwell_Lin_Turn_Right)
+    waitmovement(LOCALID_MOSSWELL_LIN)
+
+    msgbox(format("...Heal your Pokémon and then go find the Mosswell gym leader to the north of the town.\p"
+    "{FONT_NARROW}Lin hesitates, seemingly unsure of what to say next.{FONT_NORMAL}\p"
+    "...\p"
+    "You did well there. The Greystokes are an old and powerful family of trainers. But don't get ahead of yourself, there are more challenges ahead.\p I'll be waiting at the gym.")
+    , MSGBOX_DEFAULT)
+
+    applymovement(LOCALID_MOSSWELL_LIN, Fernwell_Lin_Move_Away)
+    waitmovement(LOCALID_MOSSWELL_LIN)
+
+    setflag(FLAG_ACOLYTE_LIN_FERNWELL)
+    removeobject(LOCALID_MOSSWELL_LIN)
+
+    setvar(VAR_FERNWELL_STATE, 1)
+    release
+    end
+}
+
+text Fernwell_Aldric_TrainerPreBattle {
+    format("Prepare yourself for battle, trainer. Aldric Greystoke awaits.")
+}
+
+text Fernwell_Aldric_TrainerDefeated {
+    format("Fascinating. I didn't expect a lesson in return.")
+}
+
+movement Fernwell_Aldric_Move_Towards_Player
+{
+    walk_left * 6
+    step_end
+}
+
+movement Fernwell_Aldric_Move_Away
+{
+    walk_right * 6
+    step_end
+}
+
+movement Fernwell_Player_Turn_Right
+{
+    face_right
+    step_end
+}
+
+movement Fernwell_Player_Move_Down
+{
+    walk_down
+    face_right
+    step_end
+}
+
+movement Fernwell_Lin_Move_Forward
+{
+    walk_right
+    step_end
+}
+
+movement Fernwell_Lin_Turn_Right
+{
+    face_down
+    step_end
+}
+
+movement Fernwell_Lin_Move_Away
+{
+    walk_right * 3
+    walk_up * 6
+    step_end
+}
