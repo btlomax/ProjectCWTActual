@@ -15277,41 +15277,6 @@
         {
           "map": "MAP_ROUTE5_GALES_EDGE",
           "base_label": "gRoute5_Gales_Edge",
-          "land_mons_6": {
-            "encounter_rate": 22,
-            "mons": [
-              {
-                "min_level": 11,
-                "max_level": 13,
-                "species": "SPECIES_ELECTRIKE"
-              },
-              {
-                "min_level": 11,
-                "max_level": 12,
-                "species": "SPECIES_LOTAD"
-              },
-              {
-                "min_level": 11,
-                "max_level": 13,
-                "species": "SPECIES_AZURILL"
-              },
-              {
-                "min_level": 11,
-                "max_level": 13,
-                "species": "SPECIES_DRIFLOON"
-              },
-              {
-                "min_level": 11,
-                "max_level": 13,
-                "species": "SPECIES_NATU"
-              },
-              {
-                "min_level": 10,
-                "max_level": 10,
-                "species": "SPECIES_ROCKRUFF"
-              }
-            ]
-          },
           "fishing_mons": {
             "encounter_rate": 20,
             "mons": [
@@ -15364,6 +15329,41 @@
                 "min_level": 25,
                 "max_level": 25,
                 "species": "SPECIES_DRATINI"
+              }
+            ]
+          },
+          "land_mons_6": {
+            "encounter_rate": 22,
+            "mons": [
+              {
+                "min_level": 11,
+                "max_level": 13,
+                "species": "SPECIES_ELECTRIKE"
+              },
+              {
+                "min_level": 11,
+                "max_level": 12,
+                "species": "SPECIES_LOTAD"
+              },
+              {
+                "min_level": 11,
+                "max_level": 13,
+                "species": "SPECIES_AZURILL"
+              },
+              {
+                "min_level": 11,
+                "max_level": 13,
+                "species": "SPECIES_DRIFLOON"
+              },
+              {
+                "min_level": 11,
+                "max_level": 13,
+                "species": "SPECIES_NATU"
+              },
+              {
+                "min_level": 10,
+                "max_level": 10,
+                "species": "SPECIES_ROCKRUFF"
               }
             ]
           }
