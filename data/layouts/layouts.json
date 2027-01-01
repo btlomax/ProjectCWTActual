@@ -10616,12 +10616,12 @@
     {
       "id": "LAYOUT_FERNWELL_GYM_AREA",
       "name": "Fernwell_GymArea_Layout",
-      "width": 26,
-      "height": 20,
+      "width": 36,
+      "height": 30,
       "border_width": 2,
       "border_height": 2,
       "primary_tileset": "gTileset_General",
-      "secondary_tileset": "gTileset_Petalburg",
+      "secondary_tileset": "gTileset_Lilycove",
       "border_filepath": "data/layouts/Fernwell_GymArea/border.bin",
       "blockdata_filepath": "data/layouts/Fernwell_GymArea/map.bin"
     },

@@ -47,7 +47,7 @@ script Fernwell_Acolyte_Lin_First_Rival_Battle
 
     msgbox(format("{FONT_NARROW}A young man stands before you, grey of hair, grey of eye.\p"
     "He's wearing a finely tailored, waterproof coat, one that makes him seem entirely at home in the rain-heavy quiet of Mosswell."
-    "As the rain continues to fall, the world seems to close in around you both, the weight of his presence wrapping you in an invisible shroud. Then, he speaks.{FONT_NORMAL}"), MSGBOX_DEFAULT)
+    "As the rain continues to fall, the world seems to close in around you both, the weight of his presence wrapping you in an invisible shroud.\pThen, he speaks.{FONT_NORMAL}"), MSGBOX_DEFAULT)
 
     msgbox(format("GREY HEIR: Not exactly dressed for the weather, are you?\p"
     "Yet, something about you... something familiar, perhaps? I feel a certain kinship, though you most certainly aren't a Greystoke.\p"
