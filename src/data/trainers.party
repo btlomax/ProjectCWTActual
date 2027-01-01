@@ -17133,6 +17133,70 @@ Level: 16
 Absol
 Level: 17
 
+=== TRAINER_MOSSWELL_GROUNDSKEEPER_1 ===
+Name: JOSH
+Class: Groundskeeper
+Pic: Camper
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Psyduck
+Level: 16
+
+Kricketune
+Level: 16
+
+=== TRAINER_MOSSWELL_GROUNDSKEEPER_2 ===
+Name: TINA
+Class: Groundskeeper
+Pic: Camper
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Budew
+Level: 17
+
+Corphish
+Level: 16
+
+
+=== TRAINER_MOSSWELL_GROUNDSKEEPER_3 ===
+Name: SEAN
+Class: Groundskeeper
+Pic: Camper
+Gender: Male
+Music: Male
+Double Battle: No
+AI: Basic Trainer
+
+Marill
+Level: 17
+
+Whirlipede
+Level: 17
+
+=== TRAINER_MOSSWELL_LEADER_KATRINA ===
+Name: KATRINA
+Class: Leader
+Pic: Aroma Lady
+Gender: Female
+Music: Girl
+Double Battle: No
+AI: Check Bad Move / Try To Faint / Check Viability / Ace Pokemon
+
+Lombre
+Level: 18
+
+Whirlipede
+Level: 19
+
+Poliwhirl
+Level: 20
+
 /* PROJECT CWT TRAINERS */
 
 /* ROUTE 2 - MEADOWVALE FARM */

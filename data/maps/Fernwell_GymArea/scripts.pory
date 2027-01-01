@@ -24,14 +24,106 @@ script Fernwell_GymArea_OnTransition
     end
 }
 
+script Fernwell_GymArea_Lin
+{
+    lock
+    faceplayer
+
+    if(flag(!FLAG_BADGE02_GET))
+    {
+          msgbox(format(
+        "Ah, there you are. Greystoke was right about one thing, I'm not really dressed for the weather at all.\p"
+        "WHY is it ALWAYS RAINING HERE?! Who decided it was a good idea to build a town in such a place?! BAH! My robes are soaked!\p"
+        "Welcome to the Mosswell Gym, or the 'Mosswell Open Air Proving Ground,' as they insist on calling it. Pretentious twits if you ask me...\p"
+        "Word travels fast, so unlike the first Gym, Katrina's at least had some warning. It's still a half-flooded mess, hardly ready for a proper challenge"
+        "after generations of neglect, but her family's held this place a long time. You can feel the weight of that history in the air... No wait, that's just the rain again. BAH!\p"
+        "The waterfall won't open by itself. Read the plaque, and figure out the rest."
+        "Don't expect me to hold your umbrella. Who knows, I could be home for supper if you slip up here.\p"
+        "OK? Off you pop then.\p"
+         ), MSGBOX_DEFAULT)
+    }
+    else
+    {
+        msgbox(format("...One badge could have been a fluke, but two? And beating the Greystoke heir in his own town?\p"
+        "...\p"
+        "No, it can't be, how silly of me. Two unprepared gym leaders and a soppy little heir is nothing to write home about just yet.\p"
+        "Speaking of writing, I should report back to the Abbess. I heard a bit of a ruckus over in the town whilst you were splashing around in there. Be a dear and have a look whilst I figure out this wretched "
+        "PokéNav. Honestly, give me a Rookidee and a wax seal any day... Go on, bugger off."), MSGBOX_DEFAULT)
+    }
+
+    release
+    end
+}
+
+script Fernwell_GymArea_Groundskeeper1
+{
+    if (flag(TRAINER_FLAGS_START + TRAINER_MOSSWELL_GROUNDSKEEPER_1))
+    {
+        msgbox(Fernwell_GymArea_Groundskeeper1_PostBattleText, MSGBOX_AUTOCLOSE)
+        end
+    }
+
+    trainerbattle_single(
+        TRAINER_MOSSWELL_GROUNDSKEEPER_1,
+        Fernwell_GymArea_Groundskeeper1_TrainerPreBattle,
+        Fernwell_GymArea_Groundskeeper1_TrainerDefeated
+    )
+}
+
+script Fernwell_GymArea_Groundskeeper2
+{
+    if (flag(TRAINER_FLAGS_START + TRAINER_MOSSWELL_GROUNDSKEEPER_2))
+    {
+        msgbox(Fernwell_GymArea_Groundskeeper2_PostBattleText, MSGBOX_AUTOCLOSE)
+        end
+    }
+
+    trainerbattle_single(
+        TRAINER_MOSSWELL_GROUNDSKEEPER_2,
+        Fernwell_GymArea_Groundskeeper2_TrainerPreBattle,
+        Fernwell_GymArea_Groundskeeper2_TrainerDefeated
+    )
+}
+
+script Fernwell_GymArea_Groundskeeper3
+{
+    if (flag(TRAINER_FLAGS_START + TRAINER_MOSSWELL_GROUNDSKEEPER_3))
+    {
+        msgbox(format("You're really something, washed us all away like dust in the rain. Read that sign there, it'll give you a clue on what to do next."), MSGBOX_DEFAULT)
+        end
+    }
+
+    trainerbattle_single(
+        TRAINER_MOSSWELL_GROUNDSKEEPER_3,
+        Fernwell_GymArea_Groundskeeper3_TrainerPreBattle,
+        Fernwell_GymArea_Groundskeeper3_TrainerDefeated
+    )
+    setvar(VAR_FERNWELL_GYM_STATE, 1)
+}
+
+script Fernwell_GymArea_ClueSign
+{
+    lock
+    msgbox(format("Head west. Count the flowers carefully."), MSGBOX_SIGN)
+    release
+    end
+}
+
 script Fernwell_GymArea_PuzzleSign1
 {
     lock
 
     if (var(VAR_FERNWELL_GYM_PUZZLE_STATE) == 0)
     {
-        msgbox(format("A hidden switch! It clicks when you press it."), MSGBOX_SIGN)
-        setvar(VAR_FERNWELL_GYM_PUZZLE_STATE, 1)
+        if (var(VAR_FERNWELL_GYM_STATE) == 1)
+        {
+            msgbox(format("A hidden switch! It clicks when you press it."), MSGBOX_SIGN)
+            setvar(VAR_FERNWELL_GYM_PUZZLE_STATE, 1)
+        }
+        else
+        {
+            msgbox(format("There's something else to do first."), MSGBOX_SIGN)
+        }
     }
     elif (var(VAR_FERNWELL_GYM_PUZZLE_STATE) == 3)
     {
@@ -45,6 +137,89 @@ script Fernwell_GymArea_PuzzleSign1
 
     release
     end
+}
+
+script Fernwell_GymArea_LeaderKatrina
+{
+    lock
+    faceplayer
+
+    msgbox(format("I was expecting a Greystoke, or perhaps an Ironwing when I heard the news from Milo. But instead, it's you who stands before me.\p"
+    "No matter. Word travels fast, even out to this flooded corner of Mosswell. It's been generations since these grounds saw a proper challenge, and we've barely had time to drain the stones-let alone restore them.\p"
+    "Still, my family has kept watch over this glade through every storm. You've beaten my keepers, cleared the switches, and stilled the falls.\p"
+    "Let's see if you can weather what's left!"))
+
+     trainerbattle_single(
+        TRAINER_MOSSWELL_LEADER_KATRINA,
+        Fernwell_GymArea_LeaderKatrina_TrainerPreBattle,
+        Fernwell_GymArea_LeaderKatrina_TrainerDefeated,
+        Fernwell_GymArea_LeaderKatrina_PostBattle
+    )
+}
+
+text Fernwell_GymArea_LeaderKatrina_TrainerPreBattle {
+    format("Prepare to be uprooted and wash away!")
+}
+
+text Fernwell_GymArea_LeaderKatrina_TrainerDefeated {
+    format("Milo was right, you're one of them. After so long, you walk among us once more.")
+}
+
+script Fernwell_GymArea_LeaderKatrina_PostBattle {
+    msgbox(format("It both pains me and fills me with pride to finally award this badge after so long. You have earned it."), MSGBOX_DEFAULT)
+    call(Common_EventScript_PlayGymBadgeFanfare)
+    msgbox(format("You received the "))
+    setflag(FLAG_BADGE02_GET)
+    setvar(VAR_FERNWELL_GYM_STATE, 4)
+    release
+    end
+}
+
+text Fernwell_GymArea_Groundskeeper1_TrainerPreBattle {
+    format("W-wait, already?! We only got word yesterday that "
+"someone was actually challenging the Gyms again!\p"
+"Look at this place, we've barely had time to clear the "
+"moss off the stones. Give me a second to catch my breath!")
+}
+
+text Fernwell_GymArea_Groundskeeper1_TrainerDefeated {
+    format("Ugh, still rusty... I knew I should've practiced "
+"instead of pruning the bushes.")
+}
+
+text Fernwell_GymArea_Groundskeeper1_PostBattleText {
+    format("Lots of Water here, lots of Grass too. But most annoying of all, BUGS!")
+}
+
+text Fernwell_GymArea_Groundskeeper2_TrainerPreBattle {
+    format("Haven't seen a challenger walk these paths in twenty years-"
+"longer, if you ask my grandfather.\p"
+"We're rushing just to make the place presentable, let alone "
+"ready for a proper bout. Still, the rain's on our side today.")
+}
+
+text Fernwell_GymArea_Groundskeeper2_TrainerDefeated {
+    format("Fair enough. Maybe we really have gone soft out here.")
+}
+
+text Fernwell_GymArea_Groundskeeper2_PostBattleText {
+    format("Are you one of them? You don't look like any of the pictures...")
+}
+
+text Fernwell_GymArea_Groundskeeper3_TrainerPreBattle {
+    format("Hmph. You made quick work of them. Not entirely surprising, "
+"we've been scrambling to wake these grounds up from a long "
+"sleep.\p"
+"It's been generations since the Mosswell Proving Ground saw "
+"a real challenger. My boots are soaked, the courtyard's "
+"flooded, and the stone switches are choked with weeds.\p"
+"Still, I won't let you pass without proving you respect "
+"the place. Show me what you've got!")
+}
+
+text Fernwell_GymArea_Groundskeeper3_TrainerDefeated {
+    format("Sharp, and steady in the rain. Katrina will want to see "
+"this.")
 }
 
 script Fernwell_GymArea_PuzzleSign2

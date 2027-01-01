@@ -886,13 +886,16 @@
 #define TRAINER_ROUTE5_YOUNGSTER_JAMIE      878
 #define TRAINER_ROUTE5_GENTLEMAN_WALTER     879
 #define TRAINER_MOSSWELL_ALDRIC_GREYSTOKE   880
+#define TRAINER_MOSSWELL_GROUNDSKEEPER_1    881
+#define TRAINER_MOSSWELL_GROUNDSKEEPER_2    882
+#define TRAINER_MOSSWELL_GROUNDSKEEPER_3    883
 
 // NOTE: Because each Trainer uses a flag to determine when they are defeated, there is only space for 10 additional trainers before trainer flag space overflows
 //       More space can be made by shifting flags around in constants/flags.h or changing how trainer flags are handled
 //       MAX_TRAINERS_COUNT can be increased but will take up additional saveblock space
 
-#define TRAINERS_COUNT_EMERALD     881
-#define MAX_TRAINERS_COUNT_EMERALD 881
+#define TRAINERS_COUNT_EMERALD     884
+#define MAX_TRAINERS_COUNT_EMERALD 884
 
 #if IS_FRLG
 #define TRAINERS_COUNT                      TRAINERS_COUNT_FRLG
