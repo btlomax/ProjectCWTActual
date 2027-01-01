@@ -217,7 +217,8 @@ Fernwell_Acolyte_Lin_First_Rival_Battle_Text_1:
 	.string "to fall, the world seems to close in\l"
 	.string "around you both, the weight of his\l"
 	.string "presence wrapping you in an invisible\l"
-	.string "shroud. Then, he speaks.{FONT_NORMAL}$"
+	.string "shroud.\p"
+	.string "Then, he speaks.{FONT_NORMAL}$"
 
 Fernwell_Acolyte_Lin_First_Rival_Battle_Text_2:
 # 52 "data/maps/Fernwell/scripts.pory"
