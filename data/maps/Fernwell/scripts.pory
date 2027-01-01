@@ -11,6 +11,10 @@ script Fernwell_OnTransition
         removeobject(LOCALID_MOSSWELL_LIN)
         setflag(FLAG_ALDRIC_GREYSTOKE_FERNWELL)
         removeobject(LOCALID_MOSSWELL_GREYSTOKE_HEIR_ALDRIC)
+
+        setflag(FLAG_HIDE_GYM_BLOCKERS)
+        removeobject(LOCALID_GYM_BLOCKER1)
+        removeobject(LOCALID_GYM_BLOCKER2)
     }
     else
     {
@@ -18,6 +22,10 @@ script Fernwell_OnTransition
         addobject(LOCALID_MOSSWELL_LIN)
         setflag(FLAG_ALDRIC_GREYSTOKE_FERNWELL)
         removeobject(LOCALID_MOSSWELL_GREYSTOKE_HEIR_ALDRIC)
+
+        clearflag(FLAG_HIDE_GYM_BLOCKERS)
+        addobject(LOCALID_GYM_BLOCKER1)
+        addobject(LOCALID_GYM_BLOCKER2)
     }
 
     end
@@ -111,6 +119,39 @@ script Fernwell_Aldric_PostBattle
     release
     end
 }
+
+script Fernwell_GymBlocker1
+{
+    lock
+    msgbox(format("Katrina isn't quite ready yet, the call to reopen the grounds came through quite suddenly."), MSGBOX_DEFAULT)
+    release
+    end
+}
+
+script Fernwell_GymBlocker2
+{
+    lock
+    msgbox(format("The grounds are still be set up, come back later."), MSGBOX_DEFAULT)
+    release
+    end
+}
+
+script Fernwell_Sign
+{
+    lock
+    msgbox(format("Welcome to Mosswell, the garden town."), MSGBOX_DEFAULT)
+    release
+    end
+}
+
+script Fernwell_Sign_Greystoke_Manor
+{
+    lock
+    msgbox(format("Greystoke Manor - Home of the Greystoke Family"), MSGBOX_DEFAULT)
+    release
+    end
+}
+
 
 text Fernwell_Aldric_TrainerPreBattle {
     format("Prepare yourself for battle, trainer. Aldric Greystoke awaits.")

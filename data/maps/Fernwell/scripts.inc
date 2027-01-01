@@ -8,14 +8,20 @@ Fernwell_OnTransition::
 # 8 "data/maps/Fernwell/scripts.pory"
 	compare VAR_FERNWELL_STATE, 0
 	goto_if_gt Fernwell_OnTransition_2
-# 17 "data/maps/Fernwell/scripts.pory"
+# 21 "data/maps/Fernwell/scripts.pory"
 	clearflag FLAG_ACOLYTE_LIN_FERNWELL
-# 18 "data/maps/Fernwell/scripts.pory"
+# 22 "data/maps/Fernwell/scripts.pory"
 	addobject LOCALID_MOSSWELL_LIN
-# 19 "data/maps/Fernwell/scripts.pory"
+# 23 "data/maps/Fernwell/scripts.pory"
 	setflag FLAG_ALDRIC_GREYSTOKE_FERNWELL
-# 20 "data/maps/Fernwell/scripts.pory"
+# 24 "data/maps/Fernwell/scripts.pory"
 	removeobject LOCALID_MOSSWELL_GREYSTOKE_HEIR_ALDRIC
+# 26 "data/maps/Fernwell/scripts.pory"
+	clearflag FLAG_HIDE_GYM_BLOCKERS
+# 27 "data/maps/Fernwell/scripts.pory"
+	addobject LOCALID_GYM_BLOCKER1
+# 28 "data/maps/Fernwell/scripts.pory"
+	addobject LOCALID_GYM_BLOCKER2
 Fernwell_OnTransition_1:
 	end
 
@@ -28,172 +34,178 @@ Fernwell_OnTransition_2:
 	setflag FLAG_ALDRIC_GREYSTOKE_FERNWELL
 # 13 "data/maps/Fernwell/scripts.pory"
 	removeobject LOCALID_MOSSWELL_GREYSTOKE_HEIR_ALDRIC
+# 15 "data/maps/Fernwell/scripts.pory"
+	setflag FLAG_HIDE_GYM_BLOCKERS
+# 16 "data/maps/Fernwell/scripts.pory"
+	removeobject LOCALID_GYM_BLOCKER1
+# 17 "data/maps/Fernwell/scripts.pory"
+	removeobject LOCALID_GYM_BLOCKER2
 	goto Fernwell_OnTransition_1
 
 
 Fernwell_Acolyte_Lin_First_Rival_Battle::
-# 28 "data/maps/Fernwell/scripts.pory"
+# 36 "data/maps/Fernwell/scripts.pory"
 	lock
-# 29 "data/maps/Fernwell/scripts.pory"
+# 37 "data/maps/Fernwell/scripts.pory"
 	faceplayer
-# 31 "data/maps/Fernwell/scripts.pory"
-	msgbox Fernwell_Acolyte_Lin_First_Rival_Battle_Text_0
 # 39 "data/maps/Fernwell/scripts.pory"
+	msgbox Fernwell_Acolyte_Lin_First_Rival_Battle_Text_0
+# 47 "data/maps/Fernwell/scripts.pory"
 	clearflag FLAG_ALDRIC_GREYSTOKE_FERNWELL
-# 40 "data/maps/Fernwell/scripts.pory"
-	addobject LOCALID_MOSSWELL_GREYSTOKE_HEIR_ALDRIC
-# 42 "data/maps/Fernwell/scripts.pory"
-	applymovement LOCALID_MOSSWELL_GREYSTOKE_HEIR_ALDRIC, Fernwell_Aldric_Move_Towards_Player
-# 43 "data/maps/Fernwell/scripts.pory"
-	waitmovement LOCALID_MOSSWELL_GREYSTOKE_HEIR_ALDRIC
-# 45 "data/maps/Fernwell/scripts.pory"
-	applymovement LOCALID_PLAYER, Fernwell_Player_Turn_Right
-# 46 "data/maps/Fernwell/scripts.pory"
-	waitmovement LOCALID_PLAYER
 # 48 "data/maps/Fernwell/scripts.pory"
+	addobject LOCALID_MOSSWELL_GREYSTOKE_HEIR_ALDRIC
+# 50 "data/maps/Fernwell/scripts.pory"
+	applymovement LOCALID_MOSSWELL_GREYSTOKE_HEIR_ALDRIC, Fernwell_Aldric_Move_Towards_Player
+# 51 "data/maps/Fernwell/scripts.pory"
+	waitmovement LOCALID_MOSSWELL_GREYSTOKE_HEIR_ALDRIC
+# 53 "data/maps/Fernwell/scripts.pory"
+	applymovement LOCALID_PLAYER, Fernwell_Player_Turn_Right
+# 54 "data/maps/Fernwell/scripts.pory"
+	waitmovement LOCALID_PLAYER
+# 56 "data/maps/Fernwell/scripts.pory"
 	msgbox Fernwell_Acolyte_Lin_First_Rival_Battle_Text_1, MSGBOX_DEFAULT
-# 52 "data/maps/Fernwell/scripts.pory"
+# 60 "data/maps/Fernwell/scripts.pory"
 	msgbox Fernwell_Acolyte_Lin_First_Rival_Battle_Text_2, MSGBOX_DEFAULT
-# 62 "data/maps/Fernwell/scripts.pory"
+# 70 "data/maps/Fernwell/scripts.pory"
 	trainerbattle_single TRAINER_MOSSWELL_ALDRIC_GREYSTOKE, Fernwell_Aldric_TrainerPreBattle, Fernwell_Aldric_TrainerDefeated, Fernwell_Aldric_PostBattle
 	return
 
 
 Fernwell_Aldric_PostBattle::
-# 72 "data/maps/Fernwell/scripts.pory"
-	msgbox Fernwell_Aldric_PostBattle_Text_0, MSGBOX_DEFAULT
-# 74 "data/maps/Fernwell/scripts.pory"
-	applymovement LOCALID_PLAYER, Fernwell_Player_Move_Down
-# 75 "data/maps/Fernwell/scripts.pory"
-	waitmovement LOCALID_PLAYER
-# 77 "data/maps/Fernwell/scripts.pory"
-	applymovement LOCALID_MOSSWELL_LIN, Fernwell_Lin_Move_Forward
-# 78 "data/maps/Fernwell/scripts.pory"
-	waitmovement LOCALID_MOSSWELL_LIN
 # 80 "data/maps/Fernwell/scripts.pory"
-	msgbox Fernwell_Aldric_PostBattle_Text_1, MSGBOX_DEFAULT
-# 84 "data/maps/Fernwell/scripts.pory"
-	msgbox Fernwell_Aldric_PostBattle_Text_2, MSGBOX_DEFAULT
+	msgbox Fernwell_Aldric_PostBattle_Text_0, MSGBOX_DEFAULT
+# 82 "data/maps/Fernwell/scripts.pory"
+	applymovement LOCALID_PLAYER, Fernwell_Player_Move_Down
+# 83 "data/maps/Fernwell/scripts.pory"
+	waitmovement LOCALID_PLAYER
 # 85 "data/maps/Fernwell/scripts.pory"
-	msgbox Fernwell_Aldric_PostBattle_Text_3, MSGBOX_DEFAULT
-# 89 "data/maps/Fernwell/scripts.pory"
-	applymovement LOCALID_MOSSWELL_GREYSTOKE_HEIR_ALDRIC, Fernwell_Aldric_Move_Away
-# 90 "data/maps/Fernwell/scripts.pory"
-	waitmovement LOCALID_MOSSWELL_GREYSTOKE_HEIR_ALDRIC
+	applymovement LOCALID_MOSSWELL_LIN, Fernwell_Lin_Move_Forward
+# 86 "data/maps/Fernwell/scripts.pory"
+	waitmovement LOCALID_MOSSWELL_LIN
+# 88 "data/maps/Fernwell/scripts.pory"
+	msgbox Fernwell_Aldric_PostBattle_Text_1, MSGBOX_DEFAULT
 # 92 "data/maps/Fernwell/scripts.pory"
-	setflag FLAG_ALDRIC_GREYSTOKE_FERNWELL
+	msgbox Fernwell_Aldric_PostBattle_Text_2, MSGBOX_DEFAULT
 # 93 "data/maps/Fernwell/scripts.pory"
-	removeobject LOCALID_MOSSWELL_GREYSTOKE_HEIR_ALDRIC
-# 95 "data/maps/Fernwell/scripts.pory"
-	applymovement LOCALID_MOSSWELL_LIN, Fernwell_Lin_Turn_Right
-# 96 "data/maps/Fernwell/scripts.pory"
-	waitmovement LOCALID_MOSSWELL_LIN
+	msgbox Fernwell_Aldric_PostBattle_Text_3, MSGBOX_DEFAULT
+# 97 "data/maps/Fernwell/scripts.pory"
+	applymovement LOCALID_MOSSWELL_GREYSTOKE_HEIR_ALDRIC, Fernwell_Aldric_Move_Away
 # 98 "data/maps/Fernwell/scripts.pory"
-	msgbox Fernwell_Aldric_PostBattle_Text_4, MSGBOX_DEFAULT
+	waitmovement LOCALID_MOSSWELL_GREYSTOKE_HEIR_ALDRIC
+# 100 "data/maps/Fernwell/scripts.pory"
+	setflag FLAG_ALDRIC_GREYSTOKE_FERNWELL
+# 101 "data/maps/Fernwell/scripts.pory"
+	removeobject LOCALID_MOSSWELL_GREYSTOKE_HEIR_ALDRIC
+# 103 "data/maps/Fernwell/scripts.pory"
+	applymovement LOCALID_MOSSWELL_LIN, Fernwell_Lin_Turn_Right
 # 104 "data/maps/Fernwell/scripts.pory"
-	applymovement LOCALID_MOSSWELL_LIN, Fernwell_Lin_Move_Away
-# 105 "data/maps/Fernwell/scripts.pory"
 	waitmovement LOCALID_MOSSWELL_LIN
-# 107 "data/maps/Fernwell/scripts.pory"
+# 106 "data/maps/Fernwell/scripts.pory"
+	msgbox Fernwell_Aldric_PostBattle_Text_4, MSGBOX_DEFAULT
+# 112 "data/maps/Fernwell/scripts.pory"
+	applymovement LOCALID_MOSSWELL_LIN, Fernwell_Lin_Move_Away
+# 113 "data/maps/Fernwell/scripts.pory"
+	waitmovement LOCALID_MOSSWELL_LIN
+# 115 "data/maps/Fernwell/scripts.pory"
 	setflag FLAG_ACOLYTE_LIN_FERNWELL
-# 108 "data/maps/Fernwell/scripts.pory"
+# 116 "data/maps/Fernwell/scripts.pory"
 	removeobject LOCALID_MOSSWELL_LIN
-# 110 "data/maps/Fernwell/scripts.pory"
+# 118 "data/maps/Fernwell/scripts.pory"
 	setvar VAR_FERNWELL_STATE, 1
-# 111 "data/maps/Fernwell/scripts.pory"
+# 119 "data/maps/Fernwell/scripts.pory"
 	release
 	end
 
 
-# 123 "data/maps/Fernwell/scripts.pory"
+# 131 "data/maps/Fernwell/scripts.pory"
 Fernwell_Aldric_Move_Towards_Player:
-# 125 "data/maps/Fernwell/scripts.pory"
+# 133 "data/maps/Fernwell/scripts.pory"
 	walk_left
-# 125 "data/maps/Fernwell/scripts.pory"
+# 133 "data/maps/Fernwell/scripts.pory"
 	walk_left
-# 125 "data/maps/Fernwell/scripts.pory"
+# 133 "data/maps/Fernwell/scripts.pory"
 	walk_left
-# 125 "data/maps/Fernwell/scripts.pory"
+# 133 "data/maps/Fernwell/scripts.pory"
 	walk_left
-# 125 "data/maps/Fernwell/scripts.pory"
+# 133 "data/maps/Fernwell/scripts.pory"
 	walk_left
-# 125 "data/maps/Fernwell/scripts.pory"
+# 133 "data/maps/Fernwell/scripts.pory"
 	walk_left
-# 126 "data/maps/Fernwell/scripts.pory"
+# 134 "data/maps/Fernwell/scripts.pory"
 	step_end
 
-# 129 "data/maps/Fernwell/scripts.pory"
-Fernwell_Aldric_Move_Away:
-# 131 "data/maps/Fernwell/scripts.pory"
-	walk_right
-# 131 "data/maps/Fernwell/scripts.pory"
-	walk_right
-# 131 "data/maps/Fernwell/scripts.pory"
-	walk_right
-# 131 "data/maps/Fernwell/scripts.pory"
-	walk_right
-# 131 "data/maps/Fernwell/scripts.pory"
-	walk_right
-# 131 "data/maps/Fernwell/scripts.pory"
-	walk_right
-# 132 "data/maps/Fernwell/scripts.pory"
-	step_end
-
-# 135 "data/maps/Fernwell/scripts.pory"
-Fernwell_Player_Turn_Right:
 # 137 "data/maps/Fernwell/scripts.pory"
-	face_right
-# 138 "data/maps/Fernwell/scripts.pory"
+Fernwell_Aldric_Move_Away:
+# 139 "data/maps/Fernwell/scripts.pory"
+	walk_right
+# 139 "data/maps/Fernwell/scripts.pory"
+	walk_right
+# 139 "data/maps/Fernwell/scripts.pory"
+	walk_right
+# 139 "data/maps/Fernwell/scripts.pory"
+	walk_right
+# 139 "data/maps/Fernwell/scripts.pory"
+	walk_right
+# 139 "data/maps/Fernwell/scripts.pory"
+	walk_right
+# 140 "data/maps/Fernwell/scripts.pory"
 	step_end
 
-# 141 "data/maps/Fernwell/scripts.pory"
-Fernwell_Player_Move_Down:
 # 143 "data/maps/Fernwell/scripts.pory"
-	walk_down
-# 144 "data/maps/Fernwell/scripts.pory"
-	face_right
+Fernwell_Player_Turn_Right:
 # 145 "data/maps/Fernwell/scripts.pory"
+	face_right
+# 146 "data/maps/Fernwell/scripts.pory"
 	step_end
 
-# 148 "data/maps/Fernwell/scripts.pory"
-Fernwell_Lin_Move_Forward:
-# 150 "data/maps/Fernwell/scripts.pory"
-	walk_right
+# 149 "data/maps/Fernwell/scripts.pory"
+Fernwell_Player_Move_Down:
 # 151 "data/maps/Fernwell/scripts.pory"
+	walk_down
+# 152 "data/maps/Fernwell/scripts.pory"
+	face_right
+# 153 "data/maps/Fernwell/scripts.pory"
 	step_end
 
-# 154 "data/maps/Fernwell/scripts.pory"
-Fernwell_Lin_Turn_Right:
 # 156 "data/maps/Fernwell/scripts.pory"
-	face_down
-# 157 "data/maps/Fernwell/scripts.pory"
+Fernwell_Lin_Move_Forward:
+# 158 "data/maps/Fernwell/scripts.pory"
+	walk_right
+# 159 "data/maps/Fernwell/scripts.pory"
 	step_end
 
-# 160 "data/maps/Fernwell/scripts.pory"
-Fernwell_Lin_Move_Away:
 # 162 "data/maps/Fernwell/scripts.pory"
-	walk_right
-# 162 "data/maps/Fernwell/scripts.pory"
-	walk_right
-# 162 "data/maps/Fernwell/scripts.pory"
-	walk_right
-# 163 "data/maps/Fernwell/scripts.pory"
-	walk_up
-# 163 "data/maps/Fernwell/scripts.pory"
-	walk_up
-# 163 "data/maps/Fernwell/scripts.pory"
-	walk_up
-# 163 "data/maps/Fernwell/scripts.pory"
-	walk_up
-# 163 "data/maps/Fernwell/scripts.pory"
-	walk_up
-# 163 "data/maps/Fernwell/scripts.pory"
-	walk_up
+Fernwell_Lin_Turn_Right:
 # 164 "data/maps/Fernwell/scripts.pory"
+	face_down
+# 165 "data/maps/Fernwell/scripts.pory"
+	step_end
+
+# 168 "data/maps/Fernwell/scripts.pory"
+Fernwell_Lin_Move_Away:
+# 170 "data/maps/Fernwell/scripts.pory"
+	walk_right
+# 170 "data/maps/Fernwell/scripts.pory"
+	walk_right
+# 170 "data/maps/Fernwell/scripts.pory"
+	walk_right
+# 171 "data/maps/Fernwell/scripts.pory"
+	walk_up
+# 171 "data/maps/Fernwell/scripts.pory"
+	walk_up
+# 171 "data/maps/Fernwell/scripts.pory"
+	walk_up
+# 171 "data/maps/Fernwell/scripts.pory"
+	walk_up
+# 171 "data/maps/Fernwell/scripts.pory"
+	walk_up
+# 171 "data/maps/Fernwell/scripts.pory"
+	walk_up
+# 172 "data/maps/Fernwell/scripts.pory"
 	step_end
 
 Fernwell_Acolyte_Lin_First_Rival_Battle_Text_0:
-# 31 "data/maps/Fernwell/scripts.pory"
+# 39 "data/maps/Fernwell/scripts.pory"
 	.string "Ah, I see you've made it...\p"
 	.string "...\p"
 	.string "I won't lie to you child, I'm thoroughly\n"
@@ -207,7 +219,7 @@ Fernwell_Acolyte_Lin_First_Rival_Battle_Text_0:
 	.string "Prepare yourself, an heir approaches.$"
 
 Fernwell_Acolyte_Lin_First_Rival_Battle_Text_1:
-# 48 "data/maps/Fernwell/scripts.pory"
+# 56 "data/maps/Fernwell/scripts.pory"
 	.string "{FONT_NARROW}A young man stands before you, grey of\n"
 	.string "hair, grey of eye.\p"
 	.string "He's wearing a finely tailored,\n"
@@ -221,7 +233,7 @@ Fernwell_Acolyte_Lin_First_Rival_Battle_Text_1:
 	.string "Then, he speaks.{FONT_NORMAL}$"
 
 Fernwell_Acolyte_Lin_First_Rival_Battle_Text_2:
-# 52 "data/maps/Fernwell/scripts.pory"
+# 60 "data/maps/Fernwell/scripts.pory"
 	.string "GREY HEIR: Not exactly dressed for the\n"
 	.string "weather, are you?\p"
 	.string "Yet, something about you... something\n"
@@ -244,13 +256,13 @@ Fernwell_Acolyte_Lin_First_Rival_Battle_Text_2:
 	.string "you.$"
 
 Fernwell_Aldric_PostBattle_Text_0:
-# 72 "data/maps/Fernwell/scripts.pory"
+# 80 "data/maps/Fernwell/scripts.pory"
 	.string "ALDRIC: A thorough education, indeed.\n"
 	.string "But that wasn't luck, who are you?\l"
 	.string "Where have you come from?$"
 
 Fernwell_Aldric_PostBattle_Text_1:
-# 80 "data/maps/Fernwell/scripts.pory"
+# 88 "data/maps/Fernwell/scripts.pory"
 	.string "LIN: That's enough, Greystoke.\p"
 	.string "Who they are and where they've come\n"
 	.string "from is Convent business.\p"
@@ -260,13 +272,13 @@ Fernwell_Aldric_PostBattle_Text_1:
 	.string "mysteries. Leave it at that.$"
 
 Fernwell_Aldric_PostBattle_Text_2:
-# 84 "data/maps/Fernwell/scripts.pory"
+# 92 "data/maps/Fernwell/scripts.pory"
 	.string "{FONT_NARROW}The sudden steel in Lin's voice catches\n"
 	.string "you, and Aldric, off guard. There is more\l"
 	.string "to this, and him, than meets the eye.{FONT_NORMAL}$"
 
 Fernwell_Aldric_PostBattle_Text_3:
-# 85 "data/maps/Fernwell/scripts.pory"
+# 93 "data/maps/Fernwell/scripts.pory"
 	.string "ALDRIC: Hmph, very well, Arbiter. It's\n"
 	.string "been a long time since the Convent\l"
 	.string "walked these roads. I'd hoped the\l"
@@ -281,7 +293,7 @@ Fernwell_Aldric_PostBattle_Text_3:
 	.string "See you on the Path.$"
 
 Fernwell_Aldric_PostBattle_Text_4:
-# 98 "data/maps/Fernwell/scripts.pory"
+# 106 "data/maps/Fernwell/scripts.pory"
 	.string "...Heal your Pokémon and then go find\n"
 	.string "the Mosswell gym leader to the north of\l"
 	.string "the town.\p"
@@ -295,11 +307,11 @@ Fernwell_Aldric_PostBattle_Text_4:
 	.string "I'll be waiting at the gym.$"
 
 Fernwell_Aldric_TrainerPreBattle::
-# 115 "data/maps/Fernwell/scripts.pory"
+# 123 "data/maps/Fernwell/scripts.pory"
 	.string "Prepare yourself for battle, trainer.\n"
 	.string "Aldric Greystoke awaits.$"
 
 Fernwell_Aldric_TrainerDefeated::
-# 119 "data/maps/Fernwell/scripts.pory"
+# 127 "data/maps/Fernwell/scripts.pory"
 	.string "Fascinating. I didn't expect a lesson in\n"
 	.string "return.$"
