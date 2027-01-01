@@ -115,6 +115,10 @@ script Fernwell_Aldric_PostBattle
     setflag(FLAG_ACOLYTE_LIN_FERNWELL)
     removeobject(LOCALID_MOSSWELL_LIN)
 
+    setflag(FLAG_HIDE_GYM_BLOCKERS)
+    removeobject(LOCALID_GYM_BLOCKER1)
+    removeobject(LOCALID_GYM_BLOCKER2)
+
     setvar(VAR_FERNWELL_STATE, 1)
     release
     end

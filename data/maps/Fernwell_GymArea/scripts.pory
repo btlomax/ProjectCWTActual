@@ -1,1 +1,225 @@
-mapscripts Fernwell_GymArea_MapScripts {}
+mapscripts Fernwell_GymArea_MapScripts
+{
+    MAP_SCRIPT_ON_TRANSITION: Fernwell_GymArea_OnTransition
+}
+
+script Fernwell_GymArea_OnTransition
+{
+    if (var(VAR_FERNWELL_GYM_STATE) != 4)
+    {
+        setvar(VAR_FERNWELL_GYM_PUZZLE_STATE, 0)
+    }
+
+    if (var(VAR_FERNWELL_GYM_STATE) == 3 && !flag(FLAG_WATERFALL_LEVER_ITEM))
+    {
+        clearflag(FLAG_WATERFALL_LEVER_ITEM)
+        addobject(LOCALID_WATERFALL_LEVER)
+    }
+    else
+    {
+        setflag(FLAG_WATERFALL_LEVER_ITEM)
+        removeobject(LOCALID_WATERFALL_LEVER)
+    }
+
+    end
+}
+
+script Fernwell_GymArea_PuzzleSign1
+{
+    lock
+
+    if (var(VAR_FERNWELL_GYM_PUZZLE_STATE) == 0)
+    {
+        msgbox(format("A hidden switch! It clicks when you press it."), MSGBOX_SIGN)
+        setvar(VAR_FERNWELL_GYM_PUZZLE_STATE, 1)
+    }
+    elif (var(VAR_FERNWELL_GYM_PUZZLE_STATE) == 3)
+    {
+        msgbox(format("The puzzle has already been solved."), MSGBOX_SIGN)
+    }
+    else
+    {
+        msgbox(format("The sequence was broken. The switches reset."), MSGBOX_SIGN)
+        setvar(VAR_FERNWELL_GYM_PUZZLE_STATE, 0)
+    }
+
+    release
+    end
+}
+
+script Fernwell_GymArea_PuzzleSign2
+{
+    lock
+
+    if (var(VAR_FERNWELL_GYM_PUZZLE_STATE) == 1)
+    {
+        msgbox(format("Another switch! It clicks twice when you press it."), MSGBOX_SIGN)
+        setvar(VAR_FERNWELL_GYM_PUZZLE_STATE, 2)
+    }
+    elif (var(VAR_FERNWELL_GYM_PUZZLE_STATE) == 3)
+    {
+        msgbox(format("The puzzle has already been solved."), MSGBOX_SIGN)
+    }
+    else
+    {
+        msgbox(format("The sequence was broken. The switches reset."), MSGBOX_SIGN)
+        setvar(VAR_FERNWELL_GYM_PUZZLE_STATE, 0)
+    }
+
+    release
+    end
+}
+
+script Fernwell_GymArea_PuzzleSign3
+{
+    lock
+
+    if (var(VAR_FERNWELL_GYM_PUZZLE_STATE) == 2)
+    {
+        msgbox(format("Yet another switch! It clicks three times when you press it."), MSGBOX_SIGN)
+        setvar(VAR_FERNWELL_GYM_PUZZLE_STATE, 3)
+
+        if (var(VAR_FERNWELL_GYM_STATE) < 2)
+        {
+            setvar(VAR_FERNWELL_GYM_STATE, 2)
+        }
+        msgbox(format("A loud clunk echoes through the grounds."), MSGBOX_SIGN)
+    }
+    elif (var(VAR_FERNWELL_GYM_PUZZLE_STATE) == 3)
+    {
+        msgbox(format("The puzzle has already been solved."), MSGBOX_SIGN)
+    }
+    else
+    {
+        msgbox(format("The sequence was broken. The switches reset."), MSGBOX_SIGN)
+        setvar(VAR_FERNWELL_GYM_PUZZLE_STATE, 0)
+    }
+
+    release
+    end
+}
+
+script Fernwell_GymArea_WaterfallLever
+{
+    lock
+    msgbox(format("A small key like object has been uncovered. You take it."), MSGBOX_SIGN)
+    setflag(FLAG_WATERFALL_LEVER_ITEM)
+    removeobject(LOCALID_WATERFALL_LEVER)
+    release
+    end
+}
+
+script Fernwell_GymArea_SetCourtyardMetatiles
+{
+    setmetatile(27, 20, 0x100, FALSE)
+    setmetatile(28, 20, 0x102, FALSE)
+
+    setmetatile(27, 21, 0x108, FALSE)
+    setmetatile(28, 21, 0x109, FALSE)
+    setmetatile(29, 21, 0x101, FALSE)
+    setmetatile(30, 21, 0x101, FALSE)
+    setmetatile(31, 21, 0x102, FALSE)
+
+    setmetatile(27, 22, 0x108, FALSE)
+    setmetatile(28, 22, 0x10A, FALSE)
+    setmetatile(29, 22, 0x06B, TRUE)
+    setmetatile(30, 22, 0x06C, TRUE)
+    setmetatile(31, 22, 0x06D, TRUE)
+
+    setmetatile(27, 23, 0x108, FALSE)
+    setmetatile(28, 23, 0x10A, FALSE)
+    setmetatile(29, 23, 0x073, TRUE)
+    setmetatile(30, 23, 0x071, TRUE)
+    setmetatile(31, 23, 0x075, TRUE)
+
+    setmetatile(27, 24, 0x108, FALSE)
+    setmetatile(28, 24, 0x10A, FALSE)
+    setmetatile(29, 24, 0x07B, TRUE)
+    setmetatile(30, 24, 0x07C, TRUE)
+    setmetatile(31, 24, 0x07D, TRUE)
+
+    setmetatile(27, 25, 0x108, FALSE)
+    setmetatile(28, 25, 0x109, FALSE)
+    setmetatile(29, 25, 0x101, FALSE)
+    setmetatile(30, 25, 0x101, FALSE)
+    setmetatile(31, 25, 0x102, FALSE)
+
+    setmetatile(27, 26, 0x110, FALSE)
+    setmetatile(28, 26, 0x111, FALSE)
+    setmetatile(29, 26, 0x111, FALSE)
+    setmetatile(30, 26, 0x111, FALSE)
+    setmetatile(31, 26, 0x112, FALSE)
+
+    special(DrawWholeMapView)
+    return
+}
+
+script Fernwell_GymArea_SetWaterfallMetatiles
+{
+    setmetatile(17, 11, 0x001, FALSE)
+    setmetatile(18, 11, 0x001, FALSE)
+    setmetatile(17, 12, 0x001, FALSE)
+    setmetatile(18, 12, 0x001, FALSE)
+    setmetatile(17, 13, 0x001, FALSE)
+    setmetatile(18, 13, 0x001, FALSE)
+    setmetatile(17, 14, 0x001, FALSE)
+    setmetatile(18, 14, 0x001, FALSE)
+    setmetatile(17, 15, 0x0C9, FALSE)
+    setmetatile(18, 15, 0x0C9, FALSE)
+
+    special(DrawWholeMapView)
+    return
+}
+
+script Fernwell_GymArea_RiddleSign
+{
+    lock
+    msgbox(format("First, best the three the garden keeps. Then mind the blooms where three stones sleep. Drain the court the rains have drowned. Still the falls, the way is found."), MSGBOX_SIGN)
+    release
+    end
+}
+
+script Fernwell_GymArea_Courtyard_Sign
+{
+    lock
+    if (var(VAR_FERNWELL_GYM_STATE) == 2)
+    {
+        msgbox(format("A lever is sticking out of the rock. Pull it?"), MSGBOX_YESNO)
+        if (var(VAR_RESULT) == YES)
+        {
+            msgbox(format("You pull the lever, and a hidden mechanism activates."), MSGBOX_SIGN)
+            call(Fernwell_GymArea_SetCourtyardMetatiles)
+            setvar(VAR_FERNWELL_GYM_STATE, 3)
+
+            clearflag(FLAG_WATERFALL_LEVER_ITEM)
+            addobject(LOCALID_WATERFALL_LEVER)
+        }
+    }
+    else
+    {
+        msgbox(format("There is a hole in the rock, perhaps something else needs to be done first."), MSGBOX_SIGN)
+    }
+    release
+    end
+}
+
+script Fernwell_GymArea_Waterfall_Sign
+{
+    lock
+    if(var(VAR_FERNWELL_GYM_STATE) != 3)
+    {
+        msgbox(format("The waterfall cascades down with great force. Perhaps there is a way to control it."), MSGBOX_SIGN)
+    }
+    else
+    {
+       msgbox(format("The hole in the rock matches the shape of the key you found. Insert it?"), MSGBOX_YESNO)
+       if (var(VAR_RESULT) == YES)
+       {
+           msgbox(format("You insert the key into the hole, and the waterfall slowly diminishes."), MSGBOX_SIGN)
+           call(Fernwell_GymArea_SetWaterfallMetatiles)
+           setvar(VAR_FERNWELL_GYM_STATE, 4)
+       }
+    }
+    release
+    end
+}

@@ -111,97 +111,143 @@ Fernwell_Aldric_PostBattle::
 # 116 "data/maps/Fernwell/scripts.pory"
 	removeobject LOCALID_MOSSWELL_LIN
 # 118 "data/maps/Fernwell/scripts.pory"
-	setvar VAR_FERNWELL_STATE, 1
+	setflag FLAG_HIDE_GYM_BLOCKERS
 # 119 "data/maps/Fernwell/scripts.pory"
+	removeobject LOCALID_GYM_BLOCKER1
+# 120 "data/maps/Fernwell/scripts.pory"
+	removeobject LOCALID_GYM_BLOCKER2
+# 122 "data/maps/Fernwell/scripts.pory"
+	setvar VAR_FERNWELL_STATE, 1
+# 123 "data/maps/Fernwell/scripts.pory"
 	release
 	end
 
 
+Fernwell_GymBlocker1::
+# 129 "data/maps/Fernwell/scripts.pory"
+	lock
+# 130 "data/maps/Fernwell/scripts.pory"
+	msgbox Fernwell_GymBlocker1_Text_0, MSGBOX_DEFAULT
 # 131 "data/maps/Fernwell/scripts.pory"
-Fernwell_Aldric_Move_Towards_Player:
-# 133 "data/maps/Fernwell/scripts.pory"
-	walk_left
-# 133 "data/maps/Fernwell/scripts.pory"
-	walk_left
-# 133 "data/maps/Fernwell/scripts.pory"
-	walk_left
-# 133 "data/maps/Fernwell/scripts.pory"
-	walk_left
-# 133 "data/maps/Fernwell/scripts.pory"
-	walk_left
-# 133 "data/maps/Fernwell/scripts.pory"
-	walk_left
-# 134 "data/maps/Fernwell/scripts.pory"
-	step_end
+	release
+	end
 
+
+Fernwell_GymBlocker2::
 # 137 "data/maps/Fernwell/scripts.pory"
-Fernwell_Aldric_Move_Away:
+	lock
+# 138 "data/maps/Fernwell/scripts.pory"
+	msgbox Fernwell_GymBlocker2_Text_0, MSGBOX_DEFAULT
 # 139 "data/maps/Fernwell/scripts.pory"
-	walk_right
-# 139 "data/maps/Fernwell/scripts.pory"
-	walk_right
-# 139 "data/maps/Fernwell/scripts.pory"
-	walk_right
-# 139 "data/maps/Fernwell/scripts.pory"
-	walk_right
-# 139 "data/maps/Fernwell/scripts.pory"
-	walk_right
-# 139 "data/maps/Fernwell/scripts.pory"
-	walk_right
-# 140 "data/maps/Fernwell/scripts.pory"
-	step_end
+	release
+	end
 
-# 143 "data/maps/Fernwell/scripts.pory"
-Fernwell_Player_Turn_Right:
+
+Fernwell_Sign::
 # 145 "data/maps/Fernwell/scripts.pory"
-	face_right
+	lock
 # 146 "data/maps/Fernwell/scripts.pory"
-	step_end
+	msgbox Fernwell_Sign_Text_0, MSGBOX_DEFAULT
+# 147 "data/maps/Fernwell/scripts.pory"
+	release
+	end
 
-# 149 "data/maps/Fernwell/scripts.pory"
-Fernwell_Player_Move_Down:
-# 151 "data/maps/Fernwell/scripts.pory"
-	walk_down
-# 152 "data/maps/Fernwell/scripts.pory"
-	face_right
+
+Fernwell_Sign_Greystoke_Manor::
 # 153 "data/maps/Fernwell/scripts.pory"
-	step_end
+	lock
+# 154 "data/maps/Fernwell/scripts.pory"
+	msgbox Fernwell_Sign_Greystoke_Manor_Text_0, MSGBOX_DEFAULT
+# 155 "data/maps/Fernwell/scripts.pory"
+	release
+	end
 
-# 156 "data/maps/Fernwell/scripts.pory"
-Fernwell_Lin_Move_Forward:
-# 158 "data/maps/Fernwell/scripts.pory"
-	walk_right
-# 159 "data/maps/Fernwell/scripts.pory"
-	step_end
-
-# 162 "data/maps/Fernwell/scripts.pory"
-Fernwell_Lin_Turn_Right:
-# 164 "data/maps/Fernwell/scripts.pory"
-	face_down
-# 165 "data/maps/Fernwell/scripts.pory"
-	step_end
 
 # 168 "data/maps/Fernwell/scripts.pory"
+Fernwell_Aldric_Move_Towards_Player:
+# 170 "data/maps/Fernwell/scripts.pory"
+	walk_left
+# 170 "data/maps/Fernwell/scripts.pory"
+	walk_left
+# 170 "data/maps/Fernwell/scripts.pory"
+	walk_left
+# 170 "data/maps/Fernwell/scripts.pory"
+	walk_left
+# 170 "data/maps/Fernwell/scripts.pory"
+	walk_left
+# 170 "data/maps/Fernwell/scripts.pory"
+	walk_left
+# 171 "data/maps/Fernwell/scripts.pory"
+	step_end
+
+# 174 "data/maps/Fernwell/scripts.pory"
+Fernwell_Aldric_Move_Away:
+# 176 "data/maps/Fernwell/scripts.pory"
+	walk_right
+# 176 "data/maps/Fernwell/scripts.pory"
+	walk_right
+# 176 "data/maps/Fernwell/scripts.pory"
+	walk_right
+# 176 "data/maps/Fernwell/scripts.pory"
+	walk_right
+# 176 "data/maps/Fernwell/scripts.pory"
+	walk_right
+# 176 "data/maps/Fernwell/scripts.pory"
+	walk_right
+# 177 "data/maps/Fernwell/scripts.pory"
+	step_end
+
+# 180 "data/maps/Fernwell/scripts.pory"
+Fernwell_Player_Turn_Right:
+# 182 "data/maps/Fernwell/scripts.pory"
+	face_right
+# 183 "data/maps/Fernwell/scripts.pory"
+	step_end
+
+# 186 "data/maps/Fernwell/scripts.pory"
+Fernwell_Player_Move_Down:
+# 188 "data/maps/Fernwell/scripts.pory"
+	walk_down
+# 189 "data/maps/Fernwell/scripts.pory"
+	face_right
+# 190 "data/maps/Fernwell/scripts.pory"
+	step_end
+
+# 193 "data/maps/Fernwell/scripts.pory"
+Fernwell_Lin_Move_Forward:
+# 195 "data/maps/Fernwell/scripts.pory"
+	walk_right
+# 196 "data/maps/Fernwell/scripts.pory"
+	step_end
+
+# 199 "data/maps/Fernwell/scripts.pory"
+Fernwell_Lin_Turn_Right:
+# 201 "data/maps/Fernwell/scripts.pory"
+	face_down
+# 202 "data/maps/Fernwell/scripts.pory"
+	step_end
+
+# 205 "data/maps/Fernwell/scripts.pory"
 Fernwell_Lin_Move_Away:
-# 170 "data/maps/Fernwell/scripts.pory"
+# 207 "data/maps/Fernwell/scripts.pory"
 	walk_right
-# 170 "data/maps/Fernwell/scripts.pory"
+# 207 "data/maps/Fernwell/scripts.pory"
 	walk_right
-# 170 "data/maps/Fernwell/scripts.pory"
+# 207 "data/maps/Fernwell/scripts.pory"
 	walk_right
-# 171 "data/maps/Fernwell/scripts.pory"
+# 208 "data/maps/Fernwell/scripts.pory"
 	walk_up
-# 171 "data/maps/Fernwell/scripts.pory"
+# 208 "data/maps/Fernwell/scripts.pory"
 	walk_up
-# 171 "data/maps/Fernwell/scripts.pory"
+# 208 "data/maps/Fernwell/scripts.pory"
 	walk_up
-# 171 "data/maps/Fernwell/scripts.pory"
+# 208 "data/maps/Fernwell/scripts.pory"
 	walk_up
-# 171 "data/maps/Fernwell/scripts.pory"
+# 208 "data/maps/Fernwell/scripts.pory"
 	walk_up
-# 171 "data/maps/Fernwell/scripts.pory"
+# 208 "data/maps/Fernwell/scripts.pory"
 	walk_up
-# 172 "data/maps/Fernwell/scripts.pory"
+# 209 "data/maps/Fernwell/scripts.pory"
 	step_end
 
 Fernwell_Acolyte_Lin_First_Rival_Battle_Text_0:
@@ -306,12 +352,32 @@ Fernwell_Aldric_PostBattle_Text_4:
 	.string "are more challenges ahead.\p"
 	.string "I'll be waiting at the gym.$"
 
+Fernwell_GymBlocker1_Text_0:
+# 130 "data/maps/Fernwell/scripts.pory"
+	.string "Katrina isn't quite ready yet, the call\n"
+	.string "to reopen the grounds came through\l"
+	.string "quite suddenly.$"
+
+Fernwell_GymBlocker2_Text_0:
+# 138 "data/maps/Fernwell/scripts.pory"
+	.string "The grounds are still be set up, come\n"
+	.string "back later.$"
+
+Fernwell_Sign_Text_0:
+# 146 "data/maps/Fernwell/scripts.pory"
+	.string "Welcome to Mosswell, the garden town.$"
+
+Fernwell_Sign_Greystoke_Manor_Text_0:
+# 154 "data/maps/Fernwell/scripts.pory"
+	.string "Greystoke Manor - Home of the\n"
+	.string "Greystoke Family$"
+
 Fernwell_Aldric_TrainerPreBattle::
-# 123 "data/maps/Fernwell/scripts.pory"
+# 160 "data/maps/Fernwell/scripts.pory"
 	.string "Prepare yourself for battle, trainer.\n"
 	.string "Aldric Greystoke awaits.$"
 
 Fernwell_Aldric_TrainerDefeated::
-# 127 "data/maps/Fernwell/scripts.pory"
+# 164 "data/maps/Fernwell/scripts.pory"
 	.string "Fascinating. I didn't expect a lesson in\n"
 	.string "return.$"

@@ -277,8 +277,9 @@
 #define VAR_PLAYER_MORALITY                               0x40FF
 #define VAR_BARROWDEEP_STATE                              0x4100
 #define VAR_FERNWELL_STATE                                0x4101
-
-#define VARS_END                                         0x4101
+#define VAR_FERNWELL_GYM_PUZZLE_STATE                    0x4102
+#define VAR_FERNWELL_GYM_STATE                            0x4103
+#define VARS_END                                         0x4103
 #define VARS_COUNT                                       (VARS_END - VARS_START + 1)
 
 #define SPECIAL_VARS_START            0x8000
