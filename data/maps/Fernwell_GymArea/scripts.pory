@@ -162,14 +162,20 @@ text Fernwell_GymArea_LeaderKatrina_TrainerPreBattle {
 }
 
 text Fernwell_GymArea_LeaderKatrina_TrainerDefeated {
-    format("Milo was right, you're one of them. After so long, you walk among us once more.")
+    format("A fabulous display of skill, I've never seen Pokémon battle for their trainer with such determination.")
 }
 
 script Fernwell_GymArea_LeaderKatrina_PostBattle {
     msgbox(format("It both pains me and fills me with pride to finally award this badge after so long. You have earned it."), MSGBOX_DEFAULT)
     call(Common_EventScript_PlayGymBadgeFanfare)
-    msgbox(format("You received the "))
+    msgbox(format("You received the Bloom Badge!"))
     setflag(FLAG_BADGE02_GET)
+
+    msgbox(format("The Bloom Badge allows you to train Pokemon up to level 30. It is a symbol of your growth as a trainer. Take these too."), MSGBOX_DEFAULT)
+    giveitem(ITEM_TM86)
+    giveitem(ITEM_TM87)
+    msgbox(format("Grass Knot and Chilling Water. Knock them down and then blast them with icy water.\p"
+    "I expect the other heirs will be here soon. I should prepare for their arrival. Continue on the Path, trainer. I will send word to Shearmill, they will be waiting for you."), MSGBOX_DEFAULT)
     setvar(VAR_FERNWELL_GYM_STATE, 4)
     release
     end

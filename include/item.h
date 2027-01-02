@@ -19,9 +19,11 @@ enum TMHMIndex
     FOREACH_TM(UNPACK_TM_HM_ENUM)
     ENUM_TM_HM_FEINT_ATTACK = 61,
     ENUM_TM_HM_ROCK_SLIDE = 79,
+    ENUM_TM_HM_GRASS_KNOT = 85,
+    ENUM_TM_HM_CHILLING_WATER = 86,
     FOREACH_HM(UNPACK_TM_HM_ENUM)
     NUM_ALL_MACHINES,
-    NUM_TECHNICAL_MACHINES = 80,
+    NUM_TECHNICAL_MACHINES = 87,
     NUM_HIDDEN_MACHINES = (0 FOREACH_HM(PLUS_ONE)),
 };
 #undef UNPACK_TM_HM_ENUM
@@ -131,6 +133,8 @@ static inline enum TMHMIndex GetItemTMHMIndex(enum Item item)
     FOREACH_HM(UNPACK_ITEM_TO_HM_INDEX)
     case ITEM_TM_FEINT_ATTACK: return ENUM_TM_HM_FEINT_ATTACK + 1;
     case ITEM_TM80: return ENUM_TM_HM_ROCK_SLIDE + 1;
+    case ITEM_TM_GRASS_KNOT: return ENUM_TM_HM_GRASS_KNOT + 1;
+    case ITEM_TM_CHILLING_WATER: return ENUM_TM_HM_CHILLING_WATER + 1;
     default:
         return 0;
     }
@@ -150,6 +154,8 @@ static inline enum Move GetItemTMHMMoveId(enum Item item)
     FOREACH_HM(UNPACK_ITEM_TO_HM_MOVE_ID)
     case ITEM_TM_FEINT_ATTACK: return MOVE_FEINT_ATTACK;
     case ITEM_TM80: return MOVE_ROCK_SLIDE;
+    case ITEM_TM_GRASS_KNOT: return MOVE_GRASS_KNOT;
+    case ITEM_TM_CHILLING_WATER: return MOVE_CHILLING_WATER;
     default:
         return MOVE_NONE;
     }
@@ -169,6 +175,8 @@ static inline enum Item GetTMHMItemIdFromMoveId(enum Move move)
     FOREACH_HM(UNPACK_HM_MOVE_TO_ITEM_ID)
     case MOVE_FEINT_ATTACK: return ITEM_TM_FEINT_ATTACK;
     case MOVE_ROCK_SLIDE: return ITEM_TM80;
+    case MOVE_GRASS_KNOT: return ITEM_TM_GRASS_KNOT;
+    case MOVE_CHILLING_WATER: return ITEM_TM_CHILLING_WATER;
     default:
         return ITEM_NONE;
     }

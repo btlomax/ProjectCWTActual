@@ -839,6 +839,8 @@ enum __attribute__((packed)) Item
 
     ITEM_TM_FEINT_ATTACK = ITEM_TM62,
     ITEM_TM_ROCK_SLIDE = ITEM_TM80,
+    ITEM_TM_GRASS_KNOT = ITEM_TM86,
+    ITEM_TM_CHILLING_WATER = ITEM_TM87,
 
     // Charms
     ITEM_OVAL_CHARM = 690,
